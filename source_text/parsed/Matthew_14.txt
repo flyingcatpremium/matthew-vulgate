@@ -1,0 +1,188 @@
+Evangelium secundum Matthæum — Capitulum 14 (parsed)
+
+Format per verse:
+  [ref] Latin original
+        phrase | phrase | phrase       (how the sentence breaks up)
+        word=meaning; ...              (gloss of non-obvious words)
+        → English translation
+-----------------------------------------------------------------
+
+14:1  In illo tempore audivit Herodes tetrarcha famam Jesu:
+      In illo tempore | audivit Herodes tetrarcha famam Jesu
+      In illo tempore=at that time; audivit=heard (perf.); tetrarcha=tetrarch (nom.); famam=the fame/report (acc.)
+      → At that time Herod the tetrarch heard the fame of Jesus:
+
+14:2  et ait pueris suis: Hic est Joannes Baptista: ipse surrexit a mortuis, et ideo virtutes operantur in eo.
+      et ait pueris suis | Hic est Joannes Baptista | ipse surrexit a mortuis | et ideo virtutes operantur in eo
+      ait=he said; pueris suis=his servants (dat.); Hic=this (one); surrexit=he rose (perf.); a mortuis=from the dead; ideo=therefore; virtutes=mighty works (nom. pl.); operantur=work/are operative (pres.)
+      → And said to his servants: This is John the Baptist; he is risen from the dead, and therefore mighty works operate in him.
+
+14:3  Herodes enim tenuit Joannem, et alligavit eum: et posuit in carcerem propter Herodiadem uxorem fratris sui.
+      Herodes enim tenuit Joannem, et alligavit eum | et posuit in carcerem | propter Herodiadem uxorem fratris sui
+      tenuit=had seized (perf.); alligavit=bound (perf.); eum=him; posuit=cast (perf.); carcerem=prison (acc.); uxorem=wife (acc.); fratris sui=of his brother (gen.)
+      → For Herod had seized John, and bound him and cast him in prison because of Herodias, his brother's wife.
+
+14:4  Dicebat enim illi Joannes: Non licet tibi habere eam.
+      Dicebat enim illi Joannes | Non licet tibi habere eam
+      Dicebat=was saying (impf.); illi=to him (dat.); Non licet=it is not lawful; tibi=to you; habere=to have; eam=her
+      → For John was saying to him: It is not lawful for you to have her.
+
+14:5  Et volens illum occidere, timuit populum: quia sicut prophetam eum habebant.
+      Et volens illum occidere | timuit populum | quia sicut prophetam eum habebant
+      volens=willing (pres. ptc.); illum=him; occidere=to kill; timuit=he feared (perf.); populum=the people (acc.); sicut prophetam=as a prophet; habebant=they held (impf.)
+      → And wanting to kill him, he feared the people, because they held him as a prophet.
+
+14:6  Die autem natalis Herodis saltavit filia Herodiadis in medio, et placuit Herodi:
+      Die autem natalis Herodis | saltavit filia Herodiadis in medio | et placuit Herodi
+      Die natalis=on the birthday; Herodis=of Herod (gen.); saltavit=danced (perf.); filia=daughter (nom.); in medio=in the midst; placuit=she pleased (perf.); Herodi=to Herod (dat.)
+      → But on Herod's birthday the daughter of Herodias danced in the midst and pleased Herod:
+
+14:7  unde cum juramento pollicitus est ei dare quodcumque postulasset ab eo.
+      unde cum juramento pollicitus est ei | dare quodcumque postulasset ab eo
+      unde=whereupon; cum juramento=with an oath; pollicitus est=he promised (perf.); ei=to her (dat.); dare=to give; quodcumque=whatever; postulasset=she might ask (plupf. subj.); ab eo=from him
+      → Whereupon with an oath he promised to give her whatever she might ask of him.
+
+14:8  At illa præmonita a matre sua: Da mihi, inquit, hic in disco caput Joannis Baptistæ.
+      At illa præmonita a matre sua | Da mihi, inquit, hic in disco caput Joannis Baptistæ
+      illa=she (nom.); præmonita=being instructed (perf. ptc. fem.); a matre sua=by her mother (abl.); Da=give (impv.); mihi=to me; inquit=she said; hic=here (adv.); in disco=on a plate (abl.); caput=head (acc.)
+      → But she, being instructed by her mother, said: Give me here the head of John the Baptist in a plate.
+
+14:9  Et contristatus est rex: propter juramentum autem, et eos qui pariter recumbebant, jussit dari.
+      Et contristatus est rex | propter juramentum autem, et eos qui pariter recumbebant | jussit dari
+      contristatus est=was grieved (perf.); rex=the king (nom.); propter juramentum=because of the oath; pariter=together; recumbebant=were reclining (impf.); jussit dari=he ordered (it) to be given (perf.)
+      → And the king was grieved, but because of the oath and those who reclined with him, he ordered it to be given.
+
+14:10 Misitque et decollavit Joannem in carcere.
+      Misitque et decollavit Joannem | in carcere
+      Misitque=and he sent (perf.); decollavit=beheaded (perf.); Joannem=John (acc.); in carcere=in prison (abl.)
+      → And he sent and beheaded John in prison.
+
+14:11 Et allatum est caput ejus in disco, et datum est puellæ, et attulit matri suæ.
+      Et allatum est caput ejus in disco | et datum est puellæ | et attulit matri suæ
+      allatum est=was brought (perf. pass.); caput=head (nom.); ejus=his; in disco=on a plate (abl.); datum est=was given (perf. pass.); puellæ=to the girl (dat.); attulit=she brought (perf.); matri suæ=to her mother (dat.)
+      → And his head was brought on a plate and given to the girl, and she brought it to her mother.
+
+14:12 Et accedentes discipuli ejus, tulerunt corpus ejus, et sepelierunt illud: et venientes nuntiaverunt Jesu.
+      Et accedentes discipuli ejus | tulerunt corpus ejus, et sepelierunt illud | et venientes nuntiaverunt Jesu
+      accedentes=approaching (pres. ptc. nom. pl.); discipuli=disciples (nom.); tulerunt=took (perf.); corpus=body (acc.); sepelierunt=buried (perf.); illud=it; venientes=coming (pres. ptc.); nuntiaverunt=they announced (perf.); Jesu=to Jesus (dat.)
+      → And his disciples came and took up the body and buried it, and came and reported to Jesus.
+
+14:13 Quod cum audisset Jesus, secessit inde in navicula, in locum desertum seorsum: et cum audissent turbæ, secutæ sunt eum pedestres de civitatibus.
+      Quod cum audisset Jesus | secessit inde in navicula | in locum desertum seorsum | et cum audissent turbæ | secutæ sunt eum pedestres de civitatibus
+      Quod=this (acc.); cum audisset=when he had heard (plupf. subj.); secessit=he withdrew (perf.); inde=thence; navicula=boat (abl.); locum desertum=deserted place (acc.); seorsum=apart/alone; turbæ=the crowds (nom. pl.); secutæ sunt=followed (perf.); pedestres=on foot
+      → When Jesus heard this, he withdrew in a boat to a deserted place apart; and when the crowds heard it, they followed him on foot from the cities.
+
+14:14 Et exiens vidit turbam multam, et misertus est eis, et curavit languidos eorum.
+      Et exiens vidit turbam multam | et misertus est eis | et curavit languidos eorum
+      exiens=going out (pres. ptc.); vidit=he saw (perf.); turbam multam=a great crowd (acc.); misertus est=he had compassion (perf.); eis=upon them (dat.); curavit=he healed (perf.); languidos=the sick (acc.); eorum=their
+      → And going out he saw a great crowd and had compassion upon them and healed their sick.
+
+14:15 Vespere autem facto, accesserunt ad eum discipuli ejus, dicentes: Desertus est locus, et hora jam præteriit: dimitte turbas, ut euntes in castella, emant sibi escas.
+      Vespere autem facto | accesserunt ad eum discipuli ejus, dicentes | Desertus est locus, et hora jam præteriit | dimitte turbas | ut euntes in castella, emant sibi escas
+      Vespere=evening (abl.); facto=being made (perf. ptc.); accesserunt=they came (perf.); dicentes=saying (ptc.); Desertus=deserted (nom.); est locus=is the place; hora=hour (nom.); præteriit=has passed (perf.); dimitte=send away (impv.); turbas=the crowds (acc.); ut euntes=so that going; castella=villages (acc.); emant=they may buy (pres. subj.); escas=food (acc.)
+      → And when evening came, his disciples came to him, saying: This place is deserted and the hour is already past; send the crowds away so that going into the villages, they may buy themselves food.
+
+14:16 Jesus autem dixit eis: Non habent necesse ire: date illis vos manducare.
+      Jesus autem dixit eis | Non habent necesse ire | date illis vos manducare
+      dixit=he said (perf.); eis=to them; habent necesse=have need; ire=to go; date=give (impv.); illis=to them (dat.); manducare=to eat
+      → But Jesus said to them: They do not have need to go; give them you to eat.
+
+14:17 Responderunt ei: Non habemus hic nisi quinque panes et duos pisces.
+      Responderunt ei | Non habemus hic nisi quinque panes et duos pisces
+      Responderunt=they answered (perf.); hic=here (adv.); nisi=except; quinque=five; panes=loaves (acc.); duos pisces=two fish (acc.)
+      → They answered him: We do not have here except five loaves and two fish.
+
+14:18 Qui ait eis: Afferte mihi illos huc.
+      Qui ait eis | Afferte mihi illos huc
+      Qui=who (nom.); ait=he said; eis=to them; Afferte=bring (impv.); mihi=to me; illos=them (acc.); huc=here
+      → He said to them: Bring them here to me.
+
+14:19 Et cum jussisset turbam discumbere super fœnum, acceptis quinque panibus et duobus piscibus, aspiciens in cælum benedixit, et fregit, et dedit discipulis panes, discipuli autem turbis.
+      Et cum jussisset turbam discumbere super fœnum | acceptis quinque panibus et duobus piscibus | aspiciens in cælum benedixit | et fregit | et dedit discipulis panes, discipuli autem turbis
+      cum jussisset=when he had ordered (plupf. subj.); turbam=the crowd (acc.); discumbere=to recline; super fœnum=on the grass (acc.); acceptis=having taken (perf. ptc. abl. pl.); panibus=loaves (abl.); piscibus=fish (abl.); aspiciens=looking (ptc.); benedixit=he blessed (perf.); fregit=he broke (perf.); dedit=he gave (perf.); turbis=to the crowds (dat.)
+      → And when he had ordered the crowd to recline on the grass, taking the five loaves and two fish, and looking up to heaven, he blessed and broke and gave the loaves to the disciples, and the disciples to the crowds.
+
+14:20 Et manducaverunt omnes, et saturati sunt. Et tulerunt reliquias, duodecim cophinos fragmentorum plenos.
+      Et manducaverunt omnes, et saturati sunt | Et tulerunt reliquias | duodecim cophinos fragmentorum plenos
+      manducaverunt=they ate (perf.); omnes=all (nom. pl.); saturati sunt=they were filled (perf. pass.); tulerunt=they took (perf.); reliquias=the leftovers (acc.); duodecim=twelve; cophinos=baskets (acc.); fragmentorum=of fragments (gen.); plenos=full (acc. pl.)
+      → And all ate and were filled. And they took up the leftovers, twelve baskets full of fragments.
+
+14:21 Manducantium autem fuit numerus quinque millia virorum, exceptis mulieribus et parvulis.
+      Manducantium autem fuit numerus | quinque millia virorum | exceptis mulieribus et parvulis
+      Manducantium=of those eating (gen. pl.); fuit numerus=was the number; quinque millia=five thousand; virorum=of men (gen.); exceptis=excepting (perf. ptc. abl.); mulieribus=women (abl.); parvulis=little ones (abl.)
+      → Now the number of those eating was five thousand men, not counting women and little ones.
+
+14:22 Et statim compulit Jesus discipulos ascendere in naviculam, et præcedere eum trans fretum, donec dimitteret turbas.
+      Et statim compulit Jesus discipulos | ascendere in naviculam | et præcedere eum trans fretum | donec dimitteret turbas
+      statim=immediately (adv.); compulit=he compelled (perf.); discipulos=disciples (acc.); ascendere=to get into; naviculam=boat (acc.); præcedere=to go before; trans fretum=across the sea (acc.); donec=until; dimitteret=he might send away (impf. subj.); turbas=the crowds (acc.)
+      → And immediately he compelled the disciples to get into the boat and go before him across the sea, until he should send the crowds away.
+
+14:23 Et dimissa turba, ascendit in montem solus orare. Vespere autem facto solus erat ibi:
+      Et dimissa turba | ascendit in montem solus orare | Vespere autem facto | solus erat ibi
+      dimissa turba=the crowd dismissed (abl. abs.); ascendit=he went up (perf.); montem=mountain (acc.); solus=alone (nom.); orare=to pray; facto=being made (perf. ptc.); erat=he was
+      → And having sent the crowd away, he went up on the mountain alone to pray. And when evening came, he was alone there.
+
+14:24 navicula autem in medio mari jactabatur fluctibus: erat enim contrarius ventus.
+      navicula autem in medio mari | jactabatur fluctibus | erat enim contrarius ventus
+      navicula=the boat (nom.); in medio mari=in the midst of the sea (abl.); jactabatur=was tossed (impf. pass.); fluctibus=by the waves (abl.); contrarius ventus=contrary wind (nom.)
+      → But the boat was in the midst of the sea, being tossed by the waves, for the wind was contrary.
+
+14:25 Quarta enim vigilia noctis, venit ad eos ambulans super mare.
+      Quarta enim vigilia noctis | venit ad eos ambulans super mare
+      Quarta vigilia=in the fourth watch (nom.); noctis=of the night (gen.); venit=he came (perf.); ad eos=to them (acc.); ambulans=walking (ptc.); super mare=upon the sea (acc.)
+      → And in the fourth watch of the night, he came to them walking upon the sea.
+
+14:26 Et videntes eum super mare ambulantem, turbati sunt, dicentes: Quia phantasma est. Et præ timore clamaverunt.
+      Et videntes eum super mare ambulantem | turbati sunt, dicentes | Quia phantasma est | Et præ timore clamaverunt
+      videntes=seeing (ptc.); eum=him; super mare=upon the sea (acc.); ambulantem=walking (acc. ptc.); turbati sunt=were troubled (perf. pass.); dicentes=saying; Quia=because; phantasma=a phantom/ghost (nom.); præ timore=from fear (abl.); clamaverunt=they cried out (perf.)
+      → And seeing him walking upon the sea, they were troubled, saying: It is a phantom! And from fear they cried out.
+
+14:27 Statimque Jesus locutus est eis, dicens: Habete fiduciam: ego sum, nolite timere.
+      Statimque Jesus locutus est eis, dicens | Habete fiduciam | ego sum | nolite timere
+      Statimque=and immediately; locutus est=he spoke (perf.); eis=to them (dat.); dicens=saying; Habete fiduciam=have confidence (impv.); ego sum=I am; nolite timere=do not fear (impv.)
+      → And immediately Jesus spoke to them, saying: Have confidence, I am, do not fear.
+
+14:28 Respondens autem Petrus, dixit: Domine, si tu es, jube me ad te venire super aquas.
+      Respondens autem Petrus, dixit | Domine, si tu es | jube me ad te venire super aquas
+      Respondens=answering (ptc.); dixit=he said (perf.); Domine=Lord (voc.); si=if; tu es=you are; jube=command (impv.); me=me (acc.); venire=to come; super aquas=upon the waters (acc.)
+      → And answering, Peter said: Lord, if it is you, command me to come to you upon the waters.
+
+14:29 At ipse ait: Veni. Et descendens Petrus de navicula, ambulabat super aquam ut veniret ad Jesum.
+      At ipse ait | Veni | Et descendens Petrus de navicula | ambulabat super aquam | ut veniret ad Jesum
+      ipse=he (nom.); ait=he said; Veni=come (impv.); descendens=descending (ptc.); de navicula=from the boat (abl.); ambulabat=he walked (impf.); super aquam=upon the water (acc.); ut veniret=so that he might come (impf. subj.); ad Jesum=to Jesus (acc.)
+      → And he said: Come. And descending from the boat, Peter walked upon the water to come to Jesus.
+
+14:30 Videns vero ventum validum, timuit: et cum cœpisset mergi, clamavit dicens: Domine, salvum me fac.
+      Videns vero ventum validum | timuit | et cum cœpisset mergi | clamavit dicens | Domine, salvum me fac
+      Videns=seeing (ptc.); ventum validum=the strong wind (acc.); timuit=he feared (perf.); cum cœpisset mergi=when he began to sink (impf. subj.); clamavit=he cried out (perf.); dicens=saying; salvum me fac=save me (impv.)
+      → But seeing the strong wind, he was afraid; and beginning to sink, he cried out, saying: Lord, save me!
+
+14:31 Et continuo Jesus extendens manum, apprehendit eum: et ait illi: Modicæ fidei, quare dubitasti?
+      Et continuo Jesus extendens manum | apprehendit eum | et ait illi | Modicæ fidei, quare dubitasti
+      continuo=immediately (adv.); extendens manum=stretching out (his) hand (ptc. abl.); apprehendit=he seized (perf.); eum=him; ait=he said; illi=to him; Modicæ fidei=O you of little faith (voc.); quare=why; dubitasti=did you doubt (perf.)
+      → And immediately Jesus, stretching out his hand, caught him, and said to him: O you of little faith, why did you doubt?
+
+14:32 Et cum ascendissent in naviculam, cessavit ventus.
+      Et cum ascendissent in naviculam | cessavit ventus
+      cum ascendissent=when they had gotten into (plupf. subj.); naviculam=boat (acc.); cessavit=ceased (perf.); ventus=the wind (nom.)
+      → And when they had gotten into the boat, the wind ceased.
+
+14:33 Qui autem in navicula erant, venerunt, et adoraverunt eum, dicentes: Vere Filius Dei es.
+      Qui autem in navicula erant | venerunt, et adoraverunt eum, dicentes | Vere Filius Dei es
+      Qui=those who (nom. pl.); in navicula=in the boat (abl.); erant=were (impf.); venerunt=came (perf.); adoraverunt=worshipped (perf.); eum=him; dicentes=saying; Vere=truly (adv.); Filius Dei=Son of God (nom.); es=you are
+      → And those who were in the boat came and worshipped him, saying: Truly you are the Son of God.
+
+14:34 Et cum transfretassent, venerunt in terram Genesar.
+      Et cum transfretassent | venerunt in terram Genesar
+      cum transfretassent=when they had crossed (plupf. subj.); transfretassent=crossed over; venerunt=they came (perf.); terram Genesar=the land of Gennesaret (acc.)
+      → And when they had crossed over, they came into the land of Gennesaret.
+
+14:35 Et cum cognovissent eum viri loci illius, miserunt in universam regionem illam, et obtulerunt ei omnes male habentes:
+      Et cum cognovissent eum viri loci illius | miserunt in universam regionem illam | et obtulerunt ei omnes male habentes
+      cum cognovissent=when they had known (plupf. subj.); eum=him; viri=the men (nom.); loci illius=of that place (gen.); miserunt=they sent (perf.); universam regionem=the whole region (acc.); obtulerunt=they brought (perf.); omnes male habentes=all those sick (acc. pl.)
+      → And when the men of that place had known him, they sent into the whole region, and brought to him all those who were sick.
+
+14:36 et rogabant eum ut vel fimbriam vestimenti ejus tangerent. Et quicumque tetigerunt, salvi facti sunt.
+      et rogabant eum | ut vel fimbriam vestimenti ejus tangerent | Et quicumque tetigerunt | salvi facti sunt
+      rogabant=they begged (impf.); eum=him; ut tangerent=so that they might touch (impf. subj.); vel fimbriam=even the hem (acc.); vestimenti ejus=of his garment (gen.); quicumque=whoever (nom. pl.); tetigerunt=touched (perf.); salvi facti sunt=were made whole (perf. pass.)
+      → And they begged him that they might even touch the hem of his garment. And whoever touched it were made whole.

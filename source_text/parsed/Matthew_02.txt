@@ -1,0 +1,123 @@
+Evangelium secundum Matthæum — Capitulum 2 (parsed)
+
+Format per verse:
+  [ref] Latin original
+        phrase | phrase | phrase       (how the sentence breaks up)
+        word=meaning; ...              (gloss of non-obvious words)
+        → English translation
+-----------------------------------------------------------------
+
+2:1  Cum ergo natus esset Jesus in Bethlehem Juda in diebus Herodis regis, ecce magi ab oriente venerunt Jerosolymam,
+     Cum ergo natus esset Jesus in Bethlehem Juda | in diebus Herodis regis | ecce magi ab oriente venerunt Jerosolymam
+     cum esset natus=when he had been born; diebus=in the days (abl.); regis=of the king (gen.); magi=wise men (nom.); ab oriente=from the east (abl.)
+     → Now when Jesus had been born in Bethlehem of Judah in the days of King Herod, behold, wise men came from the east to Jerusalem.
+
+2:2  dicentes: Ubi est qui natus est rex Judæorum? vidimus enim stellam ejus in oriente, et venimus adorare eum.
+     dicentes: Ubi est qui natus est rex Judæorum? | vidimus enim stellam ejus in oriente | et venimus adorare eum
+     dicentes=saying (pres. ptc.); qui natus est=who has been born; vidimus=we saw (perf.); stellam=the star (acc.); ejus=his; adorare=to adore (inf.)
+     → Saying: "Where is he who is born king of the Jews? For we saw his star in the east, and we have come to adore him."
+
+2:3  Audiens autem Herodes rex, turbatus est, et omnis Jerosolyma cum illo.
+     Audiens autem Herodes rex | turbatus est | et omnis Jerosolyma cum illo
+     audiens=hearing (pres. ptc.); turbatus est=was troubled; omnis=all (nom.); cum illo=with him (abl.)
+     → But King Herod, hearing this, was troubled, and all Jerusalem with him.
+
+2:4  Et congregans omnes principes sacerdotum, et scribas populi, sciscitabatur ab eis ubi Christus nasceretur.
+     Et congregans omnes principes sacerdotum, et scribas populi | sciscitabatur ab eis | ubi Christus nasceretur
+     congregans=gathering (pres. ptc.); omnes=all; principes sacerdotum=chief priests; scribas=scribes (acc.); sciscitabatur=he inquired; nasceretur=should be born (imperf. subj.)
+     → And gathering together all the chief priests and scribes of the people, he inquired of them where Christ should be born.
+
+2:5  At illi dixerunt: In Bethlehem Judæ: sic enim scriptum est per prophetam:
+     At illi dixerunt | In Bethlehem Judæ | sic enim scriptum est per prophetam
+     dixerunt=they said (perf.); sic=thus; scriptum est=it is written; per prophetam=through the prophet (acc.)
+     → But they said to him: "In Bethlehem of Judah; for thus it is written through the prophet:
+
+2:6  Et tu Bethlehem terra Juda, nequaquam minima es in principibus Juda: ex te enim exiet dux, qui regat populum meum Israël.
+     Et tu Bethlehem terra Juda | nequaquam minima es in principibus Juda | ex te enim exiet dux, qui regat populum meum Israël
+     nequaquam=not at all (adv.); minima=least (fem.); principibus=among the princes (dat.); exiet=shall go forth (fut.); dux=leader (nom.); regat=shall rule (pres. subj.); populum meum=my people (acc.)
+     → And you, Bethlehem, land of Judah, are by no means least among the princes of Judah; for from you shall go forth a leader, who will rule my people Israel."
+
+2:7  Tunc Herodes clam vocatis magis diligenter didicit ab eis tempus stellæ, quæ apparuit eis:
+     Tunc Herodes | clam vocatis magis | diligenter didicit ab eis | tempus stellæ, quæ apparuit eis
+     clam=secretly (adv.); vocatis magis=having called the wise men; diligenter=carefully; didicit=he learned (perf.); tempus stellæ=the time of the star (acc.); quæ aparuit=which appeared; eis=to them (dat.)
+     → Then Herod, having secretly called the wise men, carefully learned from them the time of the star that had appeared to them.
+
+2:8  et mittens illos in Bethlehem, dixit: Ite, et interrogate diligenter de puero: et cum inveneritis, renuntiate mihi, ut et ego veniens adorem eum.
+     et mittens illos in Bethlehem | dixit: Ite, et interrogate diligenter de puero | et cum inveneritis, renuntiate mihi | ut et ego veniens adorem eum
+     mittens=sending (pres. ptc.); illos=them (acc.); ite=go (imp.); interrogate=inquire ye (imp.); de puero=concerning the child (abl.); inveneritis=you shall have found (fut. perf.); renuntiate=report ye (imp.); mihi=to me (dat.); adorem=I may adore (pres. subj.)
+     → And sending them to Bethlehem, he said: "Go and inquire carefully concerning the child; and when you have found him, report to me, that I too may come and adore him."
+
+2:9  Qui cum audissent regem, abierunt, et ecce stella, quam viderant in oriente, antecedebat eos, usque dum veniens staret supra, ubi erat puer.
+     Qui cum audissent regem | abierunt | et ecce stella, quam viderant in oriente | antecedebat eos, usque dum veniens staret supra, ubi erat puer
+     cum audissent=when they had heard; regem=the king (acc.); abierunt=they went away (perf.); quam viderant=which they had seen; antecedebat=was going before (imperf.); usque dum=until; veniens staret=it would stand coming (imperf. subj.); supra=above; ubi erat puer=where the child was
+     → And having heard the king, they went their way; and behold, the star which they had seen in the east went before them until it came and stood above where the child was.
+
+2:10 Videntes autem stellam gavisi sunt gaudio magno valde.
+     Videntes autem stellam | gavisi sunt gaudio magno valde
+     videntes=seeing (pres. ptc.); gavisi sunt=they were glad (perf. dep.); gaudio=with joy (abl.); magno valde=exceedingly great
+     → And seeing the star, they rejoiced with exceeding great joy.
+
+2:11 Et intrantes domum, invenerunt puerum cum Maria matre ejus, et procidentes adoraverunt eum: et apertis thesauris suis obtulerunt ei munera, aurum, thus, et myrrham.
+     Et intrantes domum | invenerunt puerum cum Maria matre ejus | et procidentes adoraverunt eum | et apertis thesauris suis | obtulerunt ei munera, aurum, thus, et myrrham
+     intrantes=entering (pres. ptc.); domum=the house (acc.); invenerunt=they found; puerum=the child (acc.); procidentes=falling down (pres. ptc.); adoraverunt=they adored; apertis thesauris=having opened treasures (abl.); obtulerunt=they offered; munera=gifts (acc.); thus=frankincense (n.); myrrham=myrrh (f. acc.)
+     → And entering the house, they found the child with Mary his mother, and falling down they adored him; and opening their treasures, they offered him gifts: gold, frankincense, and myrrh.
+
+2:12 Et responso accepto in somnis ne redirent ad Herodem, per aliam viam reversi sunt in regionem suam.
+     Et responso accepto in somnis | ne redirent ad Herodem | per aliam viam | reversi sunt in regionem suam
+     responso accepto=having received an answer (abl.); in somnis=in a dream; ne redirent=that they should not return (neg. subj.); per aliam viam=by another way (acc.); reversi sunt=they returned (perf. dep.); regionem suam=their own region (acc.)
+     → And being warned in a dream not to return to Herod, they went back to their country by another way.
+
+2:13 Qui cum recessissent, ecce angelus Domini apparuit in somnis Joseph, dicens: Surge, et accipe puerum, et matrem ejus, et fuge in Ægyptum, et esto ibi usque dum dicam tibi. Futurum est enim ut Herodes quærat puerum ad perdendum eum.
+     Qui cum recessissent | ecce angelus Domini apparuit in somnis Joseph | dicens: Surge, et accipe puerum, et matrem ejus, et fuge in Ægyptum | et esto ibi usque dum dicam tibi | Futurum est enim ut Herodes quærat puerum ad perdendum eum
+     cum recessissent=when they had departed (plup. subj.); angelus Domini=angel of the Lord; apparuit=appeared; dicens=saying; surge=arise (imp.); accipe=take (imp.); puerum=the child (acc.); fuge=flee (imp.); Ægyptum=Egypt (acc.); esto ibi=be there (imp.); dicam=I shall say; futurum est=it will be; quærat=shall seek (pres. subj.); ad perdendum eum=to destroy him (gerund + acc.)
+     → Now when they had departed, behold, an angel of the Lord appeared to Joseph in a dream, saying: "Arise, and take the child and his mother, and flee into Egypt, and be there until I tell you. For it will be that Herod will seek the child to destroy him."
+
+2:14 Qui consurgens accepit puerum et matrem ejus nocte, et secessit in Ægyptum:
+     Qui consurgens | accepit puerum et matrem ejus nocte | et secessit in Ægyptum
+     consurgens=rising up (pres. ptc.); accepit=he took; puerum et matrem ejus=the child and his mother (acc.); nocte=at night (abl.); secessit=he departed
+     → And he, rising up, took the child and his mother in the night, and departed into Egypt.
+
+2:15 et erat ibi usque ad obitum Herodis: ut adimpleretur quod dictum est a Domino per prophetam dicentem: Ex Ægypto vocavi filium meum.
+     et erat ibi usque ad obitum Herodis | ut adimpleretur quod dictum est a Domino per prophetam dicentem | Ex Ægypto vocavi filium meum
+     erat ibi=he was there; usque ad obitum=until the death (acc.); Herodis=of Herod (gen.); adimpleretur=might be fulfilled (imperf. subj.); dictum est=was spoken; dicentem=saying (acc. ptc.); vocavi=I called (perf.)
+     → And he was there until the death of Herod, that it might be fulfilled what was spoken by the Lord through the prophet, saying: "Out of Egypt have I called my son."
+
+2:16 Tunc Herodes videns quoniam illusus esset a magis, iratus est valde, et mittens occidit omnes pueros, qui erant in Bethlehem, et in omnibus finibus ejus, a bimatu et infra secundum tempus, quod exquisierat a magis.
+     Tunc Herodes | videns quoniam illusus esset a magis | iratus est valde | et mittens occidit omnes pueros, qui erant in Bethlehem, et in omnibus finibus ejus | a bimatu et infra | secundum tempus, quod exquisierat a magis
+     videns=seeing (pres. ptc.); quoniam illusus esset=that he had been mocked (plup. subj. pass.); iratus est=he was enraged; valde=greatly; occidit=he killed; omnes pueros=all the children (m. acc.); finibus=boundaries/regions (abl.); bimatu=from two years (abl.); infra=under/below; secundum tempus=according to the time (acc.); exquisierat=he had inquired
+     → Then Herod, seeing that he had been mocked by the wise men, was enraged, and he sent and killed all the children in Bethlehem and in all its regions, from two years old and under, according to the time which he had inquired from the wise men.
+
+2:17 Tunc adimpletum est quod dictum est per Jeremiam prophetam dicentem:
+     Tunc adimpletum est | quod dictum est per Jeremiam prophetam dicentem
+     adimpletum est=was fulfilled; quod dictum est=that which was spoken; per Jeremiam=through Jeremiah (acc.)
+     → Then was fulfilled what was spoken by the prophet Jeremiah, saying:
+
+2:18 Vox in Rama audita est ploratus, et ululatus multus: Rachel plorans filios suos, et noluit consolari, quia non sunt.
+     Vox in Rama audita est | ploratus, et ululatus multus | Rachel plorans filios suos | et noluit consolari | quia non sunt
+     vox=a voice (nom.); in Rama=in Ramah (abl.); audita est=was heard; ploratus=lamentation (nom.); ululatus multus=much wailing (nom.); plorans=weeping (pres. ptc.); filios suos=her sons (acc.); noluit=she was unwilling; consolari=to be comforted (inf. pass.); non sunt=they are not
+     → "A voice was heard in Ramah, lamentation and great weeping: Rachel weeping for her children, and she would not be comforted, because they are no more."
+
+2:19 Defuncto autem Herode, ecce angelus Domini apparuit in somnis Joseph in Ægypto,
+     Defuncto autem Herode | ecce angelus Domini apparuit in somnis Joseph | in Ægypto
+     defuncto=when he had died (abl. absolute); autem=and/but; ecce=behold; angelus Domini=angel of the Lord; apparuit=appeared
+     → But when Herod had died, behold, an angel of the Lord appeared in a dream to Joseph in Egypt.
+
+2:20 dicens: Surge, et accipe puerum, et matrem ejus, et vade in terram Israël: defuncti sunt enim qui quærebant animam pueri.
+     dicens: Surge, et accipe puerum, et matrem ejus | et vade in terram Israël | defuncti sunt enim qui quærebant animam pueri
+     dicens=saying; surge=arise (imp.); accipe=take (imp.); vade=go (imp.); terram Israël=the land of Israel (acc.); defuncti sunt=they have died; quærebant=sought (imperf.); animam pueri=the life of the child (acc.)
+     → Saying: "Arise, and take the child and his mother, and go into the land of Israel; for they are dead who sought the child's life."
+
+2:21 Qui consurgens, accepit puerum, et matrem ejus, et venit in terram Israël.
+     Qui consurgens | accepit puerum, et matrem ejus | et venit in terram Israël
+     consurgens=rising up (pres. ptc.); accepit=he took; puerum et matrem ejus=the child and his mother (acc.); venit=he came; terram Israël=the land of Israel (acc.)
+     → And rising up, he took the child and his mother, and came into the land of Israel.
+
+2:22 Audiens autem quod Archelaus regnaret in Judæa pro Herode patre suo, timuit illo ire: et admonitus in somnis, secessit in partes Galilææ.
+     Audiens autem quod Archelaus regnaret in Judæa | pro Herode patre suo | timuit illo ire | et admonitus in somnis | secessit in partes Galilææ
+     audiens=hearing (pres. ptc.); quod Archelaus regnaret=that Archelaus was reigning (imperf. subj.); pro Herode patre=for Herod the father; timuit=he feared; illo ire=to go there; admonitus=being warned (perf. ptc. pass.); secessit=he withdrew; partes Galilææ=the regions of Galilee (acc.)
+     → But hearing that Archelaus was reigning in Judah in place of his father Herod, he was afraid to go there; and being warned in a dream, he withdrew into the parts of Galilee.
+
+2:23 Et veniens habitavit in civitate quæ vocatur Nazareth: ut adimpleretur quod dictum est per prophetas: Quoniam Nazaræus vocabitur.
+     Et veniens habitavit in civitate quæ vocatur Nazareth | ut adimpleretur quod dictum est per prophetas | Quoniam Nazaræus vocabitur
+     veniens=coming (pres. ptc.); habitavit=he dwelt; civitate quæ vocatur=the city which is called (abl.); adimpleretur=might be fulfilled (imperf. subj.); dictum est=was spoken; prophetas=prophets (acc.); vocabitur=shall be called (fut. pass.)
+     → And coming, he dwelt in a city called Nazareth, that it might be fulfilled what was spoken by the prophets: "He shall be called a Nazarene."

@@ -1,0 +1,158 @@
+Evangelium secundum Matthæum — Capitulum 11 (parsed)
+
+Format per verse:
+  [ref] Latin original
+        phrase | phrase | phrase       (how the sentence breaks up)
+        word=meaning; ...              (gloss of non-obvious words)
+        → English translation
+-----------------------------------------------------------------
+
+11:1 Et factum est, cum consummasset Jesus, præcipiens duodecim discipulis suis, transiit inde ut doceret, et prædicaret in civitatibus eorum.
+     Et factum est, cum consummasset Jesus, præcipiens duodecim discipulis suis | transiit inde | ut doceret, et prædicaret in civitatibus eorum
+     factum est=it came to pass; consummasset=he had finished (plup. subj.); Jesus=Jesus; præcipiens=commanding (pres. ptc.); duodecim=twelve; discipulis=disciples (dat.); transiit=he departed; inde=from there; doceret=to teach (subj.); prædicaret=to preach (subj.); civitatibus=cities (abl.)
+     → And it came to pass, when Jesus had finished commanding his twelve disciples, that he departed from there to teach and preach in their cities.
+
+11:2 Joannes autem cum audisset in vinculis opera Christi, mittens duos de discipulis suis,
+     Joannes autem cum audisset in vinculis opera Christi | mittens duos de discipulis suis
+     Joannes=John; audisset=he heard (plup. subj.); vinculis=in chains (abl.); opera=the works/deeds; Christi=of Christ (gen.); mittens=sending (pres. ptc.); duos=two; de discipulis=of his disciples
+     → Now John, when he had heard in chains of the works of Christ, sending two of his disciples,
+
+11:3 ait illi: Tu es, qui venturus es, an alium exspectamus?
+     ait illi | Tu es, qui venturus es | an alium exspectamus
+     ait=he said; illi=to him; Tu es=you are; venturus es=who are to come; an=or; alium=another (acc.); exspectamus=are we expecting
+     → said to him: Art thou he that art to come, or do we look for another?
+
+11:4 Et respondens Jesus ait illis: Euntes renuntiate Joanni quæ audistis, et vidistis.
+     Et respondens Jesus ait illis | Euntes renuntiate Joanni | quæ audistis, et vidistis
+     respondens=answering (pres. ptc.); ait=said; illis=to them; euntes=go (pres. ptc.); renuntiate=report/announce (2nd pl. imper.); Joanni=to John (dat.); quæ=what (fem.); audistis=you heard; vidistis=you saw
+     → And Jesus answering said to them: Go and report to John what you have heard and seen.
+
+11:5 Cæci vident, claudi ambulant, leprosi mundantur, surdi audiunt, mortui resurgunt, pauperes evangelizantur:
+     Cæci vident | claudi ambulant | leprosi mundantur | surdi audiunt | mortui resurgunt | pauperes evangelizantur
+     cæci=the blind; vident=see; claudi=the lame; ambulant=walk; leprosi=lepers; mundantur=are cleansed; surdi=the deaf; audiunt=hear; mortui=the dead; resurgunt=rise; pauperes=the poor; evangelizantur=are evangelized/have good news preached
+     → The blind see, the lame walk, the lepers are cleansed, the deaf hear, the dead rise, the poor have the gospel preached to them.
+
+11:6 et beatus est, qui non fuerit scandalizatus in me.
+     et beatus est | qui non fuerit scandalizatus in me
+     beatus=blessed; fuerit scandalizatus=has been scandalized/offended (perf. subj.); in me=in me (abl.)
+     → And blessed is he who is not scandalized by me.
+
+11:7 Illis autem abeuntibus, cœpit Jesus dicere ad turbas de Joanne: Quid existis in desertum videre? arundinem vento agitatam?
+     Illis autem abeuntibus | cœpit Jesus dicere ad turbas de Joanne | Quid existis in desertum videre | arundinem vento agitatam
+     illis abeuntibus=as they were going (abl. abs.); cœpit=he began; dicere=to speak; turbas=crowds (acc.); de Joanne=about John; quid existis=why did you go out; desertum=the desert; videre=to see; arundinem=a reed (acc.); vento agitatam=shaken by the wind (acc. fem. ptc.)
+     → But as they were going, Jesus began to speak to the crowds about John: Why did you go out into the desert to see? A reed shaken by the wind?
+
+11:8 Sed quid existis videre? hominem mollibus vestitum? Ecce qui mollibus vestiuntur, in domibus regum sunt.
+     Sed quid existis videre | hominem mollibus vestitum | Ecce qui mollibus vestiuntur, in domibus regum sunt
+     sed quid=but what; existis=did you go out; hominem=a man (acc.); mollibus vestitum=clothed in soft garments (abl.); qui mollibus vestiuntur=those clothed in soft garments; domibus=in houses; regum=of kings (gen.)
+     → But what did you go out to see? A man clothed in soft garments? Behold, those clothed in soft garments are in the houses of kings.
+
+11:9 Sed quid existis videre? prophetam? Etiam dico vobis, et plus quam prophetam.
+     Sed quid existis videre | prophetam | Etiam dico vobis | et plus quam prophetam
+     sed quid existis=but what did you go out; videre=to see; prophetam=a prophet (acc.); etiam=yes; dico vobis=I say to you; plus=more; quam prophetam=than a prophet
+     → But what did you go out to see? A prophet? Yes, I say to you, and more than a prophet.
+
+11:10 Hic est enim de quo scriptum est: Ecce ego mitto angelum meum ante faciem tuam, qui præparabit viam tuam ante te.
+     Hic est enim de quo scriptum est | Ecce ego mitto angelum meum ante faciem tuam | qui præparabit viam tuam ante te
+     hic est=this is; de quo=of whom; scriptum est=it has been written; ecce ego mitto=behold I send; angelum meum=my angel (acc.); ante faciem tuam=before your face (acc.); qui=who (nom.); præparabit=will prepare; viam=the way (acc.); ante te=before you (acc.)
+     → For this is he of whom it is written: Behold, I send my angel before your face, who will prepare your way before you.
+
+11:11 Amen dico vobis, non surrexit inter natos mulierum maior Joanne Baptista: qui autem minor est in regno cælorum, maior est illo.
+     Amen dico vobis | non surrexit inter natos mulierum | maior Joanne Baptista | qui autem minor est in regno cælorum | maior est illo
+     amen=amen; dico vobis=I say to you; surrexit=has arisen (perf.); natos mulierum=those born of women; maior=greater; Joanne Baptista=John the Baptist (abl.); minor est=is lesser; regno cælorum=in the kingdom of heaven; maior est=is greater; illo=than him (abl.)
+     → Amen I say to you, there has not arisen among those born of women a greater than John the Baptist. Yet he who is least in the kingdom of heaven is greater than he.
+
+11:12 A diebus autem Joannis Baptistæ usque nunc, regnum cælorum vim patitur, et violenti rapiunt illud.
+     A diebus autem Joannis Baptistæ usque nunc | regnum cælorum vim patitur | et violenti rapiunt illud
+     a diebus=from the days; Joannis Baptistæ=of John the Baptist (gen.); usque nunc=until now; regnum cælorum=the kingdom of heaven; vim patitur=suffers violence (acc.); violenti=the violent; rapiunt=seize (3rd pl.); illud=it (acc. neut.)
+     → From the days of John the Baptist until now, the kingdom of heaven suffers violence, and the violent seize it.
+
+11:13 Omnes enim prophetæ et lex usque ad Joannem prophetaverunt:
+     Omnes enim prophetæ et lex | usque ad Joannem prophetaverunt
+     omnes=all; prophetæ=prophets; et lex=and the law; usque ad Joannem=until John; prophetaverunt=prophesied (perf.)
+     → For all the prophets and the law prophesied until John.
+
+11:14 et si vultis recipere, ipse est Elias, qui venturus est.
+     et si vultis recipere | ipse est Elias | qui venturus est
+     si vultis=if you wish; recipere=to receive; ipse=he himself; est Elias=is Elijah; qui venturus est=who is to come
+     → And if you are willing to receive it, he is Elijah who is to come.
+
+11:15 Qui habet aures audiendi, audiat.
+     Qui habet aures audiendi | audiat
+     qui habet aures=he who has ears; audiendi=of hearing; audiat=let him hear (3rd sing. subj.)
+     → He who has ears to hear, let him hear.
+
+11:16 Cui autem similem æstimabo generationem istam? Similis est pueris sedentibus in foro: qui clamantes coæqualibus
+     Cui autem similem æstimabo generationem istam | Similis est pueris sedentibus in foro | qui clamantes coæqualibus
+     cui similem=to what similar; æstimabo=shall I compare (1st sing. fut.); generationem istam=this generation (acc.); similis est=is like; pueris=to children (dat.); sedentibus=sitting (ptc. dat.); foro=in the marketplace; qui clamantes=who crying out; coæqualibus=to their peers (dat.)
+     → But to what shall I compare this generation? It is like to children sitting in the marketplace, who cry out to their companions.
+
+11:17 dicunt: Cecinimus vobis, et non saltastis: lamentavimus, et non planxistis.
+     dicunt | Cecinimus vobis, et non saltastis | lamentavimus, et non planxistis
+     dicunt=they say; cecinimus=we piped/sang; vobis=to you; saltastis=you danced; lamentavimus=we wailed; planxistis=you mourned
+     → Saying: We have piped to you, and you have not danced. We have lamented, and you have not mourned.
+
+11:18 Venit enim Joannes neque manducans, neque bibens, et dicunt: Dæmonium habet.
+     Venit enim Joannes | neque manducans, neque bibens | et dicunt | Dæmonium habet
+     venit=came; neque manducans neque bibens=neither eating nor drinking; dicunt=they say; dæmonium=a demon (acc.); habet=he has
+     → For John came neither eating nor drinking, and they say: He has a demon.
+
+11:19 Venit Filius hominis manducans, et bibens, et dicunt: Ecce homo vorax, et potator vini, publicanorum et peccatorum amicus. Et justificata est sapientia a filiis suis.
+     Venit Filius hominis manducans, et bibens | et dicunt | Ecce homo vorax, et potator vini, publicanorum et peccatorum amicus | Et justificata est sapientia a filiis suis
+     venit=came; filius hominis=the Son of Man; manducans et bibens=eating and drinking; vorax=gluttonous; potator vini=a drinker of wine; publicanorum et peccatorum amicus=a friend of publicans and sinners (gen.); justificata est=is vindicated; sapientia=wisdom; filiis=by her children (abl.)
+     → The Son of Man came eating and drinking, and they say: Behold a man, a glutton and a drinker of wine, a friend of publicans and sinners. And wisdom is justified by her children.
+
+11:20 Tunc cœpit exprobrare civitatibus, in quibus factæ sunt plurimæ virtutes ejus, quia non egissent pœnitentiam:
+     Tunc cœpit exprobrare civitatibus | in quibus factæ sunt plurimæ virtutes ejus | quia non egissent pœnitentiam
+     tunc=then; cœpit=he began; exprobrare=to upbraid/reproach; civitatibus=to cities (dat.); in quibus=in which; factæ sunt=had been wrought; plurimæ virtutes=many mighty works; ejus=his (gen.); quia=because; egissent=they had done (plup. subj.); pœnitentiam=penance
+     → Then he began to upbraid the cities in which very many of his mighty works had been done, because they had not done penance.
+
+11:21 Væ tibi Corozain, væ tibi Bethsaida: quia, si in Tyro et Sidone factæ essent virtutes quæ factæ sunt in vobis, olim in cilicio et cinere pœnitentiam egissent.
+     Væ tibi Corozain, væ tibi Bethsaida | quia, si in Tyro et Sidone factæ essent virtutes quæ factæ sunt in vobis | olim in cilicio et cinere pœnitentiam egissent
+     væ=woe; tibi=to you; Corozain=Chorazin; Bethsaida=Bethsaida; si factæ essent=if had been done (plup. subj.); virtutes=mighty works (nom. fem. pl.); in Tyro et Sidone=in Tyre and Sidon; olim=long ago; cilicio et cinere=in sackcloth and ashes (abl.); egissent=they would have done
+     → Woe to thee, Chorazin! Woe to thee, Bethsaida! For if in Tyre and Sidon had been done the mighty works that have been done in you, they would long ago have done penance in sackcloth and ashes.
+
+11:22 Verumtamen dico vobis: Tyro et Sidoni remissius erit in die judicii, quam vobis.
+     Verumtamen dico vobis | Tyro et Sidoni remissius erit in die judicii | quam vobis
+     verumtamen=nevertheless; dico vobis=I say to you; Tyro et Sidoni=for Tyre and Sidon (dat.); remissius erit=it will be more tolerable; die judicii=on the day of judgment (abl.); quam=than; vobis=you (dat.)
+     → Nevertheless I say to you, it will be more tolerable for Tyre and Sidon on the day of judgment than for you.
+
+11:23 Et tu Capharnaum, numquid usque in cælum exaltaberis? usque in infernum descendes, quia si in Sodomis factæ fuissent virtutes quæ factæ sunt in te, forte mansissent usque in hanc diem.
+     Et tu Capharnaum | numquid usque in cælum exaltaberis | usque in infernum descendes | quia si in Sodomis factæ fuissent virtutes quæ factæ sunt in te | forte mansissent usque in hanc diem
+     tu=you; Capharnaum=Capernaum; numquid=shall you; usque in cælum=up to heaven (acc.); exaltaberis=be exalted (2nd sing. fut.); usque in infernum=down to hell; descendes=you shall descend; si factæ fuissent=if had been done (plup. subj.); sodomis=in Sodom (abl.); forte=perhaps; mansissent=they would have remained; usque in hanc diem=until this day
+     → And thou, Capernaum, shalt thou be exalted up to heaven? Thou shalt go down even to hell. For if in Sodom had been done the mighty works that have been done in thee, perhaps it would have remained until this day.
+
+11:24 Verumtamen dico vobis, quia terræ Sodomorum remissius erit in die judicii, quam tibi.
+     Verumtamen dico vobis | quia terræ Sodomorum remissius erit in die judicii | quam tibi
+     verumtamen=nevertheless; terræ Sodomorum=for the land of Sodom (dat.); remissius erit=it will be more tolerable; die judicii=on the day of judgment; tibi=than you (dat.)
+     → Nevertheless I say to you, that it will be more tolerable for the land of Sodom on the day of judgment, than for thee.
+
+11:25 In illo tempore respondens Jesus dixit: Confiteor tibi, Pater, Domine cæli et terræ, quia abscondisti hæc a sapientibus, et prudentibus, et revelasti ea parvulis.
+     In illo tempore respondens Jesus dixit | Confiteor tibi, Pater, Domine cæli et terræ | quia abscondisti hæc a sapientibus, et prudentibus | et revelasti ea parvulis
+     in illo tempore=at that time; respondens=answering (pres. ptc.); dixit=he said; confiteor=I give thanks/praise (1st sing.); tibi=to you; pater=father; domine=Lord; cæli et terræ=of heaven and earth (gen.); abscondisti=you have hidden; hæc=these things; sapientibus et prudentibus=from the wise and prudent (abl.); revelasti=you have revealed; ea=them; parvulis=to the little ones (dat.)
+     → At that time Jesus answered and said: I give thee praise, O Father, Lord of heaven and earth, because thou hast hidden these things from the wise and prudent, and hast revealed them to the little ones.
+
+11:26 Ita Pater: quoniam sic fuit placitum ante te.
+     Ita Pater | quoniam sic fuit placitum ante te
+     ita=yes; pater=father; quoniam=for; sic=thus; fuit placitum=it has seemed good; ante te=before you (acc.)
+     → Yea, Father, for so it hath seemed good in thy sight.
+
+11:27 Omnia mihi tradita sunt a Patre meo. Et nemo novit Filium, nisi Pater: neque Patrem quis novit, nisi Filius, et cui voluerit Filius revelare.
+     Omnia mihi tradita sunt a Patre meo | Et nemo novit Filium, nisi Pater | neque Patrem quis novit, nisi Filius, et cui voluerit Filius revelare
+     omnia=all things; mihi=to me; tradita sunt=have been delivered; a patre meo=by my Father (abl.); nemo=no one; novit=knows; filium=the Son (acc.); nisi=except; pater=the Father; patrem=the Father (acc.); quis=anyone; nisi filius=except the Son; cui voluerit=to whomever he wishes (dat.); revelare=to reveal
+     → All things are delivered to me by my Father. And no one knoweth the Son but the Father: neither doth any one know the Father but the Son, and he to whom the Son will reveal him.
+
+11:28 Venite ad me omnes qui laboratis, et onerati estis, et ego reficiam vos.
+     Venite ad me | omnes qui laboratis, et onerati estis | et ego reficiam vos
+     venite=come (2nd pl. imper.); ad me=to me; omnes=all; qui laboratis=who labor; onerati estis=who are burdened (perf. ptc. nom.); ego=I; reficiam=will refresh (1st sing. fut.); vos=you
+     → Come to me all you that labor, and are burdened, and I will refresh you.
+
+11:29 Tollite jugum meum super vos, et discite a me, quia mitis sum, et humilis corde: et invenietis requiem animabus vestris.
+     Tollite jugum meum super vos | et discite a me | quia mitis sum, et humilis corde | et invenietis requiem animabus vestris
+     tollite=take (2nd pl. imper.); jugum meum=my yoke (acc.); super vos=upon you; discite=learn (2nd pl. imper.); a me=from me; mitis=meek; humilis corde=humble of heart (abl.); invenietis=you shall find (2nd pl. fut.); requiem=rest (acc.); animabus vestris=for your souls (dat.)
+     → Take up my yoke upon you, and learn of me, because I am meek, and humble of heart: and you shall find rest for your souls.
+
+11:30 Jugum enim meum suave est, et onus meum leve.
+     Jugum enim meum suave est | et onus meum leve
+     jugum meum=my yoke (nom.); suave=sweet; est=is; onus meum=my burden (nom.); leve=light
+     → For my yoke is easy, and my burden light.

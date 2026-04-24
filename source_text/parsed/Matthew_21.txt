@@ -1,0 +1,239 @@
+Evangelium secundum Matthæum — Capitulum 21 (parsed)
+
+Format per verse:
+  [ref] Latin original
+        phrase | phrase | phrase       (how the sentence breaks up)
+        word=meaning; ...              (gloss of non-obvious words)
+        → English translation
+-----------------------------------------------------------------
+
+21:1 Et cum appropinquassent Jerosolymis, et venissent Bethphage ad montem Oliveti: tunc Jesus misit duos discipulos,
+     Et cum appropinquassent Jerosolymis, et venissent Bethphage ad montem Oliveti | tunc Jesus misit duos discipulos
+     cum appropinquassent=when they had drawn nigh (subj.); Jerosolymis=to Jerusalem; venissent=they came (subj.); Bethphage=Bethphage (place); montem Oliveti=the mount of Olives; tunc=then; misit=he sent (perf.); duos discipulos=two disciples
+     → And when they drew nigh to Jerusalem, and came to Bethphage, to the mount of Olives, then Jesus sent two disciples,
+
+21:2 dicens eis: Ite in castellum, quod contra vos est, et statim invenietis asinam alligatam, et pullum cum ea: solvite, et adducite mihi:
+     dicens eis | Ite in castellum, quod contra vos est | et statim invenietis asinam alligatam, et pullum cum ea | solvite, et adducite mihi
+     dicens=saying (ptc.); castellum=village; quod contra vos est=which is over against you; statim=straightway; invenietis=you will find (fut.); asinam alligatam=an ass tied; pullum cum ea=a colt with her; solvite=loose (imperative); adducite mihi=bring to me
+     → Saying to them: Go ye into the village that is over against you, and immediately you shall find an ass tied, and a colt with her: loose them and bring them to me:
+
+21:3 et si quis vobis aliquid dixerit, dicite quia Dominus his opus habet: et confestim dimittet eos.
+     et si quis vobis aliquid dixerit | dicite quia Dominus his opus habet | et confestim dimittet eos
+     si quis=if any one; aliquid dixerit=shall say anything (perf. subj.); dicite=say (imperative); dominus=the lord; his opus habet=hath need of them; confestim=straightway; dimittet=he will send them (fut.)
+     → And if any man shall say anything to you, say ye, that the Lord hath need of them: and immediately he will let them go.
+
+21:4 Hoc autem totum factum est, ut adimpleretur quod dictum est per prophetam dicentem:
+     Hoc autem totum factum est | ut adimpleretur quod dictum est per prophetam dicentem
+     hoc totum=all this; factum est=was done; ut adimpleretur=that it might be fulfilled (subj.); dictum est=was spoken; per prophetam=by the prophet; dicentem=saying (ptc.)
+     → Now all this was done that it might be fulfilled which was spoken by the prophet, saying:
+
+21:5 Dicite filiæ Sion: Ecce rex tuus venit tibi mansuetus, sedens super asinam, et pullum filium subjugalis.
+     Dicite filiæ Sion | Ecce rex tuus venit tibi mansuetus | sedens super asinam, et pullum filium subjugalis
+     dicite=say (imperative); filiæ Sion=O daughter of Sion; ecce=behold; rex tuus=thy king; venit tibi=cometh to thee; mansuetus=meek; sedens=sitting (ptc.); super asinam=upon an ass; pullum filium subjugalis=the colt of a beast of burden
+     → Tell ye the daughter of Sion: Behold thy king cometh to thee, meek, and sitting upon an ass, and a colt the foal of a beast of burden.
+
+21:6 Euntes autem discipuli fecerunt sicut præcepit illis Jesus.
+     Euntes autem discipuli fecerunt sicut præcepit illis Jesus
+     euntes autem=and the disciples going; fecerunt=did (perf.); sicut=as; præcepit=he had commanded (perf.); illis=to them
+     → And the disciples going, did as Jesus commanded them.
+
+21:7 Et adduxerunt asinam, et pullum: et imposuerunt super eos vestimenta sua, et eum desuper sedere fecerunt.
+     Et adduxerunt asinam, et pullum | et imposuerunt super eos vestimenta sua | et eum desuper sedere fecerunt
+     adduxerunt=they brought (perf.); asinam et pullum=the ass and the colt; imposuerunt=they put (perf.); super eos=upon them; vestimenta sua=their garments; eum desuper=him upon them; sedere fecerunt=they caused to sit
+     → And they brought the ass and the colt, and laid their garments upon them, and made him sit thereon.
+
+21:8 Plurima autem turba straverunt vestimenta sua in via: alii autem cædebant ramos de arboribus, et sternebant in via:
+     Plurima autem turba straverunt vestimenta sua in via | alii autem cædebant ramos de arboribus, et sternebant in via
+     plurima turba=most of the multitude; straverunt=spread (perf.); vestimenta sua=their garments; via=the way; alii cædebant=others cut (imperf.); ramos=branches; de arboribus=from the trees; sternebant=they strewed (imperf.); via=the way
+     → And most of the multitude spread their garments in the way: and others cut boughs from the trees, and strewed them in the way:
+
+21:9 turbæ autem, quæ præcedebant, et quæ sequebantur, clamabant, dicentes: Hosanna filio David: benedictus, qui venit in nomine Domini: hosanna in altissimis.
+     turbæ autem, quæ præcedebant, et quæ sequebantur | clamabant, dicentes | Hosanna filio David | benedictus, qui venit in nomine Domini | hosanna in altissimis
+     turbæ quæ præcedebant=the multitudes that went before; quæ sequebantur=that followed; clamabant=cried out (imperf.); dicentes=saying; hosanna filio David=Hosanna to the son of David; benedictus=blessed; qui venit=who cometh; in nomine Domini=in the name of the Lord; hosanna in altissimis=Hosanna in the highest
+     → And the multitudes that went before and that followed, cried, saying: Hosanna to the son of David: blessed is he that cometh in the name of the Lord: Hosanna in the highest.
+
+21:10 Et cum intrasset Jerosolymam, commota est universa civitas, dicens: Quis est hic?
+     Et cum intrasset Jerosolymam | commota est universa civitas | dicens | Quis est hic?
+     cum intrasset=when he had entered (subj.); Jerosolymam=Jerusalem; commota est=was moved/stirred (perf.); universa civitas=the whole city; quis est hic=who is this
+     → And when he was come into Jerusalem, the whole city was moved, saying: Who is this?
+
+21:11 Populi autem dicebant: Hic est Jesus propheta a Nazareth Galilææ.
+     Populi autem dicebant | Hic est Jesus propheta | a Nazareth Galilææ
+     populi=the people; dicebant=said (imperf.); hic est Jesus propheta=this is Jesus the prophet; a Nazareth=from Nazareth; Galilææ=of Galilee
+     → But the people said: This is Jesus the prophet, from Nazareth of Galilee.
+
+21:12 Et intravit Jesus in templum Dei, et ejiciebat omnes vendentes et ementes in templo, et mensas numulariorum, et cathedras vendentium columbas evertit:
+     Et intravit Jesus in templum Dei | et ejiciebat omnes vendentes et ementes in templo | et mensas numulariorum, et cathedras vendentium columbas evertit
+     intravit=he entered (perf.); templum Dei=the temple of God; ejiciebat=he cast out (imperf.); vendentes et ementes=those that sold and bought; mensas numulariorum=the tables of the money changers; cathedras vendentium columbas=the chairs of them that sold doves; evertit=he overturned (perf.)
+     → And Jesus went into the temple of God, and cast out all them that sold and bought in the temple, and overthrew the tables of the money changers, and the chairs of them that sold doves:
+
+21:13 et dicit eis: Scriptum est: Domus mea domus orationis vocabitur: vos autem fecistis illam speluncam latronum.
+     et dicit eis | Scriptum est | Domus mea domus orationis vocabitur | vos autem fecistis illam speluncam latronum
+     dicit=he said; scriptum est=it is written; domus mea domus orationis vocabitur=my house shall be called a house of prayer; vos autem fecistis=but you have made; illam speluncam latronum=it a den of thieves
+     → And he saith to them: It is written: My house shall be called the house of prayer: but you have made it a den of thieves.
+
+21:14 Et accesserunt ad eum cæci, et claudi in templo: et sanavit eos.
+     Et accesserunt ad eum cæci, et claudi | in templo | et sanavit eos
+     accesserunt=came (perf.); cæci=the blind; claudi=the lame; in templo=in the temple; sanavit=he healed (perf.)
+     → And the blind and the lame came to him in the temple, and he healed them.
+
+21:15 Videntes autem principes sacerdotum et scribæ mirabilia quæ fecit, et pueros clamantes in templo, et dicentes: Hosanna filio David: indignati sunt,
+     Videntes autem principes sacerdotum et scribæ mirabilia quæ fecit | et pueros clamantes in templo, et dicentes | Hosanna filio David | indignati sunt
+     videntes=seeing (ptc.); principes sacerdotum=the chief priests; scribæ=the scribes; mirabilia quæ fecit=the wonderful things he did; pueros clamantes=boys crying out; in templo=in the temple; hosanna filio David=Hosanna to the son of David; indignati sunt=they were indignant
+     → And the chief priests and scribes saw the wonderful things that he did, and the children crying in the temple, and saying: Hosanna to the son of David: and they were moved with indignation,
+
+21:16 et dixerunt ei: Audis quid isti dicunt? Jesus autem dixit eis: Utique. Numquam legistis: Quia ex ore infantium et lactentium perfecisti laudem?
+     et dixerunt ei | Audis quid isti dicunt? | Jesus autem dixit eis | Utique | Numquam legistis | Quia ex ore infantium et lactentium perfecisti laudem?
+     dixerunt=they said (perf.); audis=hearest thou; quid isti dicunt=what these say; utique=yea; numquam legistis=have you never read; quia=that; ex ore infantium=out of the mouth of infants; lactentium=of sucklings; perfecisti laudem=thou hast perfected praise
+     → And said to him: Hearest thou what these say? And Jesus said to them: Yea: have you never read: Out of the mouth of infants and sucklings thou hast perfected praise?
+
+21:17 Et relictis illis, abiit foras extra civitatem in Bethaniam: ibique mansit.
+     Et relictis illis | abiit foras extra civitatem | in Bethaniam | ibique mansit
+     relictis=leaving (ptc.); illis=them; abiit foras=he went out; extra civitatem=outside the city; in Bethaniam=to Bethany; ibique mansit=and there he remained
+     → And leaving them, he went out of the city into Bethany: and there he lodged.
+
+21:18 Mane autem revertens in civitatem, esuriit.
+     Mane autem revertens in civitatem | esuriit
+     mane=in the morning; revertens=returning (ptc.); civitatem=the city; esuriit=he was hungry (perf.)
+     → And in the morning returning into the city, he was hungry.
+
+21:19 Et videns fici arborem unam secus viam, venit ad eam: et nihil invenit in ea nisi folia tantum, et ait illi: Numquam ex te fructus nascatur in sempiternum. Et arefacta est continuo ficulnea.
+     Et videns fici arborem unam secus viam | venit ad eam | et nihil invenit in ea nisi folia tantum | et ait illi | Numquam ex te fructus nascatur in sempiternum | Et arefacta est continuo ficulnea
+     videns=seeing (ptc.); fici arborem=a fig tree; unam=one; secus viam=by the wayside; venit=he came; nihil invenit=he found nothing; nisi folia tantum=but leaves only; numquam ex te fructus nascatur=let no fruit ever grow; sempiternum=forever; arefacta est=it withered (perf.); continuo=straightway; ficulnea=the fig tree
+     → And seeing a certain fig tree by the way side, he came to it, and found nothing on it but leaves only, and he said to it: May no fruit grow on thee henceforward for ever. And immediately the fig tree withered away.
+
+21:20 Et videntes discipuli, mirati sunt, dicentes: Quomodo continuo aruit?
+     Et videntes discipuli | mirati sunt, dicentes | Quomodo continuo aruit?
+     videntes discipuli=the disciples seeing; mirati sunt=they marveled (perf.); dicentes=saying; quomodo=how; continuo=immediately; aruit=did it wither
+     → And the disciples seeing it, wondered, saying: How is it presently withered?
+
+21:21 Respondens autem Jesus, ait eis: Amen dico vobis, si habueritis fidem, et non hæsitaveritis, non solum de ficulnea facietis, sed et si monti huic dixeritis: Tolle, et jacta te in mare, fiet.
+     Respondens autem Jesus, ait eis | Amen dico vobis | si habueritis fidem, et non hæsitaveritis | non solum de ficulnea facietis | sed et si monti huic dixeritis | Tolle, et jacta te in mare | fiet
+     respondens=answering (ptc.); amen dico vobis=amen I say to you; habueritis fidem=you have faith (perf. subj.); non hæsitaveritis=you waver not (perf. subj.); de ficulnea facietis=you shall do to the fig tree; si monti huic dixeritis=if you shall say to this mountain; tolle=remove (imperative); jacta te=cast thyself (imperative); in mare=into the sea; fiet=it shall be done
+     → And Jesus answering, said to them: Amen I say to you, if you have faith, and waver not, not only this shall you do to the fig tree, but also if you shall say to this mountain: Take up and cast thyself into the sea, it shall be done.
+
+21:22 Et omnia quæcumque petieritis in oratione credentes, accipietis.
+     Et omnia quæcumque petieritis in oratione credentes | accipietis
+     omnia quæcumque petieritis=all things whatsoever you shall ask (perf. subj.); in oratione=in prayer; credentes=believing (ptc.); accipietis=you shall receive (fut.)
+     → And all things, whatsoever you shall ask in prayer, believing, you shall receive.
+
+21:23 Et cum venisset in templum, accesserunt ad eum docentem principes sacerdotum, et seniores populi, dicentes: In qua potestate hæc facis? et quis tibi dedit hanc potestatem?
+     Et cum venisset in templum | accesserunt ad eum docentem | principes sacerdotum, et seniores populi | dicentes | In qua potestate hæc facis? | et quis tibi dedit hanc potestatem?
+     cum venisset=when he came (subj.); templum=the temple; accesserunt=came (perf.); docentem=teaching (ptc.); principes sacerdotum=chief priests; seniores populi=elders of the people; in qua potestate=by what authority; hæc facis=dost thou these things; quis tibi dedit=who gave to thee; hanc potestatem=this authority
+     → And when he was come into the temple, there came to him, as he was teaching, the chief priests and the ancients of the people, saying: By what authority dost thou these things? And who hath given thee this authority?
+
+21:24 Respondens Jesus dixit eis: Interrogabo vos et ego unum sermonem: quem si dixeritis mihi, et ego vobis dicam in qua potestate hæc facio.
+     Respondens Jesus dixit eis | Interrogabo vos et ego unum sermonem | quem si dixeritis mihi | et ego vobis dicam in qua potestate hæc facio
+     respondens=answering (ptc.); interrogabo=I will ask (fut.); vos et ego=you and I; unum sermonem=one word; quem si dixeritis=which if you shall tell (perf. subj.); mihi=me; ego vobis dicam=I will tell you; in qua potestate=by what authority; facio=I do
+     → Jesus answering, said to them: I also will ask you one word, which if you tell me, I in like manner will tell you by what authority I do these things.
+
+21:25 Baptismus Joannis unde erat? e cælo, an ex hominibus? At illi cogitabant inter se, dicentes:
+     Baptismus Joannis unde erat? | e cælo, an ex hominibus? | At illi cogitabant inter se, dicentes
+     baptismus Joannis=John's baptism; unde erat=whence was it; e cælo=from heaven; an ex hominibus=or from men; cogitabant inter se=they thought among themselves; dicentes=saying
+     → The baptism of John, whence was it? From heaven or from men? But they thought among themselves, saying:
+
+21:26 Si dixerimus, e cælo, dicet nobis: Quare ergo non credidistis illi? Si autem dixerimus, ex hominibus, timemus turbam: omnes enim habebant Joannem sicut prophetam.
+     Si dixerimus, e cælo | dicet nobis | Quare ergo non credidistis illi? | Si autem dixerimus, ex hominibus | timemus turbam | omnes enim habebant Joannem sicut prophetam
+     si dixerimus=if we say; e cælo=from heaven; dicet nobis=he will say to us; quare ergo=why then; non credidistis=did you not believe (perf.); illi=him; si autem dixerimus=if we say; ex hominibus=from men; timemus turbam=we fear the multitude; habebant Joannem=held John; sicut prophetam=as a prophet
+     → If we say, from heaven, he will say to us: Why then did you not believe him? But if we say, from men, we are afraid of the multitude: for all held John as a prophet.
+
+21:27 Et respondentes Jesu, dixerunt: Nescimus. Ait illis et ipse: Nec ego dico vobis in qua potestate hæc facio.
+     Et respondentes Jesu | dixerunt | Nescimus | Ait illis et ipse | Nec ego dico vobis in qua potestate hæc facio
+     respondentes=answering (ptc.); nescimus=we know not; ait illis=he said to them; ipse=he himself; nec ego dico=neither do I tell; vobis=you; in qua potestate=by what authority; facio=I do
+     → And answering Jesus, they said: We know not. He said to them: Neither do I tell you by what authority I do these things.
+
+21:28 Quid autem vobis videtur? Homo quidam habebat duos filios, et accedens ad primum, dixit: Fili, vade hodie, operare in vinea mea.
+     Quid autem vobis videtur? | Homo quidam habebat duos filios | et accedens ad primum | dixit | Fili, vade hodie, operare in vinea mea
+     quid vobis videtur=what think you; homo quidam=a certain man; habebat duos filios=had two sons; accedens ad primum=coming to the first; fili=son (voc.); vade hodie=go today (imperative); operare=work (imperative); vinea mea=my vineyard
+     → But what think you? A certain man had two sons, and coming to the first, he said: Son, go work to day in my vineyard.
+
+21:29 Ille autem respondens, ait: Nolo. Postea autem, pœnitentia motus, abiit.
+     Ille autem respondens, ait | Nolo | Postea autem, pœnitentia motus, abiit
+     respondens=answering (ptc.); nolo=I will not; postea=afterward; pœnitentia motus=moved with repentance (ptc.); abiit=he went (perf.)
+     → And he answering said: I will not. But afterward, being moved with repentance, he went.
+
+21:30 Accedens autem ad alterum, dixit similiter. At ille respondens, ait: Eo, domine, et non ivit:
+     Accedens autem ad alterum | dixit similiter | At ille respondens | ait | Eo, domine | et non ivit
+     accedens ad alterum=coming to the other; dixit similiter=he said likewise; at ille respondens=but he answering; eo domine=I go, sir (fut.); et non ivit=and went not (perf.)
+     → And coming to the second, he said in like manner. And he answering, said: I go, sir. And he went not.
+
+21:31 quis ex duobus fecit voluntatem patris? Dicunt ei: Primus. Dicit illis Jesus: Amen dico vobis, quia publicani et meretrices præcedent vos in regnum Dei.
+     quis ex duobus fecit voluntatem patris? | Dicunt ei | Primus | Dicit illis Jesus | Amen dico vobis | quia publicani et meretrices præcedent vos in regnum Dei
+     quis ex duobus=which of the two; fecit voluntatem patris=did the father's will (perf.); dicunt=they say; primus=the first; dicit illis=he said to them; publicani=the publicans; meretrices=harlots; præcedent=shall go before; regnum Dei=the kingdom of God
+     → Which of the two did the father's will? They say to him: The first. Jesus said to them: Amen I say to you, that the publicans and harlots shall go into the kingdom of God before you.
+
+21:32 Venit enim ad vos Joannes in via justitiæ, et non credidistis ei: publicani autem et meretrices crediderunt ei: vos autem videntes nec pœnitentiam habuistis postea, ut crederetis ei.
+     Venit enim ad vos Joannes | in via justitiæ | et non credidistis ei | publicani autem et meretrices crediderunt ei | vos autem videntes | nec pœnitentiam habuistis postea | ut crederetis ei
+     venit=came (perf.); joannes=John; in via justitiæ=in the way of justice; credidistis=you believed (perf.); ei=him; publicani et meretrices=publicans and harlots; crediderunt=they believed (perf.); videntes=seeing (ptc.); nec pœnitentiam habuistis=you had not repentance; postea=afterward; ut crederetis=that you might believe (subj.)
+     → For John came to you in the way of justice, and you believed him not; but the publicans and the harlots believed him: but you, seeing it, did not even afterwards repent, that you might believe him.
+
+21:33 Aliam parabolam audite: Homo erat paterfamilias, qui plantavit vineam, et sepem circumdedit ei, et fodit in ea torcular, et ædificavit turrim, et locavit eam agricolis, et peregre profectus est.
+     Aliam parabolam audite | Homo erat paterfamilias, qui plantavit vineam, et sepem circumdedit ei, et fodit in ea torcular, et ædificavit turrim | et locavit eam agricolis | et peregre profectus est
+     aliam parabolam=another parable; audite=hear (imperative); paterfamilias=a householder; plantavit=he planted (perf.); vineam=a vineyard; sepem circumdedit=he hedged it round (perf.); fodit=he dug (perf.); torcular=a winepress; ædificavit turrim=he built a tower; locavit=he let out (perf.); agricolis=to husbandmen; peregre profectus est=he went abroad
+     → Hear ye another parable. There was a man, a householder, who planted a vineyard, and made a hedge round about it, and dug in it a winepress, and built a tower, and let it out to husbandmen; and went into a far country.
+
+21:34 Cum autem tempus fructuum appropinquasset, misit servos suos ad agricolas, ut acciperent fructus ejus.
+     Cum autem tempus fructuum appropinquasset | misit servos suos ad agricolas | ut acciperent fructus ejus
+     cum tempus fructuum appropinquasset=when the season of the fruits drew nigh (subj.); misit servos=he sent servants (perf.); agricolas=to the husbandmen; ut acciperent=that they might receive (subj.); fructus ejus=his fruits
+     → Now when the time of the fruits drew nigh, he sent his servants to the husbandmen, that they might receive the fruits thereof.
+
+21:35 Et agricolæ, apprehensis servis ejus, alium ceciderunt, alium occiderunt, alium vero lapidaverunt.
+     Et agricolæ | apprehensis servis ejus | alium ceciderunt | alium occiderunt | alium vero lapidaverunt
+     agricolæ=the husbandmen; apprehensis=having seized (ptc. abl.); servis=the servants; alium ceciderunt=they beat one (perf.); occiderunt=they killed (perf.); lapidaverunt=they stoned (perf.)
+     → And the husbandmen seized his servants, and beat one, and killed another, and stoned another.
+
+21:36 Iterum misit alios servos plures prioribus, et fecerunt illis similiter.
+     Iterum misit alios servos plures prioribus | et fecerunt illis similiter
+     iterum=again; misit=he sent (perf.); servos plures=more servants; prioribus=than the former; fecerunt illis similiter=they did to them likewise
+     → Again he sent other servants more than the first: and they did to them in like manner.
+
+21:37 Novissime autem misit ad eos filium suum, dicens: Verebuntur filium meum.
+     Novissime autem misit ad eos filium suum | dicens | Verebuntur filium meum
+     novissime=lastly; misit=he sent (perf.); ad eos=to them; filium suum=his son; verebuntur=they will fear (fut.); filium meum=my son
+     → But last of all, he sent to them his son, saying: They will reverence my son.
+
+21:38 Agricolæ autem videntes filium dixerunt intra se: Hic est hæres, venite, occidamus eum, et habebimus hæreditatem ejus.
+     Agricolæ autem videntes filium | dixerunt intra se | Hic est hæres | venite, occidamus eum, et habebimus hæreditatem ejus
+     videntes filium=seeing the son; dixerunt intra se=they said among themselves; hic est hæres=this is the heir; venite=come (imperative); occidamus=let us kill (subj.); habebimus hæreditatem=we shall have the inheritance
+     → But the husbandmen seeing the son, said among themselves: This is the heir: come, let us kill him, and we shall have his inheritance.
+
+21:39 Et apprehensum eum ejecerunt extra vineam, et occiderunt.
+     Et apprehensum eum ejecerunt extra vineam | et occiderunt
+     apprehensum=seized (ptc.); ejecerunt=they cast (perf.); extra vineam=out of the vineyard; occiderunt=they killed (perf.)
+     → And taking him, they cast him out of the vineyard, and killed him.
+
+21:40 Cum ergo venerit dominus vineæ, quid faciet agricolis illis?
+     Cum ergo venerit dominus vineæ | quid faciet agricolis illis?
+     cum venerit=when shall come (perf. subj.); dominus vineæ=the lord of the vineyard; quid faciet=what will he do; agricolis illis=to those husbandmen
+     → When therefore the lord of the vineyard shall come, what will he do to those husbandmen?
+
+21:41 Aiunt illi: Malos male perdet: et vineam suam locabit aliis agricolis, qui reddant ei fructum temporibus suis.
+     Aiunt illi | Malos male perdet | et vineam suam locabit aliis agricolis | qui reddant ei fructum temporibus suis
+     aiunt=they say; malos male perdet=the wicked he will wretchedly destroy; locabit=he will let out (fut.); aliis agricolis=to other husbandmen; qui reddant=who shall render (subj.); fructum temporibus=the fruit in due seasons
+     → They say to him: He will bring those evil men to an evil end: and will let out his vineyard to other husbandmen, who shall render him the fruit in due seasons.
+
+21:42 Dicit illis Jesus: Numquam legistis in Scripturis: Lapidem quem reprobaverunt ædificantes, hic factus est in caput anguli: a Domino factum est istud, et est mirabile in oculis nostris?
+     Dicit illis Jesus | Numquam legistis in Scripturis | Lapidem quem reprobaverunt ædificantes, hic factus est in caput anguli | a Domino factum est istud | et est mirabile in oculis nostris?
+     numquam legistis=have you never read; scripturis=in the scriptures; lapidem quem reprobaverunt=the stone which the builders rejected; ædificantes=the builders; caput anguli=the head of the corner/cornerstone; a Domino=by the Lord; istud=this; mirabile=wonderful
+     → Jesus said to them: Have you never read in the Scriptures: The stone which the builders rejected, the same is made the head of the corner? By the Lord this has been done, and it is wonderful in our eyes?
+
+21:43 Ideo dico vobis, quia auferetur a vobis regnum Dei, et dabitur genti facienti fructus ejus.
+     Ideo dico vobis | quia auferetur a vobis regnum Dei | et dabitur genti facienti fructus ejus
+     ideo dico vobis=therefore I say to you; auferetur=it shall be taken away (fut. pass.); a vobis=from you; regnum Dei=the kingdom of God; dabitur=it shall be given (fut. pass.); genti facienti=to a nation bringing forth; fructus ejus=the fruits thereof
+     → Therefore I say to you, that the kingdom of God shall be taken from you, and shall be given to a nation yielding the fruits thereof.
+
+21:44 Et qui ceciderit super lapidem istum, confringetur: super quem vero ceciderit, conteret eum.
+     Et qui ceciderit super lapidem istum | confringetur | super quem vero ceciderit | conteret eum
+     qui ceciderit=whosoever shall fall (perf. subj.); super lapidem istum=upon this stone; confringetur=he shall be broken (fut. pass.); super quem ceciderit=on whomsoever it shall fall (perf. subj.); conteret=it will grind (fut.)
+     → And whosoever shall fall upon this stone, shall be broken: but on whomsoever it shall fall, it will grind him to powder.
+
+21:45 Et cum audissent principes sacerdotum et pharisæi parabolas ejus, cognoverunt quod de ipsis diceret.
+     Et cum audissent principes sacerdotum et pharisæi parabolas ejus | cognoverunt quod de ipsis diceret
+     cum audissent=when they had heard (subj.); principes sacerdotum=the chief priests; pharisæi=the Pharisees; parabolas ejus=his parables; cognoverunt=they knew (perf.); quod de ipsis diceret=that he spoke of them (subj.)
+     → And when the chief priests and Pharisees had heard his parables, they knew that he spoke of them.
+
+21:46 Et quærentes eum tenere, timuerunt turbas: quoniam sicut prophetam eum habebant.
+     Et quærentes eum tenere | timuerunt turbas | quoniam sicut prophetam eum habebant
+     quærentes eum tenere=seeking to lay hold on him; timuerunt turbas=they feared the multitudes; quoniam=because; sicut prophetam=as a prophet; eum habebant=they held him
+     → And seeking to lay hold on him, they feared the multitudes: because they held him as a prophet.
+

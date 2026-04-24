@@ -1,0 +1,148 @@
+Evangelium secundum Matthæum — Capitulum 16 (parsed)
+
+Format per verse:
+  [ref] Latin original
+        phrase | phrase | phrase       (how the sentence breaks up)
+        word=meaning; ...              (gloss of non-obvious words)
+        → English translation
+-----------------------------------------------------------------
+
+16:1  Et accesserunt ad eum pharisæi et sadducæi tentantes: et rogaverunt eum ut signum de cælo ostenderet eis.
+      Et accesserunt ad eum pharisæi et sadducæi tentantes | et rogaverunt eum | ut signum de cælo ostenderet eis
+      accesserunt=came (perf.); pharisæi=Pharisees (nom.); sadducæi=Sadducees (nom.); tentantes=testing (ptc.); rogaverunt=they asked (perf.); ut ostenderet=so that he might show (impf. subj.); signum=a sign (acc.); de cælo=from heaven (abl.); eis=to them (dat.)
+      → And the Pharisees and Sadducees came to him, testing him, and asked him to show them a sign from heaven.
+
+16:2  At ille respondens, ait illis: Facto vespere dicitis: Serenum erit, rubicundum est enim cælum.
+      At ille respondens, ait illis | Facto vespere dicitis | Serenum erit | rubicundum est enim cælum
+      ille=he (nom.); respondens=answering (ptc.); ait=he said; illis=to them; Facto vespere=when evening has come (abl. abs.); dicitis=you say (pres.); Serenum erit=it will be fair (fut.); rubicundum=red/ruddy (nom.); cælum=the sky (nom.)
+      → But he, answering, said to them: When evening comes, you say, 'It will be fair, for the sky is red.'
+
+16:3  Et mane: Hodie tempestas, rutilat enim triste cælum.
+      Et mane | Hodie tempestas | rutilat enim triste cælum
+      Et mane=and in the morning; Hodie=today; tempestas=there will be a storm; rutilat=it is red/glowing (pres.); triste cælum=gloomy sky (nom.)
+      → And in the morning, 'Today there will be a storm, for the sky is gloomy and red.'
+
+16:4  Faciem ergo cæli dijudicare nostis: signa autem temporum non potestis scire? Generatio mala et adultera signum quærit: et signum non dabitur ei, nisi signum Jonæ prophetæ. Et relictis illis, abiit.
+      Faciem ergo cæli dijudicare nostis | signa autem temporum non potestis scire | Generatio mala et adultera signum quærit | et signum non dabitur ei | nisi signum Jonæ prophetæ | Et relictis illis, abiit
+      Faciem cæli=the face of the sky (acc.); dijudicare=to discern (inf.); nostis=you know (pres.); signa=the signs (acc.); temporum=of the times (gen.); potestis scire=you cannot know (pres.); Generatio=generation (nom.); mala=wicked (nom.); adultera=adulterous (nom.); signum=a sign (acc.); quærit=seeks (pres.); dabitur=will be given (fut. pass.); nisi=except; Jonæ=of Jonah (gen.); relictis=having left (perf. ptc. abl.); illis=them; abiit=he went away (perf.)
+      → You know how to discern the face of the sky, but you cannot know the signs of the times. An evil and adulterous generation seeks a sign, and a sign shall not be given to it, except the sign of Jonah the prophet. And leaving them, he went away.
+
+16:5  Et cum venissent discipuli ejus trans fretum, obliti sunt panes accipere.
+      Et cum venissent discipuli ejus trans fretum | obliti sunt panes accipere
+      cum venissent=when they had gone (plupf. subj.); discipuli=disciples (nom.); trans fretum=across the sea (acc.); obliti sunt=they had forgotten (perf.); panes=loaves (acc.); accipere=to take (inf.)
+      → And when his disciples had gone across the sea, they had forgotten to take loaves.
+
+16:6  Qui dixit illis: Intuemini, et cavete a fermento pharisæorum et sadducæorum.
+      Qui dixit illis | Intuemini, et cavete a fermento pharisæorum et sadducæorum
+      Qui=he (nom.); dixit=he said (perf.); illis=to them (dat.); Intuemini=beware (impv.); cavete=take heed (impv.); a fermento=of the leaven (abl.); pharisæorum=of the Pharisees (gen.); sadducæorum=of the Sadducees (gen.)
+      → And he said to them: Beware and take heed of the leaven of the Pharisees and Sadducees.
+
+16:7  At illi cogitabant intra se dicentes: Quia panes non accepimus.
+      At illi cogitabant intra se dicentes | Quia panes non accepimus
+      illi=they (nom.); cogitabant=they were thinking (impf.); intra se=within themselves (acc.); dicentes=saying; Quia=because (conj.); panes=loaves (acc.); accepimus=we did not take (perf.)
+      → But they were thinking within themselves, saying: Because we have not taken loaves.
+
+16:8  Sciens autem Jesus, dixit: Quid cogitatis intra vos modicæ fidei, quia panes non habetis?
+      Sciens autem Jesus, dixit | Quid cogitatis intra vos modicæ fidei | quia panes non habetis
+      Sciens=knowing (ptc.); Jesus=Jesus (nom.); dixit=he said; Quid cogitatis=why do you think (pres.); intra vos=within yourselves (acc.); modicæ fidei=O you of little faith (voc.); quia=because; panes=loaves (acc.); habetis=have you (pres.)
+      → But Jesus, knowing, said: Why do you think within yourselves, O you of little faith, because you have not loaves?
+
+16:9  Nondum intelligitis, neque recordamini quinque panum in quinque millia hominum, et quot cophinos sumpsistis?
+      Nondum intelligitis | neque recordamini quinque panum in quinque millia hominum | et quot cophinos sumpsistis
+      Nondum=not yet; intelligitis=do you understand (pres.); neque=nor; recordamini=do you remember (pres.); quinque panum=five loaves (gen. pl.); quinque millia=five thousand; hominum=of men (gen.); quot=how many; cophinos=baskets (acc.); sumpsistis=did you take (perf.)
+      → Do you not yet understand, nor remember the five loaves among five thousand men, and how many baskets you took?
+
+16:10 neque septem panum in quatuor millia hominum, et quot sportas sumpsistis?
+      neque septem panum in quatuor millia hominum | et quot sportas sumpsistis
+      septem panum=seven loaves (gen. pl.); quatuor millia=four thousand; hominum=of men (gen.); quot sportas=how many baskets (acc.); sumpsistis=did you take (perf.)
+      → Nor the seven loaves among four thousand men, and how many baskets you took?
+
+16:11 Quare non intelligitis, quia non de pane dixi vobis: Cavete a fermento pharisæorum et sadducæorum?
+      Quare non intelligitis | quia non de pane dixi vobis | Cavete a fermento pharisæorum et sadducæorum
+      Quare=why; intelligitis=do you understand (pres.); non de pane=not about bread; dixi=I spoke (perf.); vobis=to you (dat.); Cavete=take heed (impv.); a fermento=of the leaven (abl.)
+      → Why do you not understand that I did not speak to you about bread? Take heed of the leaven of the Pharisees and Sadducees.
+
+16:12 Tunc intellexerunt quia non dixerit cavendum a fermento panum, sed a doctrina pharisæorum et sadducæorum.
+      Tunc intellexerunt | quia non dixerit cavendum a fermento panum | sed a doctrina pharisæorum et sadducæorum
+      Tunc=then; intellexerunt=they understood (perf.); dixerit=he had said (plupf. subj.); cavendum=to beware (gerund); fermento panum=the leaven of bread (abl.); sed a doctrina=but of the doctrine (abl.); pharisæorum et sadducæorum=of the Pharisees and Sadducees (gen.)
+      → Then they understood that he did not say to beware of the leaven of bread, but of the doctrine of the Pharisees and Sadducees.
+
+16:13 Venit autem Jesus in partes Cæsareæ Philippi: et interrogabat discipulos suos, dicens: Quem dicunt homines esse Filium hominis?
+      Venit autem Jesus in partes Cæsareæ Philippi | et interrogabat discipulos suos, dicens | Quem dicunt homines esse Filium hominis
+      Venit=he came (perf.); in partes=into the regions (acc.); Cæsareæ Philippi=of Caesarea Philippi (gen.); interrogabat=he was asking (impf.); discipulos suos=his disciples (acc.); dicens=saying; Quem dicunt=whom do they say (pres.); homines=men (nom.); esse=to be (inf.); Filium hominis=the Son of Man (acc.)
+      → And Jesus came into the regions of Caesarea Philippi, and he was asking his disciples, saying: Whom do men say I am, the Son of Man?
+
+16:14 At illi dixerunt: Alii Joannem Baptistam, alii autem Eliam, alii vero Jeremiam, aut unum ex prophetis.
+      At illi dixerunt | Alii Joannem Baptistam | alii autem Eliam | alii vero Jeremiam | aut unum ex prophetis
+      illi=they (nom.); dixerunt=they said (perf.); Alii=some (nom. pl.); Joannem Baptistam=John the Baptist (acc.); Eliam=Elijah (acc.); Jeremiam=Jeremiah (acc.); unum ex prophetis=one of the prophets (acc.)
+      → And they said: Some say John the Baptist, but others Elijah, but still others Jeremiah or one of the prophets.
+
+16:15 Dicit illis Jesus: Vos autem, quem me esse dicitis?
+      Dicit illis Jesus | Vos autem, quem me esse dicitis
+      Dicit=he says (pres.); illis=to them (dat.); Vos autem=and you; quem me esse=who I am (acc.); dicitis=do you say (pres.)
+      → Jesus says to them: And you, who do you say I am?
+
+16:16 Respondens Simon Petrus dixit: Tu es Christus, Filius Dei vivi.
+      Respondens Simon Petrus dixit | Tu es Christus | Filius Dei vivi
+      Respondens=answering (ptc.); Simon Petrus=Simon Peter (nom.); dixit=he said (perf.); Tu es=you are; Christus=the Christ (nom.); Filius Dei vivi=Son of the living God (nom.)
+      → Simon Peter, answering, said: You are the Christ, the Son of the living God.
+
+16:17 Respondens autem Jesus, dixit ei: Beatus es Simon Bar Jona: quia caro et sanguis non revelavit tibi, sed Pater meus, qui in cælis est.
+      Respondens autem Jesus, dixit ei | Beatus es Simon Bar Jona | quia caro et sanguis non revelavit tibi | sed Pater meus, qui in cælis est
+      Respondens=answering (ptc.); Jesus=Jesus (nom.); dixit=he said; ei=to him (dat.); Beatus es=blessed are you (pres.); Simon Bar Jona=Simon son of Jonah (voc.); caro et sanguis=flesh and blood (nom.); revelavit=has revealed (perf.); tibi=to you (dat.); Pater meus=my Father (nom.); cælis=in the heavens (abl.)
+      → But Jesus, answering, said to him: Blessed are you, Simon son of Jonah, for flesh and blood has not revealed this to you, but my Father who is in heaven.
+
+16:18 Et ego dico tibi, quia tu es Petrus, et super hanc petram ædificabo Ecclesiam meam, et portæ inferi non prævalebunt adversus eam.
+      Et ego dico tibi | quia tu es Petrus | et super hanc petram ædificabo Ecclesiam meam | et portæ inferi non prævalebunt adversus eam
+      ego dico=I say (pres.); tibi=to you (dat.); tu es Petrus=you are Peter (pres.); super hanc petram=upon this rock (acc.); ædificabo=I will build (fut.); Ecclesiam meam=my Church (acc.); portæ=the gates (nom.); inferi=of hell (gen.); non prævalebunt=shall not prevail (fut.); adversus eam=against it (acc.)
+      → And I say to you, you are Peter, and upon this rock I will build my Church, and the gates of hell shall not prevail against it.
+
+16:19 Et tibi dabo claves regni cælorum. Et quodcumque ligaveris super terram, erit ligatum et in cælis: et quodcumque solveris super terram, erit solutum et in cælis.
+      Et tibi dabo claves regni cælorum | Et quodcumque ligaveris super terram, erit ligatum et in cælis | et quodcumque solveris super terram, erit solutum et in cælis
+      tibi=to you (dat.); dabo=I will give (fut.); claves=the keys (acc.); regni cælorum=of the kingdom of heaven (gen.); ligaveris=you shall bind (fut. perf.); super terram=on earth (acc.); erit ligatum=shall be bound (fut. pass.); in cælis=in the heavens (abl.); solveris=you shall loose (fut. perf.); solutum=loosed (nom.)
+      → And I will give to you the keys of the kingdom of heaven. And whatever you shall bind on earth shall be bound in heaven, and whatever you shall loose on earth shall be loosed in heaven.
+
+16:20 Tunc præcepit discipulis suis ut nemini dicerent quia ipse esset Jesus Christus.
+      Tunc præcepit discipulis suis | ut nemini dicerent quia ipse esset Jesus Christus
+      Tunc=then; præcepit=he commanded (perf.); discipulis suis=to his disciples (dat.); ut dicerent=so that they might say (impf. subj.); nemini=to no one (dat.); ipse esset=he was (impf. subj.); Jesus Christus=Jesus the Christ (nom.)
+      → Then he commanded his disciples that they should tell no one that he was Jesus the Christ.
+
+16:21 Exinde cœpit Jesus ostendere discipulis suis, quia oporteret eum ire Jerosolymam, et multa pati a senioribus, et scribis, et principibus sacerdotum, et occidi, et tertia die resurgere.
+      Exinde cœpit Jesus ostendere discipulis suis | quia oporteret eum ire Jerosolymam | et multa pati a senioribus, et scribis, et principibus sacerdotum | et occidi | et tertia die resurgere
+      Exinde=from then on; cœpit=he began (perf.); ostendere=to show (inf.); discipulis suis=to his disciples (dat.); oporteret eum=he must (impf. subj.); ire=to go (inf.); Jerosolymam=to Jerusalem (acc.); multa pati=to suffer much (inf.); a senioribus=from the elders (abl.); scribis=from the scribes (abl.); principibus sacerdotum=from the chief priests (abl.); occidi=to be killed (inf. pass.); tertia die=on the third day (abl.); resurgere=to rise (inf.)
+      → From then Jesus began to show his disciples that he must go to Jerusalem and suffer much from the elders, the scribes, and the chief priests, and be killed, and on the third day rise.
+
+16:22 Et assumens eum Petrus, cœpit increpare illum dicens: Absit a te, Domine: non erit tibi hoc.
+      Et assumens eum Petrus | cœpit increpare illum dicens | Absit a te, Domine | non erit tibi hoc
+      assumens eum=taking him aside (ptc. acc.); Petrus=Peter (nom.); cœpit increpare=he began to rebuke (perf.); illum=him (acc.); dicens=saying; Absit a te=far be it from you (impv.); Domine=Lord (voc.); non erit tibi=this shall not be to you; hoc=this (nom.)
+      → And Peter, taking him aside, began to rebuke him, saying: Far be it from you, Lord! This shall not be to you.
+
+16:23 Qui conversus, dixit Petro: Vade post me Satana, scandalum es mihi: quia non sapis ea quæ Dei sunt, sed ea quæ hominum.
+      Qui conversus, dixit Petro | Vade post me Satana | scandalum es mihi | quia non sapis ea quæ Dei sunt | sed ea quæ hominum
+      Qui=he (nom.); conversus=turning around (ptc.); dixit=he said (perf.); Petro=to Peter (dat.); Vade post me=get behind me (impv.); Satana=Satan (voc.); scandalum es=you are a scandal (pres.); mihi=to me (dat.); sapis=you think (pres.); ea quæ Dei sunt=the things of God (acc.); hominum=of men (gen.)
+      → But he, turning around, said to Peter: Get behind me, Satan! You are a scandal to me, for you think not the things of God, but the things of men.
+
+16:24 Tunc Jesus dixit discipulis suis: Si quis vult post me venire, abneget semetipsum, et tollat crucem suam, et sequatur me.
+      Tunc Jesus dixit discipulis suis | Si quis vult post me venire | abneget semetipsum | et tollat crucem suam | et sequatur me
+      dixit=he said (perf.); discipulis suis=to his disciples (dat.); Si quis=if anyone (nom.); vult=wishes (pres.); post me venire=to come after me (inf.); abneget=let him deny (pres. subj.); semetipsum=himself (acc.); tollat=let him take (pres. subj.); crucem suam=his cross (acc.); sequatur=let him follow (pres. subj.)
+      → Then Jesus said to his disciples: If anyone wishes to come after me, let him deny himself, and take up his cross, and follow me.
+
+16:25 Qui enim voluerit animam suam salvam facere, perdet eam: qui autem perdiderit animam suam propter me, inveniet eam.
+      Qui enim voluerit animam suam salvam facere | perdet eam | qui autem perdiderit animam suam propter me | inveniet eam
+      Qui voluerit=whoever wishes (fut. perf. subj.); animam suam=his life (acc.); salvam facere=to save (inf.); perdet=will lose (fut.); eam=it; perdiderit=shall lose (fut. perf. subj.); propter me=on account of me (acc.); inveniet=will find (fut.)
+      → For whoever wishes to save his life will lose it, but whoever shall lose his life on account of me will find it.
+
+16:26 Quid enim prodest homini, si mundum universum lucretur, animæ vero suæ detrimentum patiatur? aut quam dabit homo commutationem pro anima sua?
+      Quid enim prodest homini | si mundum universum lucretur | animæ vero suæ detrimentum patiatur | aut quam dabit homo commutationem pro anima sua
+      Quid prodest=what will it profit (pres.); homini=to a man (dat.); si lucretur=if he gains (pres. subj.); mundum universum=the whole world (acc.); detrimentum patiatur=he suffer loss (pres. subj.); animæ suæ=of his soul (gen.); aut quam=or what; dabit homo=will a man give (fut.); commutationem=an exchange (acc.); pro anima sua=for his soul (abl.)
+      → For what will it profit a man if he gains the whole world but suffers the loss of his soul? Or what will a man give as an exchange for his soul?
+
+16:27 Filius enim hominis venturus est in gloria Patris sui cum angelis suis: et tunc reddet unicuique secundum opera ejus.
+      Filius enim hominis venturus est in gloria Patris sui | cum angelis suis | et tunc reddet unicuique secundum opera ejus
+      Filius hominis=the Son of Man (nom.); venturus est=will come (fut.); gloria=the glory (abl.); Patris sui=of his Father (gen.); cum angelis suis=with his angels (abl.); reddet=he will render (fut.); unicuique=to each one (dat.); secundum=according to; opera ejus=his deeds (acc.)
+      → For the Son of Man will come in the glory of his Father with his angels, and then he will render to each according to his deeds.
+
+16:28 Amen dico vobis, sunt quidam de hic stantibus, qui non gustabunt mortem, donec videant Filium hominis venientem in regno suo.
+      Amen dico vobis | sunt quidam de hic stantibus | qui non gustabunt mortem | donec videant Filium hominis venientem in regno suo
+      Amen dico=amen I say (pres.); vobis=to you (dat.); sunt quidam=there are some (pres.); de hic stantibus=standing here (abl.); gustabunt mortem=will taste death (fut.); donec=until; videant=they see (pres. subj.); venientem=coming (ptc. acc.); in regno suo=in his kingdom (abl.)
+      → Amen I say to you, there are some of those standing here who will not taste death until they see the Son of Man coming in his kingdom.

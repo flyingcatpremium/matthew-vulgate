@@ -1,0 +1,238 @@
+Evangelium secundum Matthæum — Capitulum 22 (parsed)
+
+Format per verse:
+  [ref] Latin original
+        phrase | phrase | phrase       (how the sentence breaks up)
+        word=meaning; ...              (gloss of non-obvious words)
+        → English translation
+-----------------------------------------------------------------
+
+22:1 Et respondens Jesus, dixit iterum in parabolis eis, dicens:
+     Et respondens Jesus | dixit iterum in parabolis eis | dicens
+     respondens=answering (pres. ptc.); iterum=again; parabolis=in parables (abl.)
+     → And Jesus, answering, spoke to them again in parables, saying:
+
+22:2 Simile factum est regnum cælorum homini regi, qui fecit nuptias filio suo.
+     Simile factum est regnum cælorum | homini regi | qui fecit nuptias filio suo
+     simile=a parable/likeness; factum est=was made; regnum cælorum=the kingdom of heaven; homini regi=to a king (dat.); nuptias=a wedding feast (acc.); filio suo=to his son (dat.)
+     → The kingdom of heaven is like unto a king who made a wedding feast for his son.
+
+22:3 Et misit servos suos vocare invitatos ad nuptias, et nolebant venire.
+     Et misit servos suos vocare invitatos ad nuptias | et nolebant venire
+     misit=he sent; servos=servants (acc.); vocare=to call; invitatos=the invited (acc.); nolebant=they were unwilling; venire=to come
+     → And he sent his servants to call them that were invited to the wedding, and they would not come.
+
+22:4 Iterum misit alios servos, dicens: Dicite invitatis: Ecce prandium meum paravi, tauri mei et altilia occisa sunt, et omnia parata: venite ad nuptias.
+     Iterum misit alios servos, dicens | Dicite invitatis | Ecce prandium meum paravi | tauri mei et altilia occisa sunt, et omnia parata | venite ad nuptias
+     iterum=again; alios=other (acc.); dicens=saying (ptc.); invitatis=to the invited (dat.); prandium=a meal/dinner (acc.); paravi=I have prepared; tauri=oxen (nom.); altilia=fatlings (nom.); occisa sunt=have been slain; parata=prepared (nom. neut. pl.)
+     → Again he sent other servants, saying: Tell them that were invited: Behold, I have prepared my dinner, my oxen and fatlings are killed, and all things are ready: come ye to the marriage.
+
+22:5 Illi autem neglexerunt: et abierunt, alius in villam suam, alius vero ad negotiationem suam:
+     Illi autem neglexerunt | et abierunt | alius in villam suam | alius vero ad negotiationem suam
+     neglexerunt=they neglected; abierunt=they went away; alius=one (nom.); villam=a farm (acc.); negotiationem=business (acc.); vero=indeed
+     → But they neglected it and went away: one to his farm, and another to his merchandise.
+
+22:6 reliqui vero tenuerunt servos ejus, et contumeliis affectos occiderunt.
+     reliqui vero tenuerunt servos ejus | et contumeliis affectos occiderunt
+     reliqui=the rest (nom. pl.); tenuerunt=they seized; servos=servants (acc.); contumeliis=with insults/outrages (abl.); affectos=mistreated (acc.); occiderunt=they killed
+     → And the rest laid hands on his servants and put them to death.
+
+22:7 Rex autem cum audisset, iratus est: et missis exercitibus suis, perdidit homicidas illos, et civitatem illorum succendit.
+     Rex autem cum audisset | iratus est | et missis exercitibus suis | perdidit homicidas illos | et civitatem illorum succendit
+     rex=the king (nom.); cum audisset=when he heard (plup. subj.); iratus est=he was angry; missis=having sent (abl. abs.); exercitibus=armies (abl.); perdidit=he destroyed; homicidas=murderers (acc.); succendit=he burned; civitatem=city (acc.)
+     → But the king, when he heard of it, was angry, and sending his armies, he destroyed those murderers and burned their city.
+
+22:8 Tunc ait servis suis: Nuptiæ quidem paratæ sunt, sed qui invitati erant, non fuerunt digni:
+     Tunc ait servis suis | Nuptiæ quidem paratæ sunt | sed qui invitati erant, non fuerunt digni
+     ait=he said; servis=to servants (dat.); nuptiæ=the wedding feast (nom.); quidem=indeed; paratæ sunt=have been prepared; qui invitati erant=they that were invited (subj. of passive); digni=worthy (nom. pl.)
+     → Then he saith to his servants: The wedding is ready, but they that were invited were not worthy.
+
+22:9 ite ergo ad exitus viarum, et quoscumque inveneritis, vocate ad nuptias.
+     ite ergo ad exitus viarum | et quoscumque inveneritis | vocate ad nuptias
+     ite=go ye (imperative); ergo=therefore; exitus=the exits (nom./acc.); viarum=of roads (gen.); quoscumque=whomsoever (acc.); inveneritis=you shall find (fut. perf.); vocate=call ye (imperative)
+     → Go ye therefore into the ways, and as many as you shall find, call to the marriage.
+
+22:10 Et egressi servi ejus in vias, congregaverunt omnes quos invenerunt, malos et bonos: et impletæ sunt nuptiæ discumbentium.
+     Et egressi servi ejus in vias | congregaverunt omnes quos invenerunt | malos et bonos | et impletæ sunt nuptiæ discumbentium
+     egressi=having gone out (pres. ptc.); servi=servants (nom.); congregaverunt=they gathered; omnes=all; malos et bonos=bad and good (acc.); impletæ sunt=were filled; nuptiæ=the wedding feast (nom.); discumbentium=of those reclining (gen.)
+     → And his servants, going forth into the ways, gathered together all they found, both bad and good, and the wedding was filled with guests.
+
+22:11 Intravit autem rex ut videret discumbentes, et vidit ibi hominem non vestitum veste nuptiali.
+     Intravit autem rex | ut videret discumbentes | et vidit ibi hominem non vestitum veste nuptiali
+     intravit=he entered; ut videret=to see (subj.); discumbentes=those reclining (acc.); vidit=he saw; ibi=there; hominem=a man (acc.); non vestitum=not clothed (acc.); veste nuptiali=in a wedding garment (abl.)
+     → And the king went in to see the guests, and he saw there a man who had not on a wedding garment.
+
+22:12 Et ait illi: Amice, quomodo huc intrasti non habens vestem nuptialem? At ille obmutuit.
+     Et ait illi | Amice, quomodo huc intrasti non habens vestem nuptialem | At ille obmutuit
+     ait=he said; illi=to him (dat.); amice=friend (voc.); quomodo=how; huc=hither; intrasti=did you come (perf.); habens=having (pres. ptc.); vestem=a garment (acc.); at=but; obmutuit=he was silent
+     → And he said to him: Friend, how didst thou come in here not having a wedding garment? But he was speechless.
+
+22:13 Tunc dicit rex ministris: Ligatis manibus et pedibus ejus, mittite eum in tenebras exteriores: ibi erit fletus et stridor dentium.
+     Tunc dicit rex ministris | Ligatis manibus et pedibus ejus | mittite eum in tenebras exteriores | ibi erit fletus et stridor dentium
+     dicit=he says; ministris=to his servants (dat.); ligatis=binding (abl. abs.); manibus et pedibus=hands and feet (abl.); mittite=cast ye (imperative); eum=him; tenebras=darkness (acc.); exteriores=outer (acc.); fletus=weeping (nom.); stridor dentium=gnashing of teeth (nom.)
+     → Then the king said to his servants: Bind his hands and feet and cast him out into the outer darkness, there shall be weeping and gnashing of teeth.
+
+22:14 Multi enim sunt vocati, pauci vero electi.
+     Multi enim sunt vocati | pauci vero electi
+     multi=many (nom.); enim=for; sunt vocati=are called; pauci=few (nom.); vero=but; electi=chosen (nom.)
+     → For many are called, but few are chosen.
+
+22:15 Tunc abeuntes pharisæi, consilium inierunt ut caperent eum in sermone.
+     Tunc abeuntes pharisæi | consilium inierunt | ut caperent eum in sermone
+     abeuntes=having gone away (pres. ptc.); pharisæi=the Pharisees (nom.); consilium=counsel (acc.); inierunt=they took; ut caperent=so that they might seize (subj.); eum=him; sermone=in speech/words (abl.)
+     → Then the Pharisees, going away, took counsel how they might ensnare him in his words.
+
+22:16 Et mittunt ei discipulos suos cum Herodianis, dicentes: Magister, scimus quia verax es, et viam Dei in veritate doces, et non est tibi cura de aliquo: non enim respicis personam hominum:
+     Et mittunt ei discipulos suos cum Herodianis | dicentes | Magister, scimus quia verax es | et viam Dei in veritate doces | et non est tibi cura de aliquo | non enim respicis personam hominum
+     mittunt=they send; ei=to him (dat.); discipulos=disciples (acc.); cum=with; herodianis=the Herodians (abl.); dicentes=saying (ptc.); magister=master (voc.); scimus=we know; verax=truthful (nom.); viam=the way (acc.); in veritate=in truth (abl.); doces=you teach; cura=care (nom.); aliquo=anyone (abl.); respicis=you regard; personam=the person (acc.)
+     → And they send to him their disciples with the Herodians, saying: Master, we know that thou art truthful, and teachest the way of God in truth, and thou carest not for any man, for thou regardest not the person of men.
+
+22:17 dic ergo nobis quid tibi videtur, licet censum dare Cæsari, an non?
+     dic ergo nobis | quid tibi videtur | licet censum dare Cæsari | an non
+     dic=tell (imperative); ergo=therefore; nobis=to us (dat.); quid tibi videtur=what seems to you; licet=is it lawful; censum=tribute (acc.); dare=to give; cæsari=to Caesar (dat.); an non=or not
+     → Tell us therefore, what thinkest thou? Is it lawful to give tribute to Caesar, or not?
+
+22:18 Cognita autem Jesus nequitia eorum, ait: Quid me tentatis, hypocritæ?
+     Cognita autem Jesus nequitia eorum | ait | Quid me tentatis, hypocritæ
+     cognita=knowing (pres. ptc.); nequitia=the malice/wickedness (acc.); eorum=their; ait=he said; quid me tentatis=why do you tempt me; hypocritæ=hypocrites (voc. pl.)
+     → But Jesus, knowing their wickedness, said: Why do you tempt me, ye hypocrites?
+
+22:19 ostendite mihi numisma census. At illi obtulerunt ei denarium.
+     ostendite mihi numisma census | At illi obtulerunt ei denarium
+     ostendite=show (imperative); mihi=to me; numisma=a coin (acc.); census=of tribute (gen.); at=but; illi=they; obtulerunt=they offered; ei=to him (dat.); denarium=a penny/denarius (acc.)
+     → Show me the coin of the tribute. And they offered him a penny.
+
+22:20 Et ait illis Jesus: Cujus est imago hæc, et superscriptio?
+     Et ait illis Jesus | Cujus est imago hæc | et superscriptio
+     ait=he said; illis=to them (dat.); cujus=whose; est=is; imago=the image (nom.); hæc=this (nom.); superscriptio=the inscription (nom.)
+     → And Jesus said to them: Whose image is this, and whose inscription?
+
+22:21 Dicunt ei: Cæsaris. Tunc ait illis: Reddite ergo quæ sunt Cæsaris, Cæsari: et quæ sunt Dei, Deo.
+     Dicunt ei | Cæsaris | Tunc ait illis | Reddite ergo quæ sunt Cæsaris, Cæsari | et quæ sunt Dei, Deo
+     dicunt=they say; ei=to him; cæsaris=Caesar's (gen.); tunc=then; ait=he said; reddite=render (imperative); quæ sunt=that which is; deo=to God (dat.)
+     → They say to him: Caesar's. Then he saith to them: Render therefore to Caesar the things that are Caesar's, and to God the things that are God's.
+
+22:22 Et audientes mirati sunt, et relicto eo abierunt.
+     Et audientes mirati sunt | et relicto eo abierunt
+     audientes=hearing (pres. ptc.); mirati sunt=they marveled; relicto=having left (abl. abs.); eo=him; abierunt=they went away
+     → And hearing this, they marveled, and leaving him, went away.
+
+22:23 In illo die accesserunt ad eum sadducæi, qui dicunt non esse resurrectionem: et interrogaverunt eum,
+     In illo die accesserunt ad eum sadducæi | qui dicunt non esse resurrectionem | et interrogaverunt eum
+     in illo die=on that day (abl.); accesserunt=they came; eum=to him; sadducæi=the Sadducees (nom.); dicunt=who say; non esse=that there is not; resurrectionem=a resurrection (acc.); interrogaverunt=they questioned
+     → The same day came to him the Sadducees, who say there is no resurrection, and they asked him,
+
+22:24 dicentes: Magister, Moyses dixit: Si quis mortuus fuerit non habens filium, ut ducat frater ejus uxorem illius, et suscitet semen fratri suo.
+     dicentes | Magister, Moyses dixit | Si quis mortuus fuerit non habens filium | ut ducat frater ejus uxorem illius | et suscitet semen fratri suo
+     dicentes=saying (ptc.); magister=master (voc.); moyses=Moses; dixit=said; si quis mortuus fuerit=if anyone shall have died; habens=having (pres. ptc.); filium=a son (acc.); ut ducat=so that his brother might take (subj.); frater=brother (nom.); ejus=his; uxorem=the wife (acc.); illius=of that one (gen.); suscitet=he should raise up (subj.); semen=seed/offspring (acc.); fratri suo=to his brother (dat.)
+     → Saying: Master, Moses said: If a man die, having no children, his brother shall marry his wife, and raise up seed to his brother.
+
+22:25 Erant autem apud nos septem fratres: et primus, uxore ducta, defunctus est: et non habens semen, reliquit uxorem suam fratri suo.
+     Erant autem apud nos septem fratres | et primus, uxore ducta, defunctus est | et non habens semen | reliquit uxorem suam fratri suo
+     erant=there were (impf.); apud=with (acc.); nos=us; septem=seven; fratres=brothers (nom.); primus=the first (nom.); uxore ducta=having taken a wife (abl. abs.); defunctus est=he died; habens=having (pres. ptc.); semen=offspring (acc.); reliquit=he left; suam=his; fratri=to the brother (dat.)
+     → Now there were with us seven brethren: and the first, having taken a wife, died, and having no issue, left his wife to his brother.
+
+22:26 Similiter secundus, et tertius usque ad septimum.
+     Similiter secundus | et tertius usque ad septimum
+     similiter=likewise; secundus=the second (nom.); tertius=the third; usque ad=up to; septimum=the seventh (acc.)
+     → In like manner also the second, and the third, even to the seventh.
+
+22:27 Novissime autem omnium et mulier defuncta est.
+     Novissime autem omnium | et mulier defuncta est
+     novissime=last (adv.); autem=and; omnium=of all (gen.); mulier=the woman (nom.); defuncta est=she died
+     → And last of all the woman also died.
+
+22:28 In resurrectione ergo cujus erit de septem uxor? omnes enim habuerunt eam.
+     In resurrectione ergo cujus erit de septem uxor | omnes enim habuerunt eam
+     in resurrectione=in the resurrection (abl.); ergo=therefore; cujus=whose; erit=shall she be; de septem=of the seven (abl.); uxor=the wife (nom.); omnes=all; enim=for; habuerunt=they had; eam=her
+     → In the resurrection, therefore, whose wife shall she be of the seven? For all had her.
+
+22:29 Respondens autem Jesus, ait illis: Erratis nescientes Scripturas, neque virtutem Dei.
+     Respondens autem Jesus | ait illis | Erratis nescientes Scripturas, neque virtutem Dei
+     respondens=answering (pres. ptc.); ait=he said; illis=to them (dat.); erratis=you err; nescientes=not knowing (pres. ptc.); scripturas=the Scriptures (acc.); neque=nor; virtutem=the power (acc.); dei=of God (gen.)
+     → And Jesus answering, said to them: You err, not knowing the Scriptures, nor the power of God.
+
+22:30 In resurrectione enim neque nubent, neque nubentur: sed erunt sicut angeli Dei in cælo.
+     In resurrectione enim neque nubent | neque nubentur | sed erunt sicut angeli Dei in cælo
+     in resurrectione=in the resurrection (abl.); enim=for; neque nubent=they do not marry (neither marry); nubentur=are given in marriage (nor are given); sed=but; erunt=they shall be; sicut angeli=as angels (nom.); dei=of God (gen.); cælo=in heaven (abl.)
+     → For in the resurrection they neither marry nor are given in marriage, but are as the angels of God in heaven.
+
+22:31 De resurrectione autem mortuorum non legistis quod dictum est a Deo dicente vobis:
+     De resurrectione autem mortuorum | non legistis | quod dictum est a Deo dicente vobis
+     de resurrectione=concerning the resurrection (abl.); autem=and; mortuorum=of the dead (gen.); legistis=you read; quod=what; dictum est=was said; a deo=by God; dicente vobis=saying to you (pres. ptc. dat.)
+     → But concerning the resurrection of the dead, have you not read what was spoken to you by God, saying:
+
+22:32 Ego sum Deus Abraham, et Deus Isaac, et Deus Jacob? Non est Deus mortuorum, sed viventium.
+     Ego sum Deus Abraham, et Deus Isaac, et Deus Jacob | Non est Deus mortuorum | sed viventium
+     ego sum=I am; deus=God (nom.); abraham=of Abraham (gen.); isaac=of Isaac (gen.); jacob=of Jacob (gen.); non est=is not; mortuorum=of the dead (gen.); sed=but; viventium=of the living (gen.)
+     → I am the God of Abraham, and the God of Isaac, and the God of Jacob. God is not the God of the dead, but of the living.
+
+22:33 Et audientes turbæ, mirabantur in doctrina ejus.
+     Et audientes turbæ | mirabantur in doctrina ejus
+     audientes=hearing (pres. ptc.); turbæ=the crowds (nom.); mirabantur=they marveled; in doctrina=at the teaching (abl.); ejus=his
+     → And the multitudes, hearing this, were astonished at his doctrine.
+
+22:34 Pharisæi autem audientes quod silentium imposuisset sadducæis, convenerunt in unum:
+     Pharisæi autem audientes | quod silentium imposuisset sadducæis | convenerunt in unum
+     pharisæi=the Pharisees (nom.); autem=and; audientes=hearing (pres. ptc.); quod silentium imposuisset=that he had silenced (plup. subj.); sadducæis=the Sadducees (dat.); convenerunt=they gathered together; in unum=in one place
+     → But the Pharisees, hearing that he had silenced the Sadducees, came together:
+
+22:35 et interrogavit eum unus ex eis legis doctor, tentans eum:
+     et interrogavit eum unus ex eis legis doctor | tentans eum
+     interrogavit=he questioned; eum=him; unus ex eis=one of them (nom.); legis doctor=a doctor of the law (nom.); tentans=tempting (pres. ptc.); eum=him
+     → And one of them, a doctor of the law, asked him, tempting him:
+
+22:36 Magister, quod est mandatum magnum in lege?
+     Magister | quod est mandatum magnum in lege
+     magister=master (voc.); quod=what; est=is; mandatum magnum=the great commandment (nom.); in lege=in the law (abl.)
+     → Master, which is the great commandment in the law?
+
+22:37 Ait illi Jesus: Diliges Dominum Deum tuum ex toto corde tuo, et in tota anima tua, et in tota mente tua.
+     Ait illi Jesus | Diliges Dominum Deum tuum | ex toto corde tuo | et in tota anima tua | et in tota mente tua
+     ait=he said; illi=to him (dat.); diliges=you shall love (fut.); dominum=the Lord (acc.); deum=God (acc.); tuum=your; ex toto=with all (abl.); corde=heart (abl.); anima=soul (abl.); mente=mind (abl.)
+     → Jesus said to him: Thou shalt love the Lord thy God with thy whole heart, and with thy whole soul, and with thy whole mind.
+
+22:38 Hoc est maximum, et primum mandatum.
+     Hoc est maximum | et primum mandatum
+     hoc=this (nom.); est=is; maximum=the greatest (nom.); primum=the first (nom.); mandatum=commandment (nom.)
+     → This is the greatest and the first commandment.
+
+22:39 Secundum autem simile est huic: Diliges proximum tuum, sicut teipsum.
+     Secundum autem simile est huic | Diliges proximum tuum | sicut teipsum
+     secundum=the second (nom.); autem=and; simile=like (nom.); est=is; huic=to this (dat.); diliges=you shall love (fut.); proximum=your neighbor (acc.); sicut=as; teipsum=yourself (acc.)
+     → And the second is like to this: Thou shalt love thy neighbor as thyself.
+
+22:40 In his duobus mandatis universa lex pendet, et prophetæ.
+     In his duobus mandatis | universa lex pendet | et prophetæ
+     in his duobus=on these two (abl.); mandatis=commandments (abl.); universa=the whole (nom.); lex=law (nom.); pendet=depends; prophetæ=the prophets (nom.)
+     → On these two commandments dependeth the whole law and the prophets.
+
+22:41 Congregatis autem pharisæis, interrogavit eos Jesus,
+     Congregatis autem pharisæis | interrogavit eos Jesus
+     congregatis=having gathered (abl. abs.); autem=and; pharisæis=the Pharisees (abl.); interrogavit=he questioned; eos=them; jesus=Jesus (nom.)
+     → Now the Pharisees being gathered together, Jesus asked them,
+
+22:42 dicens: Quid vobis videtur de Christo? cujus filius est? Dicunt ei: David.
+     dicens | Quid vobis videtur de Christo | cujus filius est | Dicunt ei | David
+     dicens=saying (ptc.); quid vobis videtur=what think you; de christo=concerning Christ (abl.); cujus=whose; filius=son (nom.); dicunt=they say; ei=to him; david=David (nom.)
+     → Saying: What think you of Christ? Whose son is he? They say to him: David's.
+
+22:43 Ait illis: Quomodo ergo David in spiritu vocat eum Dominum, dicens:
+     Ait illis | Quomodo ergo David in spiritu vocat eum Dominum | dicens
+     ait=he said; illis=to them (dat.); quomodo=how; ergo=then; david=David (nom.); in spiritu=in the spirit (abl.); vocat=calls (pres.); eum=him; dominum=Lord (acc.); dicens=saying (ptc.)
+     → He saith to them: How then doth David in spirit call him Lord, saying:
+
+22:44 Dixit Dominus Domino meo: Sede a dextris meis, donec ponam inimicos tuos scabellum pedum tuorum?
+     Dixit Dominus Domino meo | Sede a dextris meis | donec ponam inimicos tuos scabellum pedum tuorum
+     dixit=said; dominus=the Lord (nom.); domino meo=to my Lord (dat.); sede=sit (imperative); a dextris=at the right (abl.); meis=mine; donec=until; ponam=I place (subj.); inimicos tuos=your enemies (acc.); scabellum=a footstool (acc.); pedum tuorum=of your feet (gen.)
+     → The Lord said to my Lord: Sit thou at my right hand, until I make thine enemies thy footstool.
+
+22:45 Si ergo David vocat eum Dominum, quomodo filius ejus est?
+     Si ergo David vocat eum Dominum | quomodo filius ejus est
+     si=if; ergo=then; david=David (nom.); vocat=calls (pres.); eum=him; dominum=Lord (acc.); quomodo=how; filius=son (nom.); ejus=his
+     → If David then call him Lord, how is he his son?
+
+22:46 Et nemo poterat ei respondere verbum: neque ausus fuit quisquam ex illa die eum amplius interrogare.
+     Et nemo poterat ei respondere verbum | neque ausus fuit quisquam ex illa die eum amplius interrogare
+     nemo=no one (nom.); poterat=was able; ei=to him (dat.); respondere=to answer (inf.); verbum=a word (acc.); neque=nor; ausus fuit=dared (perf.); quisquam=anyone (nom.); ex illa die=from that day (abl.); eum=him; amplius=further; interrogare=to question (inf.)
+     → And no one was able to answer him a word, nor did anyone dare from that day forth to question him anymore.

@@ -1,0 +1,263 @@
+Evangelium secundum Matthæum — Capitulum 24 (parsed)
+
+Format per verse:
+  [ref] Latin original
+        phrase | phrase | phrase       (how the sentence breaks up)
+        word=meaning; ...              (gloss of non-obvious words)
+        → English translation
+-----------------------------------------------------------------
+
+24:1 Et egressus Jesus de templo, ibat. Et accesserunt discipuli ejus, ut ostenderent ei ædificationes templi.
+     Et egressus Jesus de templo | ibat | Et accesserunt discipuli ejus | ut ostenderent ei ædificationes templi
+     egressus=having gone out (pres. ptc.); jesus=Jesus (nom.); templo=from the temple (abl.); ibat=he went (impf.); accesserunt=they came (perf.); discipuli=disciples (nom.); ostenderent=they might show (subj.); ædificationes=the buildings (acc.); templi=of the temple (gen.)
+     → And Jesus, going out from the temple, departed. And his disciples came to show him the buildings of the temple.
+
+24:2 Ipse autem respondens dixit illis: Videtis hæc omnia? amen dico vobis, non relinquetur hic lapis super lapidem, qui non destruatur.
+     Ipse autem respondens dixit illis | Videtis hæc omnia | amen dico vobis | non relinquetur hic lapis super lapidem, qui non destruatur
+     ipse=he (nom.); autem=but; respondens=answering (pres. ptc.); dixit=he said; illis=to them (dat.); videtis=do you see (pres. 2nd pl.); hæc=these (nom. neut. pl.); omnia=all (nom.); amen=amen (adv.); lapis=a stone (nom.); super=upon (acc.); qui non destruatur=which shall not be destroyed (subj. pass.)
+     → And he answering, said to them: Do you see all these things? Amen I say to you, there shall not be left here a stone upon a stone, that shall not be thrown down.
+
+24:3 Sedente autem eo super montem Oliveti, accesserunt ad eum discipuli secreto, dicentes: Dic nobis, quando hæc erunt? et quod signum adventus tui, et consummationis sæculi?
+     Sedente autem eo super montem Oliveti | accesserunt ad eum discipuli secreto | dicentes | Dic nobis, quando hæc erunt | et quod signum adventus tui, et consummationis sæculi
+     sedente=as he sat (abl. abs.); eo=he; super montem=upon the Mount (acc.); oliveti=of Olives (gen.); accesserunt=they came (perf.); secreto=privately (adv.); dicentes=saying (ptc.); quando=when; hæc erunt=these shall be (fut.); signum=the sign (nom.); adventus=of the coming (gen.); tui=of you (gen.); consummationis=of the consummation (gen.); sæculi=of the age (gen.)
+     → And when he was sitting upon the Mount of Olives, his disciples came to him privately, saying: Tell us, when shall these things be? and what shall be the sign of thy coming, and of the consummation of the world?
+
+24:4 Et respondens Jesus, dixit eis: Videte ne quis vos seducat:
+     Et respondens Jesus | dixit eis | Videte ne quis vos seducat
+     respondens=answering (pres. ptc.); jesus=Jesus (nom.); eis=to them (dat.); videte=see/beware (imperative); ne=lest; quis=anyone (nom.); seducat=might seduce (subj.); vos=you
+     → And Jesus answering, said to them: Take heed that no man seduce you.
+
+24:5 multi enim venient in nomine meo, dicentes: Ego sum Christus: et multos seducent.
+     multi enim venient | in nomine meo | dicentes | Ego sum Christus | et multos seducent
+     multi=many (nom.); enim=for; venient=shall come (fut.); nomine=in the name (abl.); meo=my; dicentes=saying (ptc.); ego sum=I am (pres.); christus=Christ (nom.); multos=many (acc.); seducent=they shall seduce (fut.)
+     → For many shall come in my name, saying: I am Christ, and they shall seduce many.
+
+24:6 Audituri enim estis prælia, et opiniones præliorum. Videte ne turbemini: oportet enim hæc fieri, sed nondum est finis:
+     Audituri enim estis prælia | et opiniones præliorum | Videte ne turbemini | oportet enim hæc fieri | sed nondum est finis
+     audituri estis=you shall hear (fut. 2nd pl.); prælia=wars (acc.); opiniones=rumors (acc.); præliorum=of wars (gen.); videte ne turbemini=see that you be not troubled (imperative + subj.); oportet=it is necessary; hæc=these (nom. neut. pl.); fieri=to be done (inf. pass.); sed=but; nondum=not yet; finis=an end (nom.)
+     → And you shall hear of wars and rumours of wars. See that you be not troubled: for these things must come to pass, but the end is not yet.
+
+24:7 consurget enim gens in gentem, et regnum in regnum, et erunt pestilentiæ, et fames, et terræmotus per loca:
+     consurget enim gens in gentem | et regnum in regnum | et erunt pestilentiæ, et fames, et terræmotus per loca
+     consurget=shall rise (fut.); gens=nation (nom.); gentem=nation (acc.); regnum=kingdom (nom.); pestilentiæ=pestilences (nom.); fames=famines (nom.); terræmotus=earthquakes (nom.); loca=in places (abl.)
+     → For nation shall rise against nation, and kingdom against kingdom, and there shall be pestilences, and famines, and earthquakes in places:
+
+24:8 hæc autem omnia initia sunt dolorum.
+     hæc autem omnia | initia sunt dolorum
+     hæc=these (nom. neut. pl.); autem=but; omnia=all; initia sunt=are the beginnings (nom. neut. pl.); dolorum=of sorrows (gen.)
+     → Now all these things are the beginning of sorrows.
+
+24:9 Tunc tradent vos in tribulationem, et occident vos: et eritis odio omnibus gentibus propter nomen meum.
+     Tunc tradent vos in tribulationem | et occident vos | et eritis odio omnibus gentibus | propter nomen meum
+     tunc=then; tradent=they shall deliver (fut.); vos=you; tribulationem=to tribulation (acc.); occident=they shall kill (fut.); eritis odio=you shall be hated (fut. 2nd pl. + dat.); omnibus gentibus=by all nations (dat.); propter=on account of (acc.); nomen meum=my name (acc.)
+     → Then shall they deliver you up to tribulations, and shall put you to death, and you shall be hated by all nations for my name's sake.
+
+24:10 Et tunc scandalizabuntur multi, et invicem tradent, et odio habebunt invicem.
+     Et tunc scandalizabuntur multi | et invicem tradent | et odio habebunt invicem
+     tunc=then; scandalizabuntur=shall be offended (fut. pass.); multi=many (nom.); invicem=one another (acc.); tradent=they shall betray (fut.); odio habebunt=they shall hate (fut.); invicem=one another (acc.)
+     → And then shall many be scandalized, and shall betray one another, and shall hate one another.
+
+24:11 Et multi pseudoprophetæ surgent, et seducent multos.
+     Et multi pseudoprophetæ surgent | et seducent multos
+     multi=many (nom.); pseudoprophetæ=false prophets (nom.); surgent=shall arise (fut.); seducent=they shall seduce (fut.); multos=many (acc.)
+     → And many false prophets shall arise, and shall seduce many.
+
+24:12 Et quoniam abundavit iniquitas, refrigescet caritas multorum:
+     Et quoniam abundavit iniquitas | refrigescet caritas multorum
+     quoniam=because; abundavit=shall have abounded (perf.); iniquitas=iniquity (nom.); refrigescet=shall grow cold (fut.); caritas=love (nom.); multorum=of many (gen.)
+     → And because iniquity shall abound, the love of many shall grow cold.
+
+24:13 qui autem perseveraverit usque in finem, hic salvus erit.
+     qui autem perseveraverit usque in finem | hic salvus erit
+     qui=he who (nom.); autem=but; perseveraverit=shall have persevered (perf. subj.); usque in=up to (acc.); finem=the end (acc.); hic=this one (nom.); salvus erit=shall be saved (fut. pass.)
+     → But he that shall persevere unto the end, he shall be saved.
+
+24:14 Et prædicabitur hoc Evangelium regni in universo orbe, in testimonium omnibus gentibus: et tunc veniet consummatio.
+     Et prædicabitur hoc Evangelium regni | in universo orbe | in testimonium omnibus gentibus | et tunc veniet consummatio
+     prædicabitur=shall be preached (fut. pass.); hoc=this (nom. neut.); evangelium=gospel (nom.); regni=of the kingdom (gen.); universo=in the whole (abl.); orbe=world (abl.); testimonium=a testimony (nom.); omnibus gentibus=to all nations (dat.); tunc=then; veniet=shall come (fut.); consummatio=the end (nom.)
+     → And this gospel of the kingdom shall be preached in the whole world for a testimony to all nations: and then shall come the end.
+
+24:15 Cum ergo videritis abominationem desolationis, quæ dicta est a Daniele propheta, stantem in loco sancto, qui legit, intelligat:
+     Cum ergo videritis abominationem desolationis | quæ dicta est a Daniele propheta | stantem in loco sancto | qui legit, intelligat
+     cum=when (conj.); ergo=therefore; videritis=you shall see (fut. 2nd pl.); abominationem=the abomination (acc.); desolationis=of desolation (gen.); quæ dicta est=which was spoken (perf. pass.); daniele=by Daniel (abl.); propheta=the prophet (abl.); stantem=standing (acc. ptc.); loco sancto=in the holy place (abl.); legit=reads (pres.); intelligat=let him understand (subj.)
+     → When therefore you shall see the abomination of desolation, which was spoken of by Daniel the prophet, standing in the holy place (whoso readeth, let him understand),
+
+24:16 tunc qui in Judæa sunt, fugiant ad montes:
+     tunc qui in Judæa sunt | fugiant ad montes
+     tunc=then; qui=those who (nom. pl.); judæa=in Judea (abl.); sunt=are; fugiant=let them flee (subj.); montes=to the mountains (acc.)
+     → Then they that are in Judea, let them flee to the mountains.
+
+24:17 et qui in tecto, non descendat tollere aliquid de domo sua:
+     et qui in tecto | non descendat | tollere aliquid de domo sua
+     qui=he who (nom.); tecto=on the roof (abl.); descendat=let him come down (subj.); tollere=to take (inf.); aliquid=anything (acc.); domo=from the house (abl.); sua=his
+     → And he that is on the housetop, let him not come down to take anything out of his house.
+
+24:18 et qui in agro, non revertatur tollere tunicam suam.
+     et qui in agro | non revertatur | tollere tunicam suam
+     qui=he who (nom.); agro=in the field (abl.); revertatur=let him turn back (subj.); tollere=to take (inf.); tunicam=his cloak (acc.); suam=his
+     → And he that is in the field, let him not go back to take his coat.
+
+24:19 Væ autem prægnantibus et nutrientibus in illis diebus!
+     Væ autem prægnantibus et nutrientibus in illis diebus
+     væ=woe (nom.); autem=and; prægnantibus=to women with child (dat. ptc.); nutrientibus=to women nursing (dat. ptc.); diebus=in those days (abl.)
+     → But woe to them that are with child, and to them that give suck in those days.
+
+24:20 Orate autem ut non fiat fuga vestra in hieme, vel sabbato:
+     Orate autem ut non fiat fuga vestra | in hieme | vel sabbato
+     orate=pray (imperative); autem=and; ut non fiat=that there might not be (subj.); fuga=your flight (nom.); vestra=your; hieme=in winter (abl.); vel=or; sabbato=on the Sabbath (abl.)
+     → And pray that your flight be not in the winter, or on the Sabbath.
+
+24:21 erit enim tunc tribulatio magna, qualis non fuit ab initio mundi usque modo, neque fiet.
+     erit enim tunc tribulatio magna | qualis non fuit | ab initio mundi usque modo | neque fiet
+     erit=shall be (fut.); enim=for; tunc=then; tribulatio=tribulation (nom.); magna=great (nom.); qualis=such as (nom.); non fuit=there was not (perf.); ab initio=from the beginning (abl.); mundi=of the world (gen.); usque modo=until now (adv.); neque=nor; fiet=shall there be (fut. pass.)
+     → For there shall be then great tribulation, such as hath not been from the beginning of the world until now, neither shall be.
+
+24:22 Et nisi breviati fuissent dies illi, non fieret salva omnis caro: sed propter electos breviabuntur dies illi.
+     Et nisi breviati fuissent dies illi | non fieret salva omnis caro | sed propter electos breviabuntur dies illi
+     nisi=if not (conj.); breviati fuissent=had been shortened (plup. pass.); dies illi=those days (nom.); fieret=it would be (impf. subj. pass.); salva=safe (nom. fem.); omnis caro=all flesh (nom.); sed=but; propter=on account of (acc.); electos=the elect (acc.); breviabuntur=shall be shortened (fut. pass.)
+     → And unless those days had been shortened, no flesh should be saved: but for the sake of the elect, those days shall be shortened.
+
+24:23 Tunc si quis vobis dixerit: Ecce hic est Christus, aut illic: nolite credere.
+     Tunc si quis vobis dixerit | Ecce hic est Christus | aut illic | nolite credere
+     tunc=then; si quis=if anyone (nom.); vobis=to you (dat.); dixerit=shall say (fut. perf. subj.); ecce=behold; hic=here; aut=or; illic=there; nolite credere=do not believe (imperative)
+     → Then if anyone shall say to you: Behold, here is Christ, or there: do not believe.
+
+24:24 Surgent enim pseudochristi, et pseudoprophetæ: et dabunt signa magna, et prodigia, ita ut in errorem inducantur (si fieri potest) etiam electi.
+     Surgent enim pseudochristi, et pseudoprophetæ | et dabunt signa magna, et prodigia | ita ut in errorem inducantur (si fieri potest) etiam electi
+     surgent=shall arise (fut.); enim=for; pseudochristi=false Christs (nom.); pseudoprophetæ=false prophets (nom.); dabunt=they shall give (fut.); signa=signs (acc.); magna=great (acc.); prodigia=wonders (acc.); ita ut=so that (subj.); errorem=in error (acc.); inducantur=might be led (subj. pass.); si fieri potest=if it be possible (cond.); etiam=even; electi=the elect (nom.)
+     → For there shall arise false Christs, and false prophets, and shall show great signs and wonders, so as to deceive (if possible) even the elect.
+
+24:25 Ecce prædixi vobis.
+     Ecce prædixi vobis
+     ecce=behold (adv.); prædixi=I have foretold (perf.); vobis=you (dat.)
+     → Behold, I have foretold it to you.
+
+24:26 Si ergo dixerint vobis: Ecce in deserto est, nolite exire; Ecce in penetralibus, nolite credere.
+     Si ergo dixerint vobis | Ecce in deserto est | nolite exire | Ecce in penetralibus | nolite credere
+     si=if (conj.); ergo=therefore; dixerint=they shall say (fut. perf. subj.); vobis=to you (dat.); deserto=in the desert (abl.); est=he is; nolite exire=do not go out (imperative); penetralibus=in the inner chambers (abl.); nolite credere=do not believe (imperative)
+     → If therefore they shall say to you: Behold, he is in the desert: go ye not out. Behold, he is in the closets: believe it not.
+
+24:27 Sicut enim fulgur exit ab oriente, et paret usque in occidentem: ita erit et adventus Filii hominis.
+     Sicut enim fulgur exit ab oriente | et paret usque in occidentem | ita erit et adventus Filii hominis
+     sicut=as/like; enim=for; fulgur=lightning (nom.); exit=comes out (pres.); oriente=from the east (abl.); paret=appears (pres.); usque=even to (adv.); occidentem=the west (acc.); ita erit=so shall it be (fut.); adventus=the coming (nom.); filii hominis=of the Son of man (gen.)
+     → For as lightning cometh out of the east, and appeareth even unto the west: so shall also the coming of the Son of man be.
+
+24:28 Ubicumque fuerit corpus, illic congregabuntur et aquilæ.
+     Ubicumque fuerit corpus | illic congregabuntur et aquilæ
+     ubicumque=wherever (adv.); fuerit=there is (fut. perf.); corpus=the body (nom.); illic=there; congregabuntur=shall be gathered (fut. pass.); aquilæ=eagles (nom.)
+     → Wheresoever the body shall be, there shall the eagles also be gathered together.
+
+24:29 Statim autem post tribulationem dierum illorum sol obscurabitur, et luna non dabit lumen suum, et stellæ cadent de cælo, et virtutes cælorum commovebuntur:
+     Statim autem post tribulationem dierum illorum | sol obscurabitur | et luna non dabit lumen suum | et stellæ cadent de cælo | et virtutes cælorum commovebuntur
+     statim=immediately (adv.); autem=and; post=after (acc.); tribulationem=the tribulation (acc.); dierum illorum=of those days (gen.); sol=the sun (nom.); obscurabitur=shall be darkened (fut. pass.); luna=the moon (nom.); non dabit=shall not give (fut.); lumen=light (acc.); suum=its; stellæ=stars (nom.); cadent=shall fall (fut.); cælo=from the sky (abl.); virtutes=the powers (nom.); commovebuntur=shall be moved (fut. pass.)
+     → And immediately after the tribulation of those days, the sun shall be darkened, and the moon shall not give her light, and the stars shall fall from heaven, and the powers of heaven shall be moved.
+
+24:30 et tunc parebit signum Filii hominis in cælo: et tunc plangent omnes tribus terræ: et videbunt Filium hominis venientem in nubibus cæli cum virtute multa et majestate.
+     et tunc parebit signum Filii hominis in cælo | et tunc plangent omnes tribus terræ | et videbunt Filium hominis venientem in nubibus cæli cum virtute multa et majestate
+     tunc=then; parebit=shall appear (fut.); signum=the sign (nom.); filii hominis=of the Son of man (gen.); cælo=in heaven (abl.); plangent=shall mourn (fut.); omnes=all (nom.); tribus=the tribes (nom.); terræ=of the earth (gen.); videbunt=shall see (fut.); venientem=coming (acc. ptc.); nubibus=in the clouds (abl.); cæli=of the sky (gen.); virtute=with power (abl.); multa=great (abl.); majestate=and majesty (abl.)
+     → And then shall appear the sign of the Son of man in heaven: and then shall all the tribes of the earth mourn: and they shall see the Son of man coming in the clouds of heaven with much power and majesty.
+
+24:31 Et mittet angelos suos cum tuba, et voce magna: et congregabunt electos ejus a quatuor ventis, a summis cælorum usque ad terminos eorum.
+     Et mittet angelos suos cum tuba, et voce magna | et congregabunt electos ejus | a quatuor ventis | a summis cælorum usque ad terminos eorum
+     mittet=shall send (fut.); angelos=angels (acc.); suos=his; cum=with (abl.); tuba=a trumpet (abl.); voce=a voice (abl.); magna=great (abl.); congregabunt=shall gather (fut.); electos=the elect (acc.); ejus=his; a quatuor ventis=from the four winds (abl.); summis=from the heights (abl.); cælorum=of the heavens (gen.); usque=even to (adv.); terminos=the ends (acc.); eorum=of them (gen.)
+     → And he shall send his angels with a great trumpet, and they shall gather together his elect from the four winds, from the farthest parts of the heavens to the ends thereof.
+
+24:32 Ab arbore autem fici discite parabolam: cum jam ramus ejus tener fuerit, et folia nata, scitis quia prope est æstas:
+     Ab arbore autem fici discite parabolam | cum jam ramus ejus tener fuerit | et folia nata | scitis quia prope est æstas
+     ab arbore=from the fig tree (abl.); autem=and; fici=of the fig (gen.); discite=learn (imperative); parabolam=a parable (acc.); cum=when (conj.); jam=now; ramus=the branch (nom.); ejus=its; tener=tender (nom.); fuerit=has become (fut. perf.); folia=leaves (nom.); nata=born/produced (nom.); scitis=you know (pres. 2nd pl.); quia=that; prope=near (adv.); est=is; æstas=summer (nom.)
+     → Now of the fig tree learn ye a parable: When the branch thereof is now tender, and the leaves come forth, you know that summer is nigh.
+
+24:33 ita et vos cum videritis hæc omnia, scitote quia prope est, in januis.
+     ita et vos cum videritis hæc omnia | scitote quia prope est | in januis
+     ita=so; et vos=you also; cum=when (conj.); videritis=you shall have seen (fut. perf. 2nd pl.); hæc=these (nom. neut. pl.); omnia=all; scitote=know (imperative); quia=that; prope est=it is near (pres.); januis=at the doors (abl.)
+     → So you also, when you shall see all these things, know ye that it is nigh, even at the doors.
+
+24:34 Amen dico vobis, quia non præteribit generatio hæc, donec omnia hæc fiant.
+     Amen dico vobis | quia non præteribit generatio hæc | donec omnia hæc fiant
+     amen=amen (adv.); dico=I say (pres.); vobis=to you (dat.); quia=that; non præteribit=shall not pass away (fut.); generatio=the generation (nom.); hæc=this (nom.); donec=until; omnia=all (nom. neut. pl.); fiant=come to pass (subj. pass.)
+     → Amen I say to you, that this generation shall not pass, till all these things are done.
+
+24:35 Cælum et terra transibunt, verba autem mea non præteribunt.
+     Cælum et terra transibunt | verba autem mea non præteribunt
+     cælum=heaven (nom.); terra=and earth (nom.); transibunt=shall pass away (fut.); verba=my words (nom.); autem=but; mea=mine; non præteribunt=shall not pass away (fut.)
+     → Heaven and earth shall pass away, but my words shall not pass away.
+
+24:36 De die autem illa et hora nemo scit, neque angeli cælorum, nisi solus Pater.
+     De die autem illa et hora | nemo scit | neque angeli cælorum | nisi solus Pater
+     de die=concerning the day (abl.); autem=and; illa=that (abl.); hora=the hour (abl.); nemo=no one (nom.); scit=knows (pres.); neque=nor; angeli=angels (nom.); cælorum=of the heavens (gen.); nisi=except; solus=alone (nom.); pater=the Father (nom.)
+     → But of that day and hour no one knoweth, not the angels of heaven, but the Father alone.
+
+24:37 Sicut autem in diebus Noë, ita erit et adventus Filii hominis:
+     Sicut autem in diebus Noë | ita erit et adventus Filii hominis
+     sicut=as; autem=and; diebus=in the days (abl.); noë=of Noah (gen.); ita=so; erit=shall it be (fut.); adventus=the coming (nom.); filii hominis=of the Son of man (gen.)
+     → And as in the days of Noe, so shall also the coming of the Son of man be.
+
+24:38 sicut enim erant in diebus ante diluvium comedentes et bibentes, nubentes et nuptum tradentes, usque ad eum diem, quo intravit Noë in arcam,
+     sicut enim erant | in diebus ante diluvium | comedentes et bibentes, nubentes et nuptum tradentes | usque ad eum diem | quo intravit Noë in arcam
+     sicut=as; enim=for; erant=they were (impf.); diebus=in the days (abl.); ante diluvium=before the flood (acc.); comedentes=eating (nom. ptc.); bibentes=drinking (nom. ptc.); nubentes=marrying (nom. ptc.); nuptum tradentes=being given in marriage (nom. ptc. pass.); usque=until (adv.); eum diem=that day (acc.); quo=when (abl.); intravit=entered (perf.); noë=Noah (nom.); arcam=into the ark (acc.)
+     → For as in those days before the flood, they were eating and drinking, marrying and giving in marriage, even till that day in which Noe entered into the ark,
+
+24:39 et non cognoverunt donec venit diluvium, et tulit omnes: ita erit et adventus Filii hominis.
+     et non cognoverunt | donec venit diluvium | et tulit omnes | ita erit et adventus Filii hominis
+     cognoverunt=they knew (perf.); donec=until (adv.); venit=came (perf.); diluvium=the flood (nom.); tulit=took away (perf.); omnes=all (acc.); ita erit=so shall it be (fut.); adventus=the coming (nom.); filii hominis=of the Son of man (gen.)
+     → And they knew not till the flood came, and took them all away: so shall also the coming of the Son of man be.
+
+24:40 Tunc duo erunt in agro: unus assumetur, et unus relinquetur.
+     Tunc duo erunt in agro | unus assumetur | et unus relinquetur
+     tunc=then; duo=two (nom. pl.); erunt=shall be (fut.); agro=in the field (abl.); unus=one (nom.); assumetur=shall be taken (fut. pass.); relinquetur=shall be left (fut. pass.)
+     → Then two shall be in the field, one shall be taken, and one shall be left.
+
+24:41 Duæ molentes in mola: una assumetur, et una relinquetur.
+     Duæ molentes in mola | una assumetur | et una relinquetur
+     duæ=two (nom. fem. pl.); molentes=grinding (nom. fem. ptc.); mola=at the mill (abl.); una=one (nom.); assumetur=shall be taken (fut. pass.); relinquetur=shall be left (fut. pass.)
+     → Two women shall be grinding at the mill, one shall be taken, and one shall be left.
+
+24:42 Vigilate ergo, quia nescitis qua hora Dominus vester venturus sit.
+     Vigilate ergo | quia nescitis qua hora | Dominus vester venturus sit
+     vigilate=watch (imperative); ergo=therefore; quia=for; nescitis=you know not (pres. 2nd pl.); qua hora=at what hour (abl.); dominus=the Lord (nom.); vester=your; venturus sit=is about to come (fut. ptc. + subj.)
+     → Watch ye therefore, because you know not what hour your Lord will come.
+
+24:43 Illud autem scitote, quoniam si sciret paterfamilias qua hora fur venturus esset, vigilaret utique, et non sineret perfodi domum suam.
+     Illud autem scitote | quoniam si sciret paterfamilias qua hora fur venturus esset | vigilaret utique | et non sineret perfodi domum suam
+     illud=that (acc.); autem=and; scitote=know (imperative); quoniam=because; si sciret=if he knew (impf. subj.); paterfamilias=the master of the house (nom.); qua hora=at what hour (abl.); fur=the thief (nom.); venturus esset=was about to come (impf. subj. pass.); vigilaret=he would watch (impf. subj.); utique=certainly (adv.); non sineret=he would not allow (impf. subj.); perfodi=to be broken into (inf. pass.); domum=his house (acc.); suam=his
+     → But know this, that if the master of the house knew at what hour the thief would come, he would certainly watch, and would not suffer his house to be broken open.
+
+24:44 Ideo et vos estote parati: quia qua nescitis hora Filius hominis venturus est.
+     Ideo et vos estote parati | quia qua nescitis hora | Filius hominis venturus est
+     ideo=therefore; et vos=you also; estote=be (imperative); parati=ready (nom. pl.); quia=because; qua=at what (abl.); nescitis=you know not (pres. 2nd pl.); hora=hour (abl.); filius=the Son (nom.); hominis=of man (gen.); venturus est=is about to come (fut. ptc. + pres.)
+     → Therefore be you also ready: because at what hour you know not the Son of man will come.
+
+24:45 Quis, putas, est fidelis servus, et prudens, quem constituit dominus suus super familiam suam ut det illis cibum in tempore?
+     Quis, putas, est fidelis servus, et prudens | quem constituit dominus suus | super familiam suam | ut det illis cibum in tempore
+     quis=who (nom.); putas=do you think (pres. 2nd sg.); est=is; fidelis=faithful (nom.); servus=servant (nom.); prudens=prudent (nom.); quem=whom (acc.); constituit=he appointed (perf.); dominus=his master (nom.); super=over (acc.); familiam=the household (acc.); suam=his; ut det=to give (subj.); cibum=food (acc.); tempore=at the proper time (abl.)
+     → Who, thinkest thou, is a faithful and wise servant, whom his lord hath appointed over his household, to give them meat in due season?
+
+24:46 Beatus ille servus, quem cum venerit dominus ejus, invenerit sic facientem.
+     Beatus ille servus | quem cum venerit dominus ejus | invenerit sic facientem
+     beatus=blessed (nom.); ille=that (nom.); servus=servant (nom.); quem=whom (acc.); cum venerit=when shall come (perf. subj.); dominus=the master (nom.); ejus=his; invenerit=shall have found (perf. subj.); sic=so; facientem=doing (acc. ptc.)
+     → Blessed is that servant, whom when his lord shall come, he shall find so doing.
+
+24:47 Amen dico vobis, quoniam super omnia bona sua constituet eum.
+     Amen dico vobis | quoniam super omnia bona sua constituet eum
+     amen=amen (adv.); dico=I say (pres.); vobis=to you (dat.); quoniam=that; super omnia=over all (acc.); bona=goods (nom. neut. pl.); sua=his; constituet=he shall place (fut.); eum=him
+     → Amen I say to you, that he shall place him over all his goods.
+
+24:48 Si autem dixerit malus servus ille in corde suo: Moram fecit dominus meus venire:
+     Si autem dixerit malus servus ille | in corde suo | Moram fecit dominus meus venire
+     si=if (conj.); autem=and; dixerit=shall have said (perf. subj.); malus=wicked (nom.); servus=servant (nom.); ille=that (nom.); corde=in the heart (abl.); suo=his; moram fecit=delays (perf.); dominus=the master (nom.); meus=my; venire=to come (inf.)
+     → But if that wicked servant shall say in his heart: My lord is long a coming:
+
+24:49 et cœperit percutere conservos suos, manducet autem et bibat cum ebriosis:
+     et cœperit percutere conservos suos | manducet autem et bibat cum ebriosis
+     cœperit=shall begin (perf. subj.); percutere=to beat (inf.); conservos=fellow servants (acc.); suos=his; manducet=he shall eat (subj.); autem=and; bibat=drink (subj.); cum=with (abl.); ebriosis=drunkards (abl.)
+     → And shall begin to strike his fellow servants, and shall eat and drink with drunkards:
+
+24:50 veniet dominus servi illius in die qua non sperat, et hora qua ignorat:
+     veniet dominus servi illius | in die qua non sperat | et hora qua ignorat
+     veniet=shall come (fut.); dominus=the master (nom.); servi=of the servant (gen.); illius=of that one (gen.); die=on the day (abl.); qua=in which (abl.); non sperat=he doth not expect (pres.); hora=at the hour (abl.); ignorat=he knoweth not (pres.)
+     → The lord of that servant shall come in a day that he looketh not for, and at an hour that he knoweth not:
+
+24:51 et dividet eum, partemque ejus ponet cum hypocritis: illic erit fletus et stridor dentium.
+     et dividet eum | partemque ejus ponet cum hypocritis | illic erit fletus et stridor dentium
+     dividet=he shall separate (fut.); eum=him; partemque=and his part (acc.); ejus=his; ponet=he shall put (fut.); hypocritis=with hypocrites (abl.); illic=there; erit=shall be (fut.); fletus=weeping (nom.); stridor=gnashing (nom.); dentium=of teeth (gen.)
+     → And he shall separate him, and appoint his portion with the hypocrites: there shall be weeping and gnashing of teeth.

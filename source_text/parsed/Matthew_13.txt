@@ -1,0 +1,298 @@
+Evangelium secundum Matthæum — Capitulum 13 (parsed)
+
+Format per verse:
+  [ref] Latin original
+        phrase | phrase | phrase       (how the sentence breaks up)
+        word=meaning; ...              (gloss of non-obvious words)
+        → English translation
+-----------------------------------------------------------------
+
+13:1 In illo die exiens Jesus de domo, sedebat secus mare.
+     In illo die exiens Jesus de domo | sedebat secus mare
+     in illo die=on that day; exiens=going out (pres. ptc.); de domo=from the house (abl.); sedebat=he sat (impf.); secus=by; mare=the sea (acc.)
+     → In that day going out from the house, Jesus sat by the sea side.
+
+13:2 Et congregatæ sunt ad eum turbæ multæ, ita ut naviculam ascendens sederet: et omnis turba stabat in littore,
+     Et congregatæ sunt ad eum turbæ multæ | ita ut naviculam ascendens sederet | et omnis turba stabat in littore
+     congregatæ sunt=gathered together (perf. pass.); turbæ multæ=large crowds (nom. f.); ita ut=so that (subj.); naviculam=a boat (acc.); ascendens=getting into (pres. ptc.); sederet=he sat (impf. subj.); omnis turba=all the crowd (nom.); stabat=stood (impf.); littore=on the shore (abl.)
+     → And large crowds were gathered unto him, so that he got into a boat and sat: and all the multitude stood on the shore.
+
+13:3 et locutus est eis multa in parabolis, dicens: Ecce exiit qui seminat, seminare.
+     et locutus est eis multa in parabolis | dicens | Ecce exiit qui seminat | seminare
+     locutus est=he spoke (perf.); eis=to them (dat.); multa=many things (neut. acc.); parabolis=in parables (abl.); dicens=saying (pres. ptc.); ecce exiit=behold went out; qui seminat=one who sows; seminare=to sow (inf.)
+     → And he spoke to them many things in parables, saying: Behold the sower went out to sow.
+
+13:4 Et dum seminat, quædam ceciderunt secus viam, et venerunt volucres cæli, et comederunt ea.
+     Et dum seminat | quædam ceciderunt secus viam | et venerunt volucres cæli | et comederunt ea
+     dum seminat=while he was sowing (impf.); quædam=some seeds (f. nom.); ceciderunt=fell (perf.); secus viam=beside the way (acc.); venerunt volucres cæli=the birds of the air came (perf.); comederunt=ate (perf.); ea=them (f. acc.)
+     → And as he sowed, some seeds fell by the way side, and the birds of the air came and ate them up.
+
+13:5 Alia autem ceciderunt in petrosa, ubi non habebant terram multam: et continuo exorta sunt, quia non habebant altitudinem terræ:
+     Alia autem ceciderunt in petrosa | ubi non habebant terram multam | et continuo exorta sunt | quia non habebant altitudinem terræ
+     lia=other seeds (f. nom.); petrosa=on rocky ground (acc. f.); ubi=where; habebant terram multam=they did not have much earth (impf. acc.); continuo exorta sunt=immediately sprang up (perf. pass.); altitudinem terræ=depth of earth (acc.)
+     → Other seeds fell upon stony ground, where they had not much earth: and forthwith they sprang up, because they had no deepness of earth.
+
+13:6 sole autem orto æstuaverunt; et quia non habebant radicem, aruerunt.
+     sole autem orto æstuaverunt | et quia non habebant radicem | aruerunt
+     sole orto=when the sun rose (abl. abs.); æstuaverunt=they were scorched (perf.); radicem=a root (acc.); aruerunt=they withered (perf.)
+     → But when the sun was up they were scorched, and because they had no roots, they withered away.
+
+13:7 Alia autem ceciderunt in spinas: et creverunt spinæ, et suffocaverunt ea.
+     Alia autem ceciderunt in spinas | et creverunt spinæ | et suffocaverunt ea
+     alia=other seeds (f. nom.); ceciderunt=fell (perf.); spinas=thorns (acc. f.); creverunt spinæ=the thorns grew (perf.); suffocaverunt=they choked (perf.); ea=them (f. acc.)
+     → And other seeds fell among thorns, and the thorns grew up and choked them.
+
+13:8 Alia autem ceciderunt in terram bonam: et dabant fructum, aliud centesimum, aliud sexagesimum, aliud trigesimum.
+     Alia autem ceciderunt in terram bonam | et dabant fructum | aliud centesimum, aliud sexagesimum, aliud trigesimum
+     alia=other seeds (f. nom.); terram bonam=good ground (acc. f.); dabant fructum=bore fruit (impf. acc.); aliud centesimum=some a hundredfold; sexagesimum=sixtyfold; trigesimum=thirtyfold (all nom. neut.)
+     → And other seeds fell upon good ground: and they bore fruit, some a hundredfold, some sixtyfold, and some thirtyfold.
+
+13:9 Qui habet aures audiendi, audiat.
+     Qui habet aures audiendi | audiat
+     qui habet aures=he who has ears (nom.); audiendi=of hearing (gen.); audiat=let him hear (3rd sing. subj.)
+     → He who hath ears to hear, let him hear.
+
+13:10 Et accedentes discipuli dixerunt ei: Quare in parabolis loqueris eis?
+     Et accedentes discipuli dixerunt ei | Quare in parabolis loqueris eis
+     accedentes=approaching (pres. ptc.); discipuli=disciples (nom.); dixerunt ei=said to him (dat.); quare=why; parabolis=in parables (abl.); loqueris eis=do you speak to them (2nd sing. pres.)
+     → And his disciples came and said to him: Why speakest thou to them in parables?
+
+13:11 Qui respondens, ait illis: Quia vobis datum est nosse mysteria regni cælorum: illis autem non est datum.
+     Qui respondens, ait illis | Quia vobis datum est nosse mysteria regni cælorum | illis autem non est datum
+     qui respondens=he answering (nom. ptc.); ait illis=said to them (dat.); vobis datum est=it has been given to you (dat.); nosse=to know (inf.); mysteria=mysteries (acc.); regni cælorum=of the kingdom of heaven (gen.); illis=to them (dat.); non est datum=it has not been given
+     → Who answered and said to them: Because to you it is given to know the mysteries of the kingdom of heaven: but to them it is not given.
+
+13:12 Qui enim habet, dabitur ei, et abundabit: qui autem non habet, et quod habet auferetur ab eo.
+     Qui enim habet | dabitur ei, et abundabit | qui autem non habet | et quod habet auferetur ab eo
+     qui habet=he who has (nom.); dabitur ei=it shall be given to him (dat.); abundabit=it shall abound (3rd sing. fut.); qui non habet=he who has not (nom.); quod habet=what he has (nom. neut.); auferetur ab eo=shall be taken from him (abl.)
+     → For he that hath, to him shall be given, and he shall abound: but he that hath not, from him shall be taken away even that which he hath.
+
+13:13 Ideo in parabolis loquor eis: quia videntes non vident, et audientes non audiunt, neque intelligunt.
+     Ideo in parabolis loquor eis | quia videntes non vident | et audientes non audiunt, neque intelligunt
+     ideo=therefore; parabolis=in parables (abl.); loquor eis=I speak to them (dat.); videntes=seeing (pres. ptc. nom.); non vident=they do not see; audientes=hearing (pres. ptc. nom.); non audiunt=they do not hear; intelligunt=they understand
+     → Therefore do I speak to them in parables: because seeing they see not, and hearing they hear not, neither do they understand.
+
+13:14 Et adimpletur in eis prophetia Isaiæ, dicentis: Auditu audietis, et non intelligetis: et videntes videbitis, et non videbitis.
+     Et adimpletur in eis prophetia Isaiæ | dicentis | Auditu audietis, et non intelligetis | et videntes videbitis, et non videbitis
+     adimpletur=is fulfilled (3rd sing. pass.); eis=in them (abl.); prophetia isaiæ=the prophecy of Isaiah (nom.); dicentis=saying (pres. ptc. gen.); auditu audietis=hearing you shall hear (abl. inf.); intelligetis=you shall understand; videntes videbitis=seeing you shall see; non videbitis=you shall not perceive/know (2nd pl. fut.)
+     → And the prophecy of Isaiah is fulfilled in them, who saith: By hearing you shall hear, and shall not understand: and seeing you shall see, and shall not perceive.
+
+13:15 Incrassatum est enim cor populi hujus, et auribus graviter audierunt, et oculos suos clauserunt: nequando videant oculis, et auribus audiant, et corde intelligant, et convertantur, et sanem eos.
+     Incrassatum est enim cor populi hujus | et auribus graviter audierunt | et oculos suos clauserunt | nequando videant oculis, et auribus audiant, et corde intelligant, et convertantur, et sanem eos
+     incrassatum est=has been hardened (perf. pass.); cor=the heart (nom.); populi hujus=of this people (gen.); auribus graviter audierunt=they heard heavily with their ears (abl. adv.); oculos suos=their eyes (acc.); clauserunt=they closed (perf.); nequando=lest perhaps/that not; videant=they see (subj.); audiant=they hear (subj.); intelligant=they understand (subj.); convertantur=they turn (subj.); sanem=I heal (1st sing. subj.); eos=them (acc.)
+     → For the heart of this people is grown gross, and with their ears they have been dull of hearing, and their eyes they have shut: lest at any time they should see with their eyes, and hear with their ears, and understand with their heart, and be converted, and I should heal them.
+
+13:16 Vestri autem beati oculi quia vident, et aures vestræ quia audiunt.
+     Vestri autem beati oculi quia vident | et aures vestræ quia audiunt
+     vestri=your (gen.); beati oculi=blessed eyes (nom.); quia=because; vident=they see (3rd pl.); aures vestræ=your ears (nom. f.); audiunt=they hear (3rd pl.)
+     → But blessed are your eyes, because they see, and your ears, because they hear.
+
+13:17 Amen quippe dico vobis, quia multi prophetæ et justi cupierunt videre quæ videtis, et non viderunt: et audire quæ auditis, et non audierunt.
+     Amen quippe dico vobis | quia multi prophetæ et justi cupierunt videre quæ videtis | et non viderunt | et audire quæ auditis, et non audierunt
+     amen quippe=yea verily; dico vobis=I say to you; multi prophetæ et justi=many prophets and righteous men (nom.); cupierunt videre=desired to see (perf.); quæ videtis=what you see (f. acc.); non viderunt=did not see; audire=to hear (inf.); auditis=you hear (2nd pl.); audierunt=they heard (perf.)
+     → Amen I say to you, that many prophets and just men have desired to see the things that you see, and have not seen them: and to hear the things that you hear, and have not heard them.
+
+13:18 Vos ergo audite parabolam seminantis.
+     Vos ergo audite parabolam seminantis
+     vos=you (nom.); ergo=therefore; audite=hear (2nd pl. imper.); parabolam=the parable (acc.); seminantis=of the sower (gen. m. ptc.)
+     → Hear you therefore the parable of the sower.
+
+13:19 Omnis qui audit verbum regni, et non intelligit, venit malus, et rapit quod seminatum est in corde ejus: hic est qui secus viam seminatus est.
+     Omnis qui audit verbum regni, et non intelligit | venit malus | et rapit quod seminatum est in corde ejus | hic est qui secus viam seminatus est
+     omnis qui audit=every one that hears (nom.); verbum regni=the word of the kingdom (acc.); intelligit=he understands (3rd sing.); venit malus=the evil one comes (nom.); rapit=snatches away (3rd sing.); quod seminatum est=what has been sown (nom. neut. ptc.); corde ejus=in his heart (abl.); secus viam=by the wayside (acc.); seminatus est=has been sown (perf. ptc.)
+     → When any one heareth the word of the kingdom, and understandeth it not, there cometh the wicked one, and catcheth away what was sown in his heart: and this is he who received the seed by the way side.
+
+13:20 Qui autem super petrosa seminatus est, hic est qui verbum audit, et continuo cum gaudio accipit illud:
+     Qui autem super petrosa seminatus est | hic est qui verbum audit | et continuo cum gaudio accipit illud
+     qui super petrosa seminatus est=he who is sown on stony ground (nom. ptc.); hic est=this is (nom.); verbum audit=hears the word (acc.); continuo cum gaudio=immediately with joy (abl.); accipit illud=he receives it (acc. neut.)
+     → And he that received the seed upon stony ground, is he that heareth the word, and immediately with joy receiveth it.
+
+13:21 non habet autem in se radicem, sed est temporalis: facta autem tribulatione et persecutione propter verbum, continuo scandalizatur.
+     non habet autem in se radicem | sed est temporalis | facta autem tribulatione et persecutione propter verbum | continuo scandalizatur
+     non habet=he has not (3rd sing.); radicem=a root (acc.); temporalis=temporary (nom.); facta=when there come (abl. abs. f.); tribulatione=tribulation (abl.); persecutione=persecution (abl.); propter verbum=because of the word (acc.); continuo=immediately (abl.); scandalizatur=he is scandalized (3rd sing. pass.)
+     → Yet he hath not root in himself, but is only for a time: and when there ariseth tribulation and persecution because of the word, he is immediately scandalized.
+
+13:22 Qui autem seminatus est in spinis, hic est qui verbum audit, et sollicitudo sæculi istius, et fallacia divitiarum suffocat verbum, et sine fructu efficitur.
+     Qui autem seminatus est in spinis | hic est qui verbum audit | et sollicitudo sæculi istius, et fallacia divitiarum suffocat verbum | et sine fructu efficitur
+     qui seminatus est in spinis=he who is sown among thorns (nom. ptc.); hic est=this is (nom.); verbum audit=hears the word (acc.); sollicitudo sæculi=the cares of the world (nom.); fallacia divitiarum=the deceitfulness of riches (nom.); suffocat verbum=choke the word (3rd sing. acc.); sine fructu=without fruit (abl.); efficitur=becomes (3rd sing. pass.)
+     → And he that received the seed among thorns, is he that heareth the word, and the care of this world and the deceitfulness of riches choketh up the word, and he becometh fruitless.
+
+13:23 Qui vero in terram bonam seminatus est, hic est qui audit verbum, et intelligit, et fructum affert, et facit aliud quidem centesimum, aliud autem sexagesimum, aliud vero trigesimum.
+     Qui vero in terram bonam seminatus est | hic est qui audit verbum, et intelligit | et fructum affert | et facit aliud quidem centesimum, aliud autem sexagesimum, aliud vero trigesimum
+     qui in terram bonam seminatus est=he who is sown on good ground (nom. ptc.); hic est=this is (nom.); audit verbum=hears the word (acc.); intelligit=understands (3rd sing.); fructum affert=bears fruit (acc.); aliud centesimum=some a hundredfold; sexagesimum=sixtyfold; trigesimum=thirtyfold (all nom. neut.)
+     → But he that received the seed upon good ground, is he that heareth the word, and understandeth, and beareth fruit, and yieldeth the one an hundredfold, and another sixtyfold, and another thirtyfold.
+
+13:24 Aliam parabolam proposuit illis, dicens: Simile factum est regnum cælorum homini, qui seminavit bonum semen in agro suo:
+     Aliam parabolam proposuit illis | dicens | Simile factum est regnum cælorum homini | qui seminavit bonum semen in agro suo
+     aliam parabolam=another parable (acc. f.); proposuit illis=he set before them (dat.); dicens=saying (pres. ptc.); simile factum est=the kingdom of heaven is like (nom. neut. ptc.); homini=to a man (dat.); qui seminavit=who sowed; bonum semen=good seed (acc.); agro suo=in his field (abl.)
+     → Another parable he proposed to them, saying: The kingdom of heaven is likened to a man that sowed good seed in his field.
+
+13:25 cum autem dormirent homines, venit inimicus ejus, et superseminavit zizania in medio tritici, et abiit.
+     cum autem dormirent homines | venit inimicus ejus | et superseminavit zizania in medio tritici | et abiit
+     cum dormirent=when men were sleeping (impf. subj.); inimicus ejus=his enemy (nom.); superseminavit=sowed also (perf.); zizania=tares/weeds (acc. f.); medio tritici=in the midst of wheat (abl.); abiit=he went away (perf.)
+     → But while men were asleep, his enemy came and oversowed cockle among the wheat, and went his way.
+
+13:26 Cum autem crevisset herba, et fructum fecisset, tunc apparuerunt et zizania.
+     Cum autem crevisset herba, et fructum fecisset | tunc apparuerunt et zizania
+     cum crevisset herba=when the grass had grown (plup. subj.); fructum fecisset=and had borne fruit (plup. subj.); tunc=then; apparuerunt zizania=the tares appeared (perf.)
+     → And when the blade was sprung up, and had brought forth fruit, then appeared also the cockle.
+
+13:27 Accedentes autem servi patrisfamilias, dixerunt ei: Domine, nonne bonum semen seminasti in agro tuo? unde ergo habet zizania?
+     Accedentes autem servi patrisfamilias | dixerunt ei | Domine, nonne bonum semen seminasti in agro tuo | unde ergo habet zizania
+     accedentes servi patrisfamilias=the servants of the householder coming (nom. ptc.); dixerunt ei=said to him (dat.); domine=lord (voc.); nonne=did not you; bonum semen=good seed (acc.); seminasti=sow (2nd sing. perf.); agro tuo=in your field (abl.); unde=whence; ergo=then; habet zizania=came the tares (acc. f.)
+     → So the servants of the householder came and said to him: Sir, didst thou not sow good seed in thy field? whence then hath it tares?
+
+13:28 Et ait illis: Inimicus homo hoc fecit. Servi autem dixerunt ei: Vis, imus, et colligimus ea?
+     Et ait illis | Inimicus homo hoc fecit | Servi autem dixerunt ei | Vis, imus, et colligimus ea
+     ait illis=he said to them (dat.); inimicus homo=an enemy man (nom.); hoc fecit=did this (acc.); servi=the servants (nom.); dixerunt ei=said to him (dat.); vis=do you wish (2nd sing. pres.); imus=we go (1st pl.); colligimus ea=we gather them (f. acc.)
+     → And he said to them: An enemy hath done this. And the servants said to him: Wilt thou that we go and gather it up?
+
+13:29 Et ait: Non: ne forte colligentes zizania, eradicetis simul cum eis et triticum.
+     Et ait | Non | ne forte colligentes zizania, eradicetis simul cum eis et triticum
+     ait=he said (3rd sing.); non=no; ne forte=lest perhaps; colligentes zizania=gathering tares (pres. ptc. nom.); eradicetis=you root up (2nd pl. subj.); simul cum eis=together with them (abl.); triticum=the wheat (acc.)
+     → And he said: No; lest in gathering up the tares you root up the wheat also with it.
+
+13:30 Sinite utraque crescere usque ad messem, et in tempore messis dicam messoribus: Colligite primum zizania, et alligate ea in fasciculos ad comburendum: triticum autem congregate in horreum meum.
+     Sinite utraque crescere usque ad messem | et in tempore messis dicam messoribus | Colligite primum zizania, et alligate ea in fasciculos ad comburendum | triticum autem congregate in horreum meum
+     sinite=let (2nd pl. imper.); utraque=both (nom. f.); crescere=grow (inf.); usque ad messem=until the harvest (acc.); tempore messis=at harvest time (abl.); dicam=I will say (1st sing. fut.); messoribus=to the reapers (dat.); colligite=gather (2nd pl. imper.); primum zizania=first the tares (acc. f.); alligate=bind (2nd pl. imper.); fasciculos=into bundles (acc.); comburendum=to burn (acc. f. ptc.); congregate=gather together (2nd pl. imper.); horreum meum=my granary (acc.)
+     → Suffer both to grow until the harvest, and in the time of harvest I will say to the reapers: Gather up first the tares, and bind them in bundles to burn, but the wheat gather ye into my barn.
+
+13:31 Aliam parabolam proposuit eis dicens: Simile est regnum cælorum grano sinapis, quod accipiens homo seminavit in agro suo:
+     Aliam parabolam proposuit eis dicens | Simile est regnum cælorum grano sinapis | quod accipiens homo seminavit in agro suo
+     aliam parabolam=another parable (acc. f.); proposuit eis=he set before them (dat.); dicens=saying (pres. ptc.); simile est=is like (nom. neut.); grano sinapis=to a grain of mustard seed (abl.); quod accipiens homo=which a man taking (nom. ptc.); seminavit=sowed (perf.); agro suo=in his field (abl.)
+     → Another parable he proposed to them, saying: The kingdom of heaven is like to a grain of mustard seed, which a man took and sowed in his field.
+
+13:32 quod minimum quidem est omnibus seminibus: cum autem creverit, majus est omnibus oleribus, et fit arbor, ita ut volucres cæli veniant, et habitent in ramis ejus.
+     quod minimum quidem est omnibus seminibus | cum autem creverit | majus est omnibus oleribus | et fit arbor | ita ut volucres cæli veniant, et habitent in ramis ejus
+     minimum est=is the smallest (nom. neut.); seminibus=among seeds (abl.); cum creverit=when it has grown (perf. subj.); majus est=is greater (nom. neut.); oleribus=than all herbs (abl.); fit arbor=it becomes a tree (nom. f.); ita ut=so that; volucres cæli=the birds of the air (nom. f.); veniant=come (subj.); habitent=dwell (subj.); ramis ejus=in its branches (abl.)
+     → Which is the least indeed of all seeds; but when it is grown up, it is greater than all herbs, and becometh a tree, so that the birds of the air come and dwell in the branches thereof.
+
+13:33 Aliam parabolam locutus est eis: Simile est regnum cælorum fermento, quod acceptum mulier abscondit in farinæ satis tribus, donec fermentatum est totum.
+     Aliam parabolam locutus est eis | Simile est regnum cælorum fermento | quod acceptum mulier abscondit in farinæ satis tribus | donec fermentatum est totum
+     aliam parabolam=another parable (acc. f.); locutus est eis=he spoke to them (dat.); simile est=is like (nom. neut.); fermento=to leaven (abl.); quod acceptum=which a woman taking (nom. neut. ptc.); abscondit=hid; farinæ satis=three measures of flour (abl.); tribus=three (nom.); donec=until; fermentatum est totum=it was all leavened (neut. perf. ptc.)
+     → Another parable he spoke to them: The kingdom of heaven is like to leaven, which a woman took and hid in three measures of fine flour, until the whole was leavened.
+
+13:34 Hæc omnia locutus est Jesus in parabolis ad turbas: et sine parabolis non loquebatur eis:
+     Hæc omnia locutus est Jesus in parabolis ad turbas | et sine parabolis non loquebatur eis
+     hæc omnia=all these things (neut. acc.); locutus est=he spoke (perf.); parabolis=in parables (abl.); turbas=to the crowds (acc.); sine parabolis=without parables (abl.); non loquebatur eis=he did not speak to them (impf. dat.)
+     → All these things Jesus spoke in parables to the multitudes: and without parables he did not speak to them.
+
+13:35 ut impleretur quod dictum erat per prophetam dicentem: Aperiam in parabolis os meum; eructabo abscondita a constitutione mundi.
+     ut impleretur quod dictum erat per prophetam dicentem | Aperiam in parabolis os meum | eructabo abscondita a constitutione mundi
+     ut impleretur=so that it might be fulfilled (subj.); quod dictum erat=what had been spoken (neut. ptc.); per prophetam=through the prophet (acc.); dicentem=saying (acc. ptc.); aperiam=I will open (1st sing. fut.); parabolis=in parables (abl.); os=my mouth (acc.); eructabo=I will utter (1st sing. fut.); abscondita=hidden things (neut. acc.); constitutione mundi=from the foundation of the world (abl.)
+     → That it might be fulfilled which was spoken by the prophet, saying: I will open my mouth in parables, I will utter things hidden since the foundation of the world.
+
+13:36 Tunc, dimissis turbis, venit in domum: et accesserunt ad eum discipuli ejus, dicentes: Edissere nobis parabolam zizaniorum agri.
+     Tunc, dimissis turbis, venit in domum | et accesserunt ad eum discipuli ejus | dicentes | Edissere nobis parabolam zizaniorum agri
+     tunc=then; dimissis turbis=when he had dismissed the crowds (abl. abs. f.); venit=he came (perf.); domum=to the house (acc.); accesserunt=came (perf.); discipuli ejus=his disciples (nom.); dicentes=saying (pres. ptc.); edissere=explain (2nd sing. imper.); nobis=to us (dat.); parabolam zizaniorum agri=the parable of the tares of the field (acc.)
+     → Then having dismissed the multitudes, he came into the house, and his disciples came to him, saying: Expound to us the parable of the tares of the field.
+
+13:37 Qui respondens ait illis: Qui seminat bonum semen, est Filius hominis.
+     Qui respondens ait illis | Qui seminat bonum semen, est Filius hominis
+     qui respondens=he answering (nom. ptc.); ait illis=said to them (dat.); qui seminat=he who sows (nom.); bonum semen=good seed (acc.); filius hominis=the Son of Man (nom.)
+     → Who answered and said to them: He that soweth the good seed, is the Son of Man.
+
+13:38 Ager autem est mundus. Bonum vero semen, hi sunt filii regni. Zizania autem, filii sunt nequam.
+     Ager autem est mundus | Bonum vero semen, hi sunt filii regni | Zizania autem, filii sunt nequam
+     ager=the field (nom.); mundus=the world (nom.); bonum semen=the good seed (nom. neut.); hi sunt=these are (nom. ptc.); filii regni=the children of the kingdom (nom.); zizania=the tares (nom. f.); filii nequam=the children of the wicked one (nom.)
+     → And the field, is the world. And the good seed are the children of the kingdom. And the tares are the children of the wicked one.
+
+13:39 Inimicus autem, qui seminavit ea, est diabolus. Messis vero, consummatio sæculi est. Messores autem, angeli sunt.
+     Inimicus autem, qui seminavit ea, est diabolus | Messis vero, consummatio sæculi est | Messores autem, angeli sunt
+     inimicus=the enemy (nom.); qui seminavit=who sowed (nom. ptc.); ea=them (f. acc.); diabolus=the devil (nom.); messis=the harvest (nom. f.); consummatio sæculi=the end of the world (nom.); messores=the reapers (nom.); angeli=angels (nom.)
+     → And the enemy that sowed them, is the devil. But the harvest is the end of the world. And the reapers are the angels.
+
+13:40 Sicut ergo colliguntur zizania, et igni comburuntur: sic erit in consummatione sæculi.
+     Sicut ergo colliguntur zizania, et igni comburuntur | sic erit in consummatione sæculi
+     sicut=as; colliguntur=are gathered (3rd pl. pass.); zizania=the tares (nom. f.); igni comburuntur=are burned with fire (abl. pass.); sic erit=so shall it be (nom. neut. fut.); consummatione sæculi=at the end of the world (abl.)
+     → As therefore the tares are gathered up and burnt with fire; so shall it be at the end of the world.
+
+13:41 Mittet Filius hominis angelos suos, et colligent de regno ejus omnia scandala, et eos qui faciunt iniquitatem:
+     Mittet Filius hominis angelos suos | et colligent de regno ejus omnia scandala | et eos qui faciunt iniquitatem
+     mittet=shall send (3rd sing. fut.); filius hominis=the Son of Man (nom.); angelos suos=his angels (acc.); colligent=they shall gather (3rd pl. fut.); de regno ejus=from his kingdom (abl.); omnia scandala=all offences (neut. acc.); eos qui faciunt=those who do (acc. ptc.); iniquitatem=iniquity (acc.)
+     → The Son of Man shall send his angels, and they shall gather out of his kingdom all scandals, and them that work iniquity.
+
+13:42 et mittent eos in caminum ignis. Ibi erit fletus et stridor dentium.
+     et mittent eos in caminum ignis | Ibi erit fletus et stridor dentium
+     mittent=shall cast (3rd pl. fut.); eos=them (acc.); caminum ignis=into a furnace of fire (acc.); ibi=there; erit=shall be (3rd sing. fut.); fletus=weeping (nom.); stridor dentium=gnashing of teeth (nom.)
+     → And shall cast them into the furnace of fire: there shall be weeping and gnashing of teeth.
+
+13:43 Tunc justi fulgebunt sicut sol in regno Patris eorum. Qui habet aures audiendi, audiat.
+     Tunc justi fulgebunt sicut sol in regno Patris eorum | Qui habet aures audiendi, audiat
+     tunc=then; justi=the just (nom.); fulgebunt=shall shine (3rd pl. fut.); sicut sol=as the sun; regno patris eorum=in the kingdom of their Father (abl.); qui habet aures=he who has ears (nom.); audiendi=of hearing (gen.); audiat=let him hear (3rd sing. subj.)
+     → Then shall the just shine as the sun in the kingdom of their Father. He that hath ears to hear, let him hear.
+
+13:44 Simile est regnum cælorum thesauro abscondito in agro: quem qui invenit homo, abscondit, et præ gaudio illius vadit, et vendit universa quæ habet, et emit agrum illum.
+     Simile est regnum cælorum thesauro abscondito in agro | quem qui invenit homo, abscondit | et præ gaudio illius vadit | et vendit universa quæ habet, et emit agrum illum
+     simile est=is like (nom. neut.); thesauro abscondito=to a treasure hidden (abl.); agro=in a field (abl.); quem invenit homo=which a man found (acc. ptc.); abscondit=he hid (perf.); præ gaudio=for joy (abl.); illius=of it (gen.); vadit=goes (3rd sing.); vendit=he sells (3rd sing.); universa quæ habet=all things he has (neut. acc.); emit agrum illum=buys that field (acc.)
+     → The kingdom of heaven is like unto a treasure hidden in a field. Which when a man hath found, he hideth it, and for joy thereof goeth, and selleth all that he hath, and buyeth that field.
+
+13:45 Iterum simile est regnum cælorum homini negotiatori, quærenti bonas margaritas.
+     Iterum simile est regnum cælorum homini negotiatori | quærenti bonas margaritas
+     iterum=again; simile est=is like (nom. neut.); homini negotiatori=to a merchant man (dat.); quærenti=seeking (pres. ptc. dat.); bonas margaritas=good pearls (acc. f.)
+     → Again the kingdom of heaven is like to a merchant seeking good pearls.
+
+13:46 Inventa autem una pretiosa margarita, abiit, et vendidit omnia quæ habuit, et emit eam.
+     Inventa autem una pretiosa margarita | abiit, et vendidit omnia quæ habuit | et emit eam
+     inventa=when he found (fem. abl. abs. ptc.); una pretiosa margarita=one precious pearl (nom. f.); abiit=he went away (perf.); vendidit=he sold (perf.); omnia quæ habuit=all things he had (neut. acc.); emit eam=he bought it (f. acc.)
+     → When he had found one precious pearl, he went his way, and sold all that he had, and bought it.
+
+13:47 Iterum simile est regnum cælorum sagenæ missæ in mare, et ex omni genere piscium congreganti.
+     Iterum simile est regnum cælorum sagenæ missæ in mare | et ex omni genere piscium congreganti
+     iterum=again; simile est=is like (nom. neut.); sagenæ missæ=to a net cast (abl. f. ptc.); mare=into the sea (acc.); ex omni genere=of every kind (abl.); piscium=of fish (gen.); congreganti=gathering (pres. ptc. dat. f.)
+     → Again the kingdom of heaven is like to a net cast into the sea, and gathering together of all kind of fishes.
+
+13:48 Quam, cum impleta esset, educentes, et secus littus sedentes, elegerunt bonis in vasa, malos autem foras miserunt.
+     Quam, cum impleta esset, educentes | et secus littus sedentes | elegerunt bonis in vasa | malos autem foras miserunt
+     quam=which (f. acc.); cum impleta esset=when it was full (plup. subj. f.); educentes=drawing up (pres. ptc. nom.); secus littus=by the shore (acc.); sedentes=sitting (pres. ptc. nom.); elegerunt=they chose (perf.); bonis=the good ones (abl. f.); vasa=into vessels (acc.); malos=the bad ones (acc. f.); foras=outside (adv.); miserunt=they cast (perf.)
+     → Which, when it was full, they drew out, and sitting by the shore, they chose out the good into vessels, but the bad they cast forth.
+
+13:49 Sic erit in consummatione sæculi: exibunt angeli, et separabunt malos de medio justorum,
+     Sic erit in consummatione sæculi | exibunt angeli | et separabunt malos de medio justorum
+     sic erit=so shall it be (nom. neut. fut.); consummatione sæculi=at the end of the world (abl.); exibunt=shall come forth (3rd pl. fut.); angeli=angels (nom.); separabunt=shall separate (3rd pl. fut.); malos=the wicked (acc. m.); de medio justorum=from the midst of the just (abl.)
+     → So shall it be at the end of the world. The angels shall go out, and shall separate the wicked from among the just.
+
+13:50 et mittent eos in caminum ignis: ibi erit fletus, et stridor dentium.
+     et mittent eos in caminum ignis | ibi erit fletus, et stridor dentium
+     mittent=shall cast (3rd pl. fut.); eos=them (acc.); caminum ignis=into a furnace of fire (acc.); ibi=there; erit=shall be (3rd sing. fut.); fletus=weeping (nom.); stridor dentium=gnashing of teeth (nom.)
+     → And shall cast them into the furnace of fire: there shall be weeping and gnashing of teeth.
+
+13:51 Intellexistis hæc omnia? Dicunt ei: Etiam.
+     Intellexistis hæc omnia | Dicunt ei | Etiam
+     intellexistis=have you understood (2nd pl. perf.); hæc omnia=all these things (neut. acc.); dicunt ei=they say to him (dat.); etiam=yes
+     → Have you understood all these things? They say to him: Yea.
+
+13:52 Ait illis: Ideo omnis scriba doctus in regno cælorum, similis est homini patrifamilias, qui profert de thesauro suo nova et vetera.
+     Ait illis | Ideo omnis scriba doctus in regno cælorum | similis est homini patrifamilias | qui profert de thesauro suo nova et vetera
+     ait illis=he said to them (dat.); ideo=therefore; omnis scriba doctus=every scribe learned (nom. m.); regno cælorum=in the kingdom of heaven (abl.); similis est=is like (nom.); homini patrifamilias=to a householder (dat.); qui profert=who brings forth (nom. ptc.); thesauro suo=from his treasure (abl.); nova et vetera=new and old things (neut. acc.)
+     → He saith to them: Therefore every scribe instructed in the kingdom of heaven, is like to a householder, who bringeth forth out of his treasure new things and old.
+
+13:53 Et factum est, cum consummasset Jesus parabolas istas, transiit inde.
+     Et factum est, cum consummasset Jesus parabolas istas | transiit inde
+     factum est=it came to pass (neut. perf. ptc.); cum consummasset=when he had finished (plup. subj.); parabolas istas=these parables (acc. f.); transiit=he departed (perf.); inde=from there (adv.)
+     → And it came to pass, when Jesus had finished these parables, he departed thence.
+
+13:54 Et veniens in patriam suam, docebat eos in synagogis eorum, ita ut mirarentur, et dicerent: Unde huic sapientia hæc, et virtutes?
+     Et veniens in patriam suam | docebat eos in synagogis eorum | ita ut mirarentur, et dicerent | Unde huic sapientia hæc, et virtutes
+     veniens=coming (pres. ptc.); patriam suam=his own country (acc.); docebat eos=he taught them (impf. acc.); synagogis eorum=in their synagogues (abl.); ita ut=so that; mirarentur=they wondered (impf. subj.); dicerent=they said (impf. subj.); unde=whence; huic=to him (dat.); sapientia=wisdom (nom. f.); virtutes=mighty works (nom. f.)
+     → And coming into his own country, he taught them in their synagogue, so that they wondered, and said: Whence came to him this wisdom and these mighty works?
+
+13:55 Nonne hic est fabri filius? nonne mater ejus dicitur Maria, et fratres ejus, Jacobus, et Joseph, et Simon, et Judas?
+     Nonne hic est fabri filius | nonne mater ejus dicitur Maria | et fratres ejus, Jacobus, et Joseph, et Simon, et Judas
+     nonne=is not; hic=this one; fabri filius=the carpenter's son (nom.); mater ejus=his mother (nom.); dicitur=is called (3rd sing. pass.); maria=Mary; fratres ejus=his brothers (nom.); jacobus=James; joseph=Joseph; simon=Simon; judas=Judas (all nom.)
+     → Is not this the carpenter's son? Is not his mother called Mary, and his brethren, James, and Joseph, and Simon, and Judas?
+
+13:56 et sorores ejus, nonne omnes apud nos sunt? unde ergo huic omnia ista?
+     et sorores ejus, nonne omnes apud nos sunt | unde ergo huic omnia ista
+     sorores ejus=his sisters (nom. f.); nonne omnes apud nos=are not all here with us; unde=whence; ergo=then; huic=to him (dat.); omnia ista=all these things (neut. acc.)
+     → And his sisters, are they not all with us? Whence therefore hath he all these things?
+
+13:57 Et scandalizabantur in eo. Jesus autem dixit eis: Non est propheta sine honore, nisi in patria sua, et in domo sua.
+     Et scandalizabantur in eo | Jesus autem dixit eis | Non est propheta sine honore | nisi in patria sua, et in domo sua
+     scandalizabantur=they took offense (impf. pass.); eo=at him (abl.); dixit eis=he said to them (dat.); non est propheta sine honore=a prophet is not without honor (nom.); nisi in patria sua=except in his own country (abl.); domo sua=in his own house (abl.)
+     → And they were scandalized in his regard. But Jesus said to them: A prophet is not without honor, save in his own country, and in his own house.
+
+13:58 Et non fecit ibi virtutes multas propter incredulitatem illorum.
+     Et non fecit ibi virtutes multas | propter incredulitatem illorum
+     non fecit=he did not do (perf.); ibi=there; virtutes multas=many mighty works (acc. f.); propter=on account of; incredulitatem illorum=their unbelief (acc.)
+     → And he did not work many miracles there, because of their want of faith.

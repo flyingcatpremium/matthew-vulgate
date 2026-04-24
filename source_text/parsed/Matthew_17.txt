@@ -1,0 +1,138 @@
+Evangelium secundum Matthæum — Capitulum 17 (parsed)
+
+Format per verse:
+  [ref] Latin original
+        phrase | phrase | phrase       (how the sentence breaks up)
+        word=meaning; ...              (gloss of non-obvious words)
+        → English translation
+-----------------------------------------------------------------
+
+17:1  Et post dies sex assumit Jesus Petrum, et Jacobum, et Joannem fratrem ejus, et ducit illos in montem excelsum seorsum:
+      Et post dies sex assumit Jesus | Petrum, et Jacobum, et Joannem fratrem ejus | et ducit illos in montem excelsum seorsum
+      post dies sex=after six days (acc.); assumit=he took (perf.); Jesus=Jesus (nom.); Petrum=Peter (acc.); Jacobum=James (acc.); Joannem=John (acc.); fratrem ejus=his brother (acc.); ducit=he led (perf.); illos=them (acc.); montem excelsum=a high mountain (acc.); seorsum=apart
+      → And after six days Jesus took Peter, and James, and John his brother, and led them up on a high mountain apart.
+
+17:2  et transfiguratus est ante eos. Et resplenduit facies ejus sicut sol: vestimenta autem ejus facta sunt alba sicut nix.
+      et transfiguratus est ante eos | Et resplenduit facies ejus sicut sol | vestimenta autem ejus facta sunt alba sicut nix
+      transfiguratus est=he was transfigured (perf. pass.); ante eos=before them (acc.); resplenduit=shone (perf.); facies=his face (nom.); sicut sol=like the sun; vestimenta=his garments (nom.); facta sunt=became (perf. pass.); alba=white (nom. pl.); sicut nix=like snow (nom.)
+      → And he was transfigured before them. And his face shone like the sun, and his garments became white as snow.
+
+17:3  Et ecce apparuerunt illis Moyses et Elias cum eo loquentes.
+      Et ecce apparuerunt illis | Moyses et Elias cum eo loquentes
+      ecce=behold; apparuerunt=appeared (perf.); illis=to them (dat.); Moyses=Moses (nom.); Elias=Elijah (nom.); cum eo=with him (abl.); loquentes=speaking (ptc. nom. pl.)
+      → And behold, Moses and Elijah appeared to them, speaking with him.
+
+17:4  Respondens autem Petrus, dixit ad Jesum: Domine, bonum est nos hic esse: si vis, faciamus tria tabernacula, tibi unum, Moysi unum, et Eliæ unum.
+      Respondens autem Petrus, dixit ad Jesum | Domine, bonum est nos hic esse | si vis, faciamus tria tabernacula | tibi unum, Moysi unum, et Eliæ unum
+      Respondens=answering (ptc.); Petrus=Peter (nom.); dixit=he said (perf.); ad Jesum=to Jesus (acc.); Domine=Lord (voc.); bonum est=it is good (pres.); nos hic esse=for us to be here (inf.); si vis=if you wish (pres.); faciamus=let us make (pres. subj.); tria tabernacula=three tents (acc. pl.); tibi=for you (dat.); unum=one (acc.); Moysi=for Moses (dat.); Eliæ=for Elijah (dat.)
+      → And answering, Peter said to Jesus: Lord, it is good for us to be here! If you wish, let us make three tents, one for you, one for Moses, and one for Elijah.
+
+17:5  Adhuc eo loquente, ecce nubes lucida obumbravit eos. Et ecce vox de nube, dicens: Hic est Filius meus dilectus, in quo mihi bene complacui: ipsum audite.
+      Adhuc eo loquente, ecce nubes lucida obumbravit eos | Et ecce vox de nube, dicens | Hic est Filius meus dilectus | in quo mihi bene complacui | ipsum audite
+      Adhuc=still/yet; eo loquente=while he was speaking (abl. abs.); nubes lucida=a bright cloud (nom.); obumbravit eos=overshadowed them (perf.); vox=a voice (nom.); de nube=from the cloud (abl.); dicens=saying; Hic est=this is; Filius meus dilectus=my beloved Son (nom.); in quo=in whom (abl.); bene complacui=I am well pleased (perf.); ipsum=him (acc.); audite=hear (impv.)
+      → While he was still speaking, behold, a bright cloud overshadowed them. And behold, a voice from the cloud, saying: This is my beloved Son, in whom I am well pleased: hear him!
+
+17:6  Et audientes discipuli ceciderunt in faciem suam, et timuerunt valde.
+      Et audientes discipuli | ceciderunt in faciem suam | et timuerunt valde
+      audientes=hearing (ptc.); discipuli=disciples (nom.); ceciderunt=fell (perf.); in faciem suam=on their faces (acc.); timuerunt=they feared (perf.); valde=exceedingly (adv.)
+      → And the disciples hearing this fell on their faces and were greatly afraid.
+
+17:7  Et accessit Jesus, et tetigit eos: dixitque eis: Surgite, et nolite timere.
+      Et accessit Jesus, et tetigit eos | dixitque eis | Surgite, et nolite timere
+      accessit=he came (perf.); tetigit eos=he touched them (perf.); dixitque=and he said (perf.); eis=to them (dat.); Surgite=rise (impv.); nolite timere=do not fear (impv.)
+      → And Jesus came and touched them, and said to them: Rise, and do not fear.
+
+17:8  Levantes autem oculos suos, neminem viderunt, nisi solum Jesum.
+      Levantes autem oculos suos | neminem viderunt | nisi solum Jesum
+      Levantes oculos suos=lifting up their eyes (ptc. acc.); neminem viderunt=they saw no one (perf.); nisi solum=except only; Jesum=Jesus (acc.)
+      → And lifting up their eyes, they saw no one except only Jesus.
+
+17:9  Et descendentibus illis de monte, præcepit eis Jesus, dicens: Nemini dixeritis visionem, donec Filius hominis a mortuis resurgat.
+      Et descendentibus illis de monte | præcepit eis Jesus, dicens | Nemini dixeritis visionem | donec Filius hominis a mortuis resurgat
+      descendentibus=descending (ptc. abl.); illis=they (dat.); de monte=from the mountain (abl.); præcepit=he commanded (perf.); eis=to them (dat.); dicens=saying; Nemini dixeritis=tell no one (fut. perf. subj.); visionem=the vision (acc.); donec=until; resurgat=he has risen (pres. subj.); a mortuis=from the dead (abl.)
+      → And as they were descending from the mountain, Jesus commanded them, saying: Tell the vision to no one until the Son of Man has risen from the dead.
+
+17:10 Et interrogaverunt eum discipuli, dicentes: Quid ergo scribæ dicunt, quod Eliam oporteat primum venire?
+      Et interrogaverunt eum discipuli, dicentes | Quid ergo scribæ dicunt | quod Eliam oporteat primum venire
+      interrogaverunt=they asked (perf.); eum=him (acc.); discipuli=disciples (nom.); dicentes=saying; Quid ergo=what then; scribæ=the scribes (nom.); dicunt=do they say (pres.); quod Eliam oporteat=that Elijah must (pres. subj.); primum venire=come first (inf.)
+      → And the disciples asked him, saying: Why then do the scribes say that Elijah must come first?
+
+17:11 At ille respondens, ait eis: Elias quidem venturus est, et restituet omnia.
+      At ille respondens, ait eis | Elias quidem venturus est | et restituet omnia
+      ille=he (nom.); respondens=answering (ptc.); ait=he said (perf.); eis=to them (dat.); Elias quidem=Elijah indeed (nom.); venturus est=will come (fut.); restituet=will restore (fut.); omnia=all things (acc.)
+      → And he, answering, said to them: Elijah indeed will come and will restore all things.
+
+17:12 Dico autem vobis, quia Elias jam venit, et non cognoverunt eum, sed fecerunt in eo quæcumque voluerunt. Sic et Filius hominis passurus est ab eis.
+      Dico autem vobis | quia Elias jam venit | et non cognoverunt eum | sed fecerunt in eo quæcumque voluerunt | Sic et Filius hominis passurus est ab eis
+      Dico=I say (pres.); vobis=to you (dat.); Elias jam venit=Elijah has already come (perf.); cognoverunt=they recognized (perf.); eum=him; fecerunt=they did (perf.); in eo=to him (abl.); quæcumque voluerunt=whatever they wished (perf.); Sic=thus/so; Filius hominis=the Son of Man (nom.); passurus est=will suffer (fut. ptc.); ab eis=from them (abl.)
+      → But I say to you, Elijah has already come, and they did not recognize him, but did to him whatever they wished. Thus the Son of Man also will suffer from them.
+
+17:13 Tunc intellexerunt discipuli, quia de Joanne Baptista dixisset eis.
+      Tunc intellexerunt discipuli | quia de Joanne Baptista dixisset eis
+      Tunc=then; intellexerunt=they understood (perf.); discipuli=disciples (nom.); de Joanne Baptista=concerning John the Baptist; dixisset=he had spoken (plupf. subj.); eis=to them (dat.)
+      → Then the disciples understood that he had spoken to them concerning John the Baptist.
+
+17:14 Et cum venisset ad turbam, accessit ad eum homo genibus provolutus ante eum, dicens: Domine, miserere filio meo, quia lunaticus est, et male patitur: nam sæpe cadit in ignem, et crebro in aquam.
+      Et cum venisset ad turbam | accessit ad eum homo genibus provolutus ante eum, dicens | Domine, miserere filio meo | quia lunaticus est, et male patitur | nam sæpe cadit in ignem, et crebro in aquam
+      cum venisset=when he came (plupf. subj.); turbam=the crowd (acc.); accessit=there came (perf.); homo=a man (nom.); genibus provolutus=falling on his knees (ptc. nom.); ante eum=before him; dicens=saying; Domine=Lord (voc.); miserere=have mercy (impv.); filio meo=on my son (dat.); lunaticus=epileptic/moon-struck (nom.); male patitur=suffers much (pres.); sæpe=often (adv.); cadit=he falls (pres.); ignem=fire (acc.); crebro=frequently (adv.); aquam=water (acc.)
+      → And when he came to the crowd, a man came to him, falling on his knees before him, saying: Lord, have mercy on my son, because he is epileptic and suffers much, for he often falls into the fire and frequently into the water.
+
+17:15 Et obtuli eum discipulis tuis, et non potuerunt curare eum.
+      Et obtuli eum discipulis tuis | et non potuerunt curare eum
+      obtuli=I brought (perf.); eum=him (acc.); discipulis tuis=to your disciples (dat.); potuerunt=they were able (perf.); curare=to heal (inf.)
+      → And I brought him to your disciples, and they were not able to heal him.
+
+17:16 Respondens autem Jesus, ait: O generatio incredula, et perversa, quousque ero vobiscum? usquequo patiar vos? Afferte huc illum ad me.
+      Respondens autem Jesus, ait | O generatio incredula, et perversa | quousque ero vobiscum | usquequo patiar vos | Afferte huc illum ad me
+      Respondens=answering (ptc.); Jesus=Jesus (nom.); ait=he said; O generatio=O generation (voc.); incredula=faithless (nom. fem.); perversa=perverse (nom. fem.); quousque=how long (adv.); ero vobiscum=shall I be with you (fut.); patiar=shall I bear with (fut.); vos=you (acc.); Afferte=bring (impv.); huc=here (adv.); illum=him (acc.)
+      → But Jesus, answering, said: O faithless and perverse generation! How long shall I be with you? How long shall I bear with you? Bring him here to me.
+
+17:17 Et increpavit illum Jesus, et exiit ab eo dæmonium, et curatus est puer ex illa hora.
+      Et increpavit illum Jesus | et exiit ab eo dæmonium | et curatus est puer ex illa hora
+      increpavit=he rebuked (perf.); illum=him (acc.); Jesus=Jesus (nom.); exiit=came out (perf.); ab eo=from him (abl.); dæmonium=the demon (nom.); curatus est=was healed (perf. pass.); puer=the boy (nom.); ex illa hora=from that hour (abl.)
+      → And Jesus rebuked him, and the demon came out of him, and the boy was healed from that hour.
+
+17:18 Tunc accesserunt discipuli ad Jesum secreto, et dixerunt: Quare nos non potuimus ejicere illum?
+      Tunc accesserunt discipuli ad Jesum secreto | et dixerunt | Quare nos non potuimus ejicere illum
+      accesserunt=they came (perf.); discipuli=disciples (nom.); ad Jesum=to Jesus (acc.); secreto=privately (adv.); dixerunt=they said (perf.); Quare=why; nos=we (nom.); potuimus=we were able (perf.); ejicere=to cast out (inf.); illum=him (acc.)
+      → Then the disciples came to Jesus privately and said: Why were we not able to cast him out?
+
+17:19 Dixit illis Jesus: Propter incredulitatem vestram. Amen quippe dico vobis, si habueritis fidem sicut granum sinapis, dicetis monti huic: Transi hinc illuc, et transibit, et nihil impossibile erit vobis.
+      Dixit illis Jesus | Propter incredulitatem vestram | Amen quippe dico vobis | si habueritis fidem sicut granum sinapis | dicetis monti huic | Transi hinc illuc, et transibit | et nihil impossibile erit vobis
+      Dixit=he said (perf.); illis=to them (dat.); Propter incredulitatem=because of the unbelief (acc.); vestram=your; Amen dico=amen I say (pres.); quippe=indeed (particle); vobis=to you (dat.); si habueritis=if you have (fut. perf. subj.); fidem sicut=faith like (acc.); granum sinapis=a grain of mustard (acc.); dicetis=you will say (fut.); monti huic=to this mountain (dat.); Transi hinc illuc=move from here to there (impv.); transibit=it will move (fut.); nihil impossibile=nothing impossible (nom.); erit=will be (fut.); vobis=to you (dat.)
+      → Jesus said to them: Because of your unbelief. Amen I say to you, if you have faith like a grain of mustard, you will say to this mountain, 'Move from here to there,' and it will move, and nothing will be impossible to you.
+
+17:20 Hoc autem genus non ejicitur nisi per orationem et jejunium.
+      Hoc autem genus non ejicitur | nisi per orationem et jejunium
+      Hoc genus=this kind (nom.); non ejicitur=is not cast out (pres. pass.); nisi=except; per orationem et jejunium=through prayer and fasting (acc.)
+      → But this kind is not cast out except through prayer and fasting.
+
+17:21 Conversantibus autem eis in Galilæa, dixit illis Jesus: Filius hominis tradendus est in manus hominum:
+      Conversantibus autem eis in Galilæa | dixit illis Jesus | Filius hominis tradendus est in manus hominum
+      Conversantibus=living/dwelling (ptc. abl. pl.); eis=they (dat.); in Galilæa=in Galilee (abl.); dixit=he said (perf.); illis=to them (dat.); Jesus=Jesus (nom.); Filius hominis=the Son of Man (nom.); tradendus est=will be betrayed (fut. ptc. pass.); in manus=into the hands (acc.); hominum=of men (gen.)
+      → And while they were dwelling in Galilee, Jesus said to them: The Son of Man will be betrayed into the hands of men.
+
+17:22 et occident eum, et tertia die resurget. Et contristati sunt vehementer.
+      et occident eum | et tertia die resurget | Et contristati sunt vehementer
+      occident eum=they will kill him (fut.); et tertia die=and on the third day; resurget=he will rise (fut.); contristati sunt=they were grieved (perf. pass.); vehementer=exceedingly (adv.)
+      → And they will kill him, and on the third day he will rise. And they were exceedingly grieved.
+
+17:23 Et cum venissent Capharnaum, accesserunt qui didrachma accipiebant ad Petrum, et dixerunt ei: Magister vester non solvit didrachma?
+      Et cum venissent Capharnaum | accesserunt qui didrachma accipiebant ad Petrum | et dixerunt ei | Magister vester non solvit didrachma
+      cum venissent=when they came (plupf. subj.); Capharnaum=to Capernaum (acc.); accesserunt=they came (perf.); qui didrachma accipiebant=those who collected the tax (impf.); ad Petrum=to Peter (acc.); dixerunt=they said (perf.); ei=to him (dat.); Magister vester=your master (nom.); solvit=paid (perf.); didrachma=the tax (acc.)
+      → And when they came to Capernaum, those who collected the tax came to Peter and said to him: Does your master not pay the tax?
+
+17:24 Ait: Etiam. Et cum intrasset in domum, prævenit eum Jesus, dicens: Quid tibi videtur Simon? reges terræ a quibus accipiunt tributum vel censum? a filiis suis, an ab alienis?
+      Ait | Etiam | Et cum intrasset in domum, prævenit eum Jesus, dicens | Quid tibi videtur Simon | reges terræ a quibus accipiunt tributum vel censum | a filiis suis, an ab alienis
+      Ait=he said; Etiam=yes; cum intrasset=when he entered (plupf. subj.); domum=the house (acc.); prævenit=he came before (perf.); eum=him (acc.); dicens=saying; Quid tibi videtur=what think you (pres.); Simon=Simon (voc.); reges terræ=the kings of the earth (nom.); a quibus accipiunt=from whom do they receive (pres.); tributum=tribute (acc.); censum=tribute/census (acc.); a filiis suis=from their sons (abl.); ab alienis=from strangers/foreigners (abl.)
+      → He said: Yes. And when he came into the house, Jesus came before him, saying: What do you think, Simon? The kings of the earth, from whom do they receive tribute or tax? From their sons or from strangers?
+
+17:25 Et ille dixit: Ab alienis. Dixit illi Jesus: Ergo liberi sunt filii.
+      Et ille dixit | Ab alienis | Dixit illi Jesus | Ergo liberi sunt filii
+      ille=he (nom.); dixit=he said (perf.); Ab alienis=from strangers (abl.); Dixit illi=he said to him (perf.); Jesus=Jesus (nom.); Ergo=therefore (adv.); liberi sunt=are free (pres.); filii=the children (nom. pl.)
+      → And he said: From strangers. Jesus said to him: Therefore the children are free.
+
+17:26 Ut autem non scandalizemus eos, vade ad mare, et mitte hamum: et eum piscem, qui primus ascenderit, tolle: et aperto ore ejus, invenies staterem: illum sumens, da eis pro me et te.
+      Ut autem non scandalizemus eos | vade ad mare | et mitte hamum | et eum piscem, qui primus ascenderit, tolle | et aperto ore ejus, invenies staterem | illum sumens, da eis pro me et te
+      Ut non scandalizemus=so that we do not offend (pres. subj.); eos=them (acc.); vade=go (impv.); ad mare=to the sea (acc.); mitte hamum=cast a hook (impv.); eum piscem=the fish (acc.); qui primus ascenderit=which first comes up (fut. perf. subj.); tolle=take (impv.); aperto ore=opening its mouth (abl. abs.); invenies=you will find (fut.); staterem=a coin (acc.); illum sumens=taking it (ptc. nom.); da=give (impv.); eis=to them (dat.); pro me et te=for me and you
+      → But so that we do not offend them, go to the sea and cast a hook, and the fish that first comes up, take it, and opening its mouth, you will find a coin. Take that and give it to them for me and you.

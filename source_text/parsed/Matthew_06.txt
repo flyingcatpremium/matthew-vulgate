@@ -1,0 +1,178 @@
+Evangelium secundum Matthæum — Capitulum 6 (parsed)
+
+Format per verse:
+  [ref] Latin original
+        phrase | phrase | phrase       (how the sentence breaks up)
+        word=meaning; ...              (gloss of non-obvious words)
+        → English translation
+-----------------------------------------------------------------
+
+6:1  Attendite ne justitiam vestram faciatis coram hominibus, ut videamini ab eis: alioquin mercedem non habebitis apud Patrem vestrum qui in cælis est.
+     Attendite ne justitiam vestram faciatis coram hominibus | ut videamini ab eis | alioquin mercedem non habebitis | apud Patrem vestrum | qui in cælis est
+     attendite=beware (imp.); ne justitiam vestram faciatis=that you do not do your righteousness (pres. subj.); coram hominibus=before men (abl.); ut videamini=that you may be seen (pres. subj. pass.); ab eis=by them (abl.); alioquin=otherwise (adv.); mercedem=reward (acc.); habebitis=you shall have (fut.); apud patrem vestrum=with your Father (acc.); qui in cælis est=who is in heaven (pres. abl.)
+     → "Beware that you do not do your righteousness before men, that you may be seen by them; otherwise you shall have no reward with your Father who is in heaven."
+
+6:2  Cum ergo facis eleemosynam, noli tuba canere ante te, sicut hypocritæ faciunt in synagogis, et in vicis, ut honorificentur ab hominibus. Amen dico vobis, receperunt mercedem suam.
+     Cum ergo facis eleemosynam | noli tuba canere ante te | sicut hypocritæ faciunt | in synagogis, et in vicis | ut honorificentur ab hominibus | Amen dico vobis | receperunt mercedem suam
+     cum facis=when you do (pres.); eleemosynam=alms (acc.); noli tuba canere=do not sound a trumpet (imp.); tuba=a trumpet (abl.); ante te=before yourself; sicut hypocritæ faciunt=as the hypocrites do (pres.); synagogis et vicis=in synagogues and streets (abl.); ut honorificentur=that they may be honored (pres. subj. pass.); amen dico vobis=amen I say to you; receperunt mercedem suam=they have received their reward (perf.)
+     → "When therefore you do alms, do not sound a trumpet before yourself, as the hypocrites do in the synagogues and streets, that they may be honored by men. Amen I say to you, they have received their reward."
+
+6:3  Te autem faciente eleemosynam, nesciat sinistra tua quid faciat dextera tua:
+     Te autem faciente eleemosynam | nesciat sinistra tua | quid faciat dextera tua
+     te faciente=you doing (abl. absolute); eleemosynam=alms (acc.); nesciat=let not know (pres. subj.); sinistra tua=your left hand (nom.); quid faciat=what your right hand does (pres. subj.); dextera tua=your right hand (nom.)
+     → "But you, doing alms, let your left hand not know what your right hand does:
+
+6:4  ut sit eleemosyna tua in abscondito, et Pater tuus, qui videt in abscondito, reddet tibi.
+     ut sit eleemosyna tua in abscondito | et Pater tuus | qui videt in abscondito | reddet tibi
+     ut sit=that it may be (pres. subj.); eleemosyna tua=your alms (nom.); in abscondito=in secret (abl.); pater tuus=your Father (nom.); videt=sees (pres.); reddet tibi=will repay you (fut.)
+     → "That your alms may be in secret, and your Father, who sees in secret, will repay you."
+
+6:5  Et cum oratis, non eritis sicut hypocritæ qui amant in synagogis et in angulis platearum stantes orare, ut videantur ab hominibus: amen dico vobis, receperunt mercedem suam.
+     Et cum oratis | non eritis sicut hypocritæ | qui amant in synagogis et in angulis platearum stantes orare | ut videantur ab hominibus | amen dico vobis | receperunt mercedem suam
+     cum oratis=when you pray (pres.); non eritis=you shall not be (fut.); sicut hypocritæ=like the hypocrites (nom.); qui amant=who love (pres.); synagogis et angulis platearum=in synagogues and corners of streets (abl.); stantes orare=standing to pray (pres. ptc.); ut videantur=that they may be seen (pres. subj. pass.); receperunt mercedem suam=they have received their reward (perf.)
+     → "And when you pray, you shall not be like the hypocrites, who love to stand and pray in the synagogues and corners of streets, that they may be seen by men. Amen I say to you, they have received their reward."
+
+6:6  Tu autem cum oraveris, intra in cubiculum tuum, et clauso ostio, ora Patrem tuum in abscondito: et Pater tuus, qui videt in abscondito, reddet tibi.
+     Tu autem cum oraveris | intra in cubiculum tuum | et clauso ostio | ora Patrem tuum in abscondito | et Pater tuus, qui videt in abscondito | reddet tibi
+     tu autem cum oraveris=but you when you shall have prayed (fut. perf. subj.); intra=go into (imp.); cubiculum=your chamber (acc.); clauso ostio=with the door closed (abl. absolute); ora=pray thou (imp.); patrem tuum=your Father (acc.); abscondito=in secret (abl.); reddet=will repay (fut.)
+     → "But you, when you shall have prayed, go into your chamber, and with the door closed, pray to your Father in secret; and your Father, who sees in secret, will repay you."
+
+6:7  Orantes autem, nolite multum loqui, sicut ethnici, putant enim quod in multiloquio suo exaudiantur.
+     Orantes autem | nolite multum loqui | sicut ethnici | putant enim quod | in multiloquio suo exaudiantur
+     orantes=praying (pres. ptc.); nolite multum loqui=do not speak much (imp.); sicut ethnici=like the gentiles (nom.); putant enim=for they think (pres.); quod in multiloquio=that in much speaking (abl.); exaudiantur=they will be heard (fut. pass.)
+     → "And praying, do not speak much, as the gentiles do; for they think that in much speaking they will be heard."
+
+6:8  Nolite ergo assimilari eis: scit enim Pater vester, quid opus sit vobis, antequam petatis eum.
+     Nolite ergo assimilari eis | scit enim Pater vester | quid opus sit vobis | antequam petatis eum
+     nolite assimilari=do not become like (imp. pass. dep.); eis=them (dat.); scit enim=for knows (pres.); pater vester=your Father (nom.); quid opus sit=what is necessary (pres. subj.); vobis=for you (dat.); antequam petatis=before you ask (pres. subj.); eum=him (acc.)
+     → "Do not therefore become like them; for your Father knows what is necessary for you before you ask him."
+
+6:9  Sic ergo vos orabitis: Pater noster, qui es in cælis, sanctificetur nomen tuum.
+     Sic ergo vos orabitis | Pater noster, qui es in cælis | sanctificetur nomen tuum
+     sic ergo vos orabitis=thus therefore you shall pray (fut.); pater noster=our Father (nom.); qui es=who art (pres. 2nd p.); cælis=in heaven (abl.); sanctificetur=let be hallowed (pres. subj. pass.); nomen tuum=your name (nom.)
+     → "Thus therefore you shall pray: 'Our Father, who art in heaven, hallowed be your name.'"
+
+6:10 Adveniat regnum tuum; fiat voluntas tua, sicut in cælo et in terra.
+     Adveniat regnum tuum | fiat voluntas tua | sicut in cælo et in terra
+     adveniat=let come (pres. subj.); regnum tuum=your kingdom (nom.); fiat=let be done (pres. subj. pass.); voluntas tua=your will (nom.); sicut=as/just as; cælo et terra=in heaven and earth (abl.)
+     → "'Your kingdom come; your will be done, as in heaven so on earth.'"
+
+6:11 Panem nostrum supersubstantialem da nobis hodie,
+     Panem nostrum supersubstantialem da nobis hodie
+     panem nostrum supersubstantialem=our supersubstantial/daily bread (m. acc.); da nobis=give us (imp.); hodie=today (adv.)
+     → "'Give us today our supersubstantial bread;'"
+
+6:12 et dimitte nobis debita nostra, sicut et nos dimittimus debitoribus nostris.
+     et dimitte nobis debita nostra | sicut et nos dimittimus debitoribus nostris
+     dimitte nobis=forgive us (imp.); debita nostra=our debts (n. acc.); sicut et nos dimittimus=as we also forgive (pres.); debitoribus nostris=our debtors (dat.)
+     → "And forgive us our debts, as we also forgive our debtors.'"
+
+6:13 Et ne nos inducas in tentationem, sed libera nos a malo. Amen.
+     Et ne nos inducas in tentationem | sed libera nos a malo | Amen
+     ne nos inducas=lead us not (pres. subj.); tentationem=into temptation (acc.); libera nos=free us (imp.); malo=from evil (abl.)
+     → "'And lead us not into temptation, but free us from evil. Amen.'"
+
+6:14 Si enim dimiseritis hominibus peccata eorum: dimittet et vobis Pater vester cælestis delicta vestra.
+     Si enim dimiseritis hominibus peccata eorum | dimittet et vobis Pater vester cælestis delicta vestra
+     si dimiseritis=if you forgive (fut. perf. subj.); hominibus=men (dat.); peccata eorum=their sins (acc.); dimittet=will forgive (fut.); vobis=you (dat.); pater vester cælestis=your heavenly Father (nom.); delicta vestra=your transgressions (acc.)
+     → "For if you forgive men their sins, your heavenly Father will also forgive you your transgressions."
+
+6:15 Si autem non dimiseritis hominibus: nec Pater vester dimittet vobis peccata vestra.
+     Si autem non dimiseritis hominibus | nec Pater vester dimittet vobis peccata vestra
+     si non dimiseritis=if you do not forgive (fut. perf. subj.); hominibus=men (dat.); nec dimittet=neither will forgive (fut.); pater vester=your Father (nom.); vobis=you (dat.); peccata vestra=your sins (acc.)
+     → "But if you do not forgive men, neither will your Father forgive you your sins."
+
+6:16 Cum autem jejunatis, nolite fieri sicut hypocritæ, tristes. Exterminant enim facies suas, ut appareant hominibus jejunantes. Amen dico vobis, quia receperunt mercedem suam.
+     Cum autem jejunatis | nolite fieri sicut hypocritæ, tristes | Exterminant enim facies suas | ut appareant hominibus jejunantes | Amen dico vobis | quia receperunt mercedem suam
+     cum jejunatis=when you fast (pres.); nolite fieri=do not become (imp. pass. dep.); hypocritæ tristes=hypocrites gloomy (nom.); exterminant=they disfigure (pres.); facies suas=their faces (f. acc.); appareant=may appear (pres. subj.); hominibus=to men (dat.); jejunantes=fasting (pres. ptc.); receperunt mercedem=they have received their reward (perf.)
+     → "And when you fast, do not become like the gloomy hypocrites; for they disfigure their faces, that they may appear to men to be fasting. Amen I say to you, they have received their reward."
+
+6:17 Tu autem, cum jejunas, unge caput tuum, et faciem tuam lava,
+     Tu autem, cum jejunas | unge caput tuum | et faciem tuam lava
+     tu autem cum jejunas=but you when you fast (pres.); unge=anoint (imp.); caput tuum=your head (acc.); lava=wash (imp.); faciem tuam=your face (acc.)
+     → "But you, when you fast, anoint your head and wash your face:
+
+6:18 ne videaris hominibus jejunans, sed Patri tuo, qui est in abscondito: et Pater tuus, qui videt in abscondito, reddet tibi.
+     ne videaris hominibus jejunans | sed Patri tuo | qui est in abscondito | et Pater tuus, qui videt in abscondito | reddet tibi
+     ne videaris=that you may not appear (pres. subj. pass.); hominibus=to men (dat.); jejunans=fasting (pres. ptc.); patri tuo=to your Father (dat.); qui est in abscondito=who is in secret; reddet tibi=will repay you (fut.)
+     → "That you may not appear to men to be fasting, but to your Father, who is in secret; and your Father, who sees in secret, will repay you."
+
+6:19 Nolite thesaurizare vobis thesauros in terra: ubi ærugo, et tinea demolitur: et ubi fures effodiunt, et furantur.
+     Nolite thesaurizare vobis thesauros in terra | ubi ærugo, et tinea demolitur | et ubi fures effodiunt, et furantur
+     nolite thesaurizare=do not gather (imp. dep.); vobis thesauros=treasures for yourselves (m. acc.); terra=on earth (abl.); ubi ærugo et tinea=where rust and moth (nom.); demolitur=destroy/waste (pres.); fures=thieves (nom.); effodiunt=dig through (pres.); furantur=steal (pres. dep.)
+     → "Do not gather for yourselves treasures on earth, where rust and moth destroy, and where thieves dig through and steal."
+
+6:20 Thesaurizate autem vobis thesauros in cælo, ubi neque ærugo, neque tinea demolitur, et ubi fures non effodiunt, nec furantur.
+     Thesaurizate autem vobis thesauros in cælo | ubi neque ærugo, neque tinea demolitur | et ubi fures non effodiunt, nec furantur
+     thesaurizate=gather (imp. dep.); thesauros=treasures (m. acc.); cælo=in heaven (abl.); neque ærugo neque tinea=neither rust nor moth (nom.); demolitur=destroys (pres.); fures non effodiunt nec furantur=thieves neither dig through nor steal (pres.)
+     → "But gather for yourselves treasures in heaven, where neither rust nor moth destroys, and where thieves do not dig through or steal."
+
+6:21 Ubi enim est thesaurus tuus, ibi est et cor tuum.
+     Ubi enim est thesaurus tuus | ibi est et cor tuum
+     ubi enim=for where (adv.); thesaurus tuus=your treasure (nom.); ibi=there; cor tuum=your heart (nom.)
+     → "For where your treasure is, there also is your heart."
+
+6:22 Lucerna corporis tui est oculus tuus. Si oculus tuus fuerit simplex, totum corpus tuum lucidum erit.
+     Lucerna corporis tui est oculus tuus | Si oculus tuus fuerit simplex | totum corpus tuum lucidum erit
+     lucerna corporis=the lamp of your body (nom.); oculus tuus=your eye (nom.); si fuerit simplex=if it be single (fut. perf. subj.); totum corpus=your whole body (nom.); lucidum=full of light (nom.)
+     → "The lamp of your body is your eye; if your eye be single, your whole body will be full of light."
+
+6:23 Si autem oculus tuus fuerit nequam, totum corpus tuum tenebrosum erit. Si ergo lumen, quod in te est, tenebræ sunt: ipsæ tenebræ quantæ erunt?
+     Si autem oculus tuus fuerit nequam | totum corpus tuum tenebrosum erit | Si ergo lumen, quod in te est, tenebræ sunt | ipsæ tenebræ quantæ erunt?
+     oculus tuus fuerit nequam=if your eye be evil (fut. perf. subj.); totum corpus tuum tenebrosum=your whole body dark (nom.); lumen quod in te est=the light which is in you (nom.); tenebræ sunt=be darkness (pres.); ipsæ tenebræ=those very darknesses (nom.); quantæ=how great (f. nom.)
+     → "But if your eye be evil, your whole body will be dark. If therefore the light which is in you be darkness, how great will that darkness be?"
+
+6:24 Nemo potest duobus dominis servire: aut enim unum odio habebit, et alterum diliget: aut unum sustinebit, et alterum contemnet. Non potestis Deo servire et mammonæ.
+     Nemo potest duobus dominis servire | aut enim unum odio habebit, et alterum diliget | aut unum sustinebit, et alterum contemnet | Non potestis Deo servire et mammonæ
+     nemo potest=no one can; duobus dominis=two masters (dat.); servire=to serve (inf.); aut enim unum odio habebit=for either he will hate one; odio habebit=will hold in hatred; alterum diliget=will love the other; unum sustinebit=will hold to one; contemnet=will despise (fut.); mammonæ=Mammon (dat.)
+     → "No one can serve two masters; for either he will hate one and love the other, or he will hold to one and despise the other. You cannot serve God and Mammon."
+
+6:25 Ideo dico vobis, ne solliciti sitis animæ vestræ quid manducetis, neque corpori vestro quid induamini. Nonne anima plus est quam esca, et corpus plus quam vestimentum?
+     Ideo dico vobis | ne solliciti sitis animæ vestræ | quid manducetis | neque corpori vestro | quid induamini | Nonne anima plus est quam esca | et corpus plus quam vestimentum?
+     ideo dico=therefore I say; vobis=to you; ne solliciti sitis=do not be anxious (pres. subj.); animæ vestræ=for your life (dat.); quid manducetis=what you shall eat (pres. subj.); corpori=for your body (dat.); quid induamini=what you shall wear (pres. subj.); nonne=is not (expecting yes); anima=the life (nom.); esca=food (nom.); vestimentum=clothing (nom.)
+     → "Therefore I say to you, do not be anxious for your life, what you shall eat, nor for your body, what you shall wear. Is not life more than food, and the body more than clothing?"
+
+6:26 Respicite volatilia cæli, quoniam non serunt, neque metunt, neque congregant in horrea: et Pater vester cælestis pascit illa. Nonne vos magis pluris estis illis?
+     Respicite volatilia cæli | quoniam non serunt, neque metunt, neque congregant in horrea | et Pater vester cælestis pascit illa | Nonne vos magis pluris estis illis?
+     respicite=consider/behold (imp.); volatilia cæli=the birds of heaven (n. acc.); quoniam non serunt=for they do not sow; neque metunt=nor reap; congregant in horrea=gather into barns (pres.); pascit=feeds (pres.); illa=them (n. acc.); magis pluris estis=are you not much more valuable (pres.); illis=than them (abl.)
+     → "Consider the birds of the heaven; for they do not sow, nor reap, nor gather into barns; and your heavenly Father feeds them. Are you not much more valuable than they?"
+
+6:27 Quis autem vestrum cogitans potest adjiciere ad staturam suam cubitum unum?
+     Quis autem vestrum cogitans potest adjicire ad staturam suam cubitum unum?
+     quis autem vestrum=but which of you; cogitans potest=by worrying can; adjicere=add (inf.); staturam suam=to his stature (acc.); cubitum unum=one cubit (m. acc.)
+     → "But which of you by worrying can add one cubit to his stature?"
+
+6:28 Et de vestimento quid solliciti estis? Considerate lilia agri quomodo crescunt: non laborant, neque nent.
+     Et de vestimento quid solliciti estis? | Considerate lilia agri | quomodo crescunt | non laborant, neque nent
+     de vestimento=about clothing (abl.); solliciti estis=are you anxious (pres.); considerate=consider (imp.); lilia agri=the lilies of the field (n. acc.); quomodo=how; crescunt=they grow (pres.); laborant=they labor (pres.); nent=they spin (pres.)
+     → "And why are you anxious about clothing? Consider the lilies of the field, how they grow; they do not labor, nor do they spin."
+
+6:29 Dico autem vobis, quoniam nec Salomon in omni gloria sua coopertus est sicut unum ex istis.
+     Dico autem vobis | quoniam nec Salomon | in omni gloria sua | coopertus est | sicut unum ex istis
+     dico autem vobis=but I say to you; nec Salomon=not even Solomon (nom.); omni gloria sua=in all his glory (abl.); coopertus est=was clothed (perf. pass.); sicut unum ex istis=like one of these (n. abl.)
+     → "But I say to you, that not even Solomon in all his glory was clothed like one of these."
+
+6:30 Si autem fœnum agri, quod hodie est, et cras in clibanum mittitur, Deus sic vestit, quanto magis vos modicæ fidei?
+     Si autem fœnum agri | quod hodie est | et cras in clibanum mittitur | Deus sic vestit | quanto magis vos modicæ fidei?
+     si fœnum agri=if the grass of the field (nom.); quod hodie est=which today is (pres.); cras=tomorrow (adv.); clibanum mittitur=is cast into an oven (pres. pass.); Deus sic vestit=God thus clothes; quanto magis=how much more (adv.); vos modicæ fidei=you of little faith (nom.)
+     → "But if God thus clothes the grass of the field, which today is and tomorrow is cast into an oven, how much more will he clothe you, you of little faith?"
+
+6:31 Nolite ergo solliciti esse, dicentes: Quid manducabimus, aut quid bibemus, aut quo operiemur?
+     Nolite ergo solliciti esse | dicentes | Quid manducabimus, aut quid bibemus, aut quo operiemur?
+     nolite solliciti esse=do not be anxious (imp. pass. dep.); dicentes=saying (pres. ptc.); quid manducabimus=what shall we eat; bibemus=shall we drink; operiemur=shall we be clothed (fut.)
+     → "Do not therefore be anxious, saying: 'What shall we eat, or what shall we drink, or with what shall we be clothed?'"
+
+6:32 hæc enim omnia gentes inquirunt. Scit enim Pater vester, quia his omnibus indigetis.
+     hæc enim omnia gentes inquirunt | Scit enim Pater vester | quia his omnibus indigetis
+     hæc omnia=all these things (n. acc.); gentes=the gentiles/nations (nom.); inquirunt=seek (pres.); scit enim=for knows (pres.); pater vester=your Father (nom.); quia indigetis=that you have need (pres. subj. dep.); his omnibus=of all these things (abl.)
+     → "For all these things the gentiles seek. For your Father knows that you have need of all these things."
+
+6:33 Quærite ergo primum regnum Dei, et justitiam ejus: et hæc omnia adjicientur vobis.
+     Quærite ergo primum regnum Dei | et justitiam ejus | et hæc omnia adjicientur vobis
+     quærite=seek (imp.); primum=first (adv.); regnum Dei=the kingdom of God (acc.); justitiam ejus=his righteousness (acc.); hæc omnia=all these things (n. nom.); adjicientur vobis=shall be added to you (fut. pass.)
+     → "Therefore seek first the kingdom of God and his righteousness, and all these things shall be added to you."
+
+6:34 Nolite ergo solliciti esse in crastinum. Crastinus enim dies sollicitus erit sibi ipsi: sufficit diei malitia sua.
+     Nolite ergo solliciti esse in crastinum | Crastinus enim dies sollicitus erit sibi ipsi | sufficit diei malitia sua
+     nolite solliciti esse=do not be anxious (imp. pass. dep.); crastinum=for tomorrow (n. acc.); crastinus dies=tomorrow (nom.); sollicitus erit sibi ipsi=will be anxious for itself (fut. refl.); sufficit=is sufficient (pres.); diei malitia=the evil of the day (nom.)
+     → "Do not therefore be anxious for tomorrow; for tomorrow will be anxious for itself. It is sufficient for the day its own evil."

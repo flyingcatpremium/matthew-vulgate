@@ -1,0 +1,338 @@
+Evangelium secundum Matthæum — Capitulum 27 (parsed)
+
+Format per verse:
+  [ref] Latin original
+        phrase | phrase | phrase       (how the sentence breaks up)
+        word=meaning; ...              (gloss of non-obvious words)
+        → English translation
+-----------------------------------------------------------------
+
+27:1  Mane autem facto, consilium inierunt omnes principes sacerdotum et seniores populi adversus Jesum, ut eum morti traderent.
+      Mane autem facto | consilium inierunt omnes principes sacerdotum et seniores populi | adversus Jesum | ut eum morti traderent
+      mane facto=when morning came; consilium inierunt=they took counsel; omnes=all; principes sacerdotum=chief priests; seniores populi=elders of the people; adversus=against; morti traderent=to deliver to death
+      → And when morning was come, all the chief priests and elders of the people took counsel against Jesus, that they might deliver him to death.
+
+27:2  Et vinctum adduxerunt eum, et tradiderunt Pontio Pilato præsidi.
+      Et vinctum adduxerunt eum | et tradiderunt Pontio Pilato præsidi
+      vinctum=bound (acc.); adduxerunt=they led; tradiderunt=they delivered; pontio pilato=Pontius Pilate (dat.); præsidi=the governor (dat.)
+      → And they bound him and led him away, and delivered him to Pontius Pilate the governor.
+
+27:3  Tunc videns Judas, qui eum tradidit, quod damnatus esset, pœnitentia ductus, retulit triginta argenteos principibus sacerdotum, et senioribus,
+      Tunc videns Judas | qui eum tradidit | quod damnatus esset | pœnitentia ductus | retulit triginta argenteos | principibus sacerdotum, et senioribus
+      tunc videns=then seeing; judas=Judas; qui tradidit=who had betrayed; damnatus esset=he was condemned; pœnitentia ductus=being seized with remorse; retulit=he brought back; triginta argenteos=thirty pieces of silver; principibus=to the chief priests; senioribus=and elders
+      → Then Judas, who betrayed him, seeing that he was condemned, repenting himself, brought back the thirty pieces of silver to the chief priests and elders,
+
+27:4  dicens: Peccavi, tradens sanguinem justum. At illi dixerunt: Quid ad nos? tu videris.
+      dicens | Peccavi, tradens sanguinem justum | At illi dixerunt | Quid ad nos | tu videris
+      peccavi=I have sinned; tradens=by betraying; sanguinem justum=innocent blood; illi=they; quid ad nos=what is that to us; videris=thou shalt see
+      → saying: I have sinned in betraying innocent blood. But they said: What is that to us? Thou shalt see.
+
+27:5  Et projectis argenteis in templo, recessit: et abiens laqueo se suspendit.
+      Et projectis argenteis in templo | recessit | et abiens laqueo se suspendit
+      projectis=having cast; argenteis=the pieces of silver; templo=in the temple; recessit=he departed; abiens=going away; laqueo=with a noose/rope; suspendit=he hanged himself
+      → And casting down the pieces of silver in the temple, he departed; and went and hanged himself.
+
+27:6  Principes autem sacerdotum, acceptis argenteis, dixerunt: Non licet eos mittere in corbonam: quia pretium sanguinis est.
+      Principes autem sacerdotum | acceptis argenteis | dixerunt | Non licet eos mittere in corbonam | quia pretium sanguinis est
+      principes sacerdotum=the chief priests; acceptis=having taken; argenteis=the pieces of silver; non licet=it is not lawful; mittere=to put; corbonam=the treasury (dat.); pretium sanguinis=the price of blood
+      → But the chief priests, taking the pieces of silver, said: It is not lawful to put them into the treasury, because it is the price of blood.
+
+27:7  Consilio autem inito, emerunt ex illis agrum figuli, in sepulturam peregrinorum.
+      Consilio autem inito | emerunt ex illis agrum figuli | in sepulturam peregrinorum
+      consilio inito=having taken counsel; emerunt=they bought; ex illis=with them; agrum figuli=a potter's field (acc.); in sepulturam=for the burial; peregrinorum=of strangers (gen.)
+      → And taking counsel, they bought with them the potter's field, to be a burial place for strangers.
+
+27:8  Propter hoc vocatus est ager ille, Haceldama, hoc est, Ager sanguinis, usque in hodiernum diem.
+      Propter hoc vocatus est ager ille | Haceldama | hoc est, Ager sanguinis | usque in hodiernum diem
+      propter hoc=for this reason; vocatus est=it is called; ager=the field; haceldama=Hakeldama (Aramaic); hoc est=that is; ager sanguinis=the Field of Blood; usque in hodiernum diem=until the present day
+      → For this reason that field has been called Hakeldama, that is, the Field of Blood, until this present day.
+
+27:9  Tunc impletum est quod dictum est per Jeremiam prophetam, dicentem: Et acceperunt triginta argenteos pretium appretiati, quem appretiaverunt a filiis Israël:
+      Tunc impletum est quod dictum est | per Jeremiam prophetam | dicentem | Et acceperunt triginta argenteos | pretium appretiati | quem appretiaverunt a filiis Israël
+      impletum est=was fulfilled; quod dictum est=that which was spoken; per jeremiam=through Jeremiah; prophetam=the prophet; dicentes=saying; acceperunt=they took; triginta argenteos=thirty pieces of silver; pretium appretiati=the price of him that was priced; quem appretiaverunt=whom they priced; a filiis israël=from the sons of Israel
+      → Then was fulfilled that which was spoken by Jeremiah the prophet, saying: And they took thirty pieces of silver, the price of him that was priced, whom they priced from the sons of Israel:
+
+27:10 et dederunt eos in agrum figuli, sicut constituit mihi Dominus.
+      et dederunt eos in agrum figuli | sicut constituit mihi Dominus
+      dederunt=they gave; agrum figuli=the potter's field (acc.); sicut=as; constituit=he appointed; mihi=to me; dominus=the Lord
+      → and they gave them for the potter's field, as the Lord appointed to me.
+
+27:11 Jesus autem stetit ante præsidem, et interrogavit eum præses, dicens: Tu es rex Judæorum? Dicit illi Jesus: Tu dicis.
+      Jesus autem stetit ante præsidem | et interrogavit eum præses | dicens | Tu es rex Judæorum | Dicit illi Jesus | Tu dicis
+      stetit=stood; ante=before; præsidem=the governor (acc.); interrogavit=interrogated; dicens=saying; es rex judæorum=art thou king of the Jews; dicit=said; tu dicis=thou hast said it
+      → Now Jesus stood before the governor, and the governor asked him, saying: Art thou the king of the Jews? Jesus said to him: Thou sayest it.
+
+27:12 Et cum accusaretur a principibus sacerdotum et senioribus, nihil respondit.
+      Et cum accusaretur a principibus sacerdotum et senioribus | nihil respondit
+      cum accusaretur=when he was accused; a principibus sacerdotum=by the chief priests; senioribus=and elders; nihil=nothing; respondit=he answered
+      → And when he was accused by the chief priests and elders, he answered nothing.
+
+27:13 Tunc dicit illi Pilatus: Non audis quanta adversum te dicunt testimonia?
+      Tunc dicit illi Pilatus | Non audis quanta adversum te dicunt testimonia
+      dicit=said; pilatus=Pilate; non audis=hearest thou not; quanta=how many; adversum te=against thee; dicunt=they say; testimonia=witnesses/accusations
+      → Then Pilate said to him: Hearest thou not how great are the accusations they bring against thee?
+
+27:14 Et non respondit ei ad ullum verbum, ita ut miraretur præses vehementer.
+      Et non respondit ei | ad ullum verbum | ita ut miraretur præses vehementer
+      non respondit=he answered not; ad ullum verbum=to any word; ita ut miraretur=so that he marvelled; præses=the governor; vehementer=greatly
+      → And he answered him not to any word; so that the governor marvelled exceedingly.
+
+27:15 Per diem autem solemnem consueverat præses populo dimittere unum vinctum, quem voluissent:
+      Per diem autem solemnem | consueverat præses populo dimittere unum vinctum | quem voluissent
+      per diem solemnem=at the festival/feast; consueverat=it was the custom; præses populo=the governor to the people; dimittere=to release; unum vinctum=one prisoner; quem voluissent=whom they wished
+      → Now upon the solemn day the governor was accustomed to release to the people one prisoner, whom they willed.
+
+27:16 habebat autem tunc vinctum insignem, qui dicebatur Barabbas.
+      habebat autem tunc vinctum insignem | qui dicebatur Barabbas
+      habebat=he had; tunc=at that time; vinctum insignem=a notable prisoner; qui dicebatur=who was called; barabbas=Barabbas
+      → And he had then a notable prisoner called Barabbas.
+
+27:17 Congregatis ergo illis, dixit Pilatus: Quem vultis dimittam vobis: Barabbam, an Jesum, qui dicitur Christus?
+      Congregatis ergo illis | dixit Pilatus | Quem vultis dimittam vobis | Barabbam, an Jesum | qui dicitur Christus
+      congregatis illis=they being gathered together; dixit=said; pilatus=Pilate; quem vultis dimittam=whom will ye that I release; barabbam=Barabbas (acc.); an=or; jesum=Jesus; qui dicitur christus=who is called Christ
+      → Therefore when they were gathered together, Pilate said: Whom will ye that I release to you: Barabbas, or Jesus that is called Christ?
+
+27:18 Sciebat enim quod per invidiam tradidissent eum.
+      Sciebat enim quod per invidiam tradidissent eum
+      sciebat=he knew; enim=for; quod=that; per invidiam=out of envy; tradidissent=they had delivered
+      → For he knew that for envy they had delivered him.
+
+27:19 Sedente autem illo pro tribunali, misit ad eum uxor ejus, dicens: Nihil tibi, et justo illi: multa enim passa sum hodie per visum propter eum.
+      Sedente autem illo pro tribunali | misit ad eum uxor ejus | dicens | Nihil tibi, et justo illi | multa enim passa sum hodie per visum propter eum
+      sedente illo=while he sat; pro tribunali=on the judgment seat; misit=sent; uxor ejus=his wife; nihil tibi=have nothing to do; justo illi=with that just man; multa passa sum=I have suffered much; hodie=this day; per visum=in a dream; propter eum=on his account
+      → And as he was sitting in the judgment seat, his wife sent to him, saying: Have nothing to do with that just man; for I have suffered many things this day in a dream because of him.
+
+27:20 Principes autem sacerdotum et seniores persuaserunt populis ut peterent Barabbam, Jesum vero perderent.
+      Principes autem sacerdotum et seniores | persuaserunt populis | ut peterent Barabbam | Jesum vero perderent
+      principes sacerdotum=the chief priests; seniores=and elders; persuaserunt=persuaded; populis=the people; ut peterent=that they should ask; barabbam=Barabbas (acc.); jesum=Jesus; perderent=to destroy
+      → But the chief priests and elders persuaded the people that they should ask Barabbas, and make away with Jesus.
+
+27:21 Respondens autem præses, ait illis: Quem vultis vobis de duobus dimitti? At illi dixerunt: Barabbam.
+      Respondens autem præses | ait illis | Quem vultis vobis de duobus dimitti | At illi dixerunt | Barabbam
+      respondens=answering; præses=the governor; ait=said; quem vultis=whom will ye; de duobus=of the two; dimitti=be released; illi=they; barabbam=Barabbas
+      → And the governor answering said to them: Which of the two will ye that I release to you? But they said: Barabbas.
+
+27:22 Dicit illis Pilatus: Quid igitur faciam de Jesu, qui dicitur Christus?
+      Dicit illis Pilatus | Quid igitur faciam de Jesu | qui dicitur Christus
+      dicit=said; pilatus=Pilate; quid igitur faciam=what shall I do; de jesu=with Jesus; qui dicitur christus=who is called Christ
+      → Pilate said to them: What shall I do then with Jesus that is called Christ?
+
+27:23 Dicunt omnes: Crucifigatur. Ait illis præses: Quid enim mali fecit? At illi magis clamabant dicentes: Crucifigatur.
+      Dicunt omnes | Crucifigatur | Ait illis præses | Quid enim mali fecit | At illi magis clamabant dicentes | Crucifigatur
+      dicunt omnes=they all said; crucifigatur=let him be crucified; ait=said; quid enim mali fecit=what evil hath he done; magis clamabant=they cried out the more; dicentes=saying
+      → They all said: Let him be crucified. And the governor said: But what evil hath he done? But they cried out the more, saying: Let him be crucified.
+
+27:24 Videns autem Pilatus quia nihil proficeret, sed magis tumultus fieret: accepta aqua, lavit manus coram populo, dicens: Innocens ego sum a sanguine justi hujus: vos videritis.
+      Videns autem Pilatus quia nihil proficeret | sed magis tumultus fieret | accepta aqua, lavit manus coram populo | dicens | Innocens ego sum a sanguine justi hujus | vos videritis
+      videns=seeing; quia nihil proficeret=that it profited nothing; sed magis tumultus fieret=but rather a tumult was being made; accepta aqua=having taken water; lavit=he washed; manus=his hands; coram populo=before the people; innocens ego sum=I am innocent; a sanguine=from the blood; justi hujus=of this just man; videritis=ye shall see
+      → And Pilate seeing that he prevailed nothing, but rather that a tumult was being made, took water and washed his hands before the people, saying: I am innocent of the blood of this just man; you shall see.
+
+27:25 Et respondens universus populus, dixit: Sanguis ejus super nos, et super filios nostros.
+      Et respondens universus populus | dixit | Sanguis ejus super nos | et super filios nostros
+      respondens=answering; universus populus=all the people; sanguis=blood; ejus=his; super nos=upon us; filios nostros=our children
+      → And all the people answering said: His blood be upon us and upon our children.
+
+27:26 Tunc dimisit illis Barabbam: Jesum autem flagellatum tradidit eis ut crucifigeretur.
+      Tunc dimisit illis Barabbam | Jesum autem flagellatum tradidit eis | ut crucifigeretur
+      dimisit=he released; illis=to them; barabbam=Barabbas; jesum=Jesus; flagellatum=scourged (acc.); tradidit=he delivered; eis=to them; ut crucifigeretur=that he should be crucified
+      → Then he released to them Barabbas; but Jesus, being scourged, he delivered to them to be crucified.
+
+27:27 Tunc milites præsidis suscipientes Jesum in prætorium, congregaverunt ad eum universam cohortem:
+      Tunc milites præsidis | suscipientes Jesum in prætorium | congregaverunt ad eum universam cohortem
+      milites=the soldiers; præsidis=of the governor; suscipientes=taking; in prætorium=into the praetorium/governor's palace; congregaverunt=gathered; ad eum=to him; cohortem=the whole band/cohort
+      → Then the soldiers of the governor, taking Jesus into the praetorium, gathered to him the whole band.
+
+27:28 et exuentes eum, chlamydem coccineam circumdederunt ei,
+      et exuentes eum | chlamydem coccineam circumdederunt ei
+      exuentes=stripping; eum=him; chlamydem coccineam=a scarlet cloak (acc.); circumdederunt=they put about; ei=him
+      → and stripping him, put a scarlet robe about him,
+
+27:29 et plectentes coronam de spinis, posuerunt super caput ejus, et arundinem in dextera ejus. Et genu flexo ante eum, illudebant ei, dicentes: Ave rex Judæorum.
+      et plectentes coronam de spinis | posuerunt super caput ejus | et arundinem in dextera ejus | Et genu flexo ante eum | illudebant ei | dicentes | Ave rex Judæorum
+      plectentes=plaiting; coronam=a crown; de spinis=of thorns; posuerunt=they put; super caput=upon his head; arundinem=a reed (acc.); dextera ejus=his right hand; genu flexo=having bent the knee; illudebant=they mocked; dicentes=saying; ave=hail; rex judæorum=king of the Jews
+      → and plaiting a crown of thorns, they put it upon his head, and a reed in his right hand. And bending the knee before him, they mocked him, saying: Hail, king of the Jews.
+
+27:30 Et exspuentes in eum, acceperunt arundinem, et percutiebant caput ejus.
+      Et exspuentes in eum | acceperunt arundinem | et percutiebant caput ejus
+      exspuentes=spitting; eum=upon him; acceperunt=they took; arundinem=the reed; percutiebant=they smote; caput ejus=his head
+      → And spitting upon him, they took the reed and struck his head.
+
+27:31 Et postquam illuserunt ei, exuerunt eum chlamyde, et induerunt eum vestimentis ejus, et duxerunt eum ut crucifigerent.
+      Et postquam illuserunt ei | exuerunt eum chlamyde | et induerunt eum vestimentis ejus | et duxerunt eum ut crucifigerent
+      postquam illuserunt=after they had mocked; ei=him; exuerunt=they took off; chlamyde=the cloak; induerunt=they put on; vestimentis ejus=his garments; duxerunt=they led; ut crucifigerent=that they might crucify
+      → And after they had mocked him, they took off the cloak and put his own garments on him, and led him away to crucify him.
+
+27:32 Exeuntes autem invenerunt hominem Cyrenæum, nomine Simonem: hunc angariaverunt ut tolleret crucem ejus.
+      Exeuntes autem invenerunt hominem Cyrenæum | nomine Simonem | hunc angariaverunt | ut tolleret crucem ejus
+      exeuntes=going out; invenerunt=they found; hominem cyrenæum=a man of Cyrene (acc.); nomine=named; simonem=Simon; angariaverunt=they compelled; tolleret=he might carry; crucem=the cross
+      → And going out, they found a man of Cyrene, named Simon; him they compelled to carry his cross.
+
+27:33 Et venerunt in locum qui dicitur Golgotha, quod est Calvariæ locus.
+      Et venerunt in locum qui dicitur Golgotha | quod est Calvariæ locus
+      venerunt=they came; in locum=to a place; qui dicitur golgotha=which is called Golgotha; quod est=which is; calvariæ locus=the place of a skull
+      → And they came to the place called Golgotha, which is the place of a skull.
+
+27:34 Et dederunt ei vinum bibere cum felle mistum. Et cum gustasset, noluit bibere.
+      Et dederunt ei vinum bibere cum felle mistum | Et cum gustasset | noluit bibere
+      dederunt=they gave; ei=to him; vinum=wine; bibere=to drink; cum felle=with gall/bitter substance; mistum=mingled; cum gustasset=when he had tasted; noluit=he would not
+      → And they gave him wine to drink mingled with gall; and when he had tasted it, he would not drink.
+
+27:35 Postquam autem crucifixerunt eum, diviserunt vestimenta ejus, sortem mittentes: ut impleretur quod dictum est per prophetam dicentem: Diviserunt sibi vestimenta mea, et super vestem meam miserunt sortem.
+      Postquam autem crucifixerunt eum | diviserunt vestimenta ejus | sortem mittentes | ut impleretur quod dictum est per prophetam dicentem | Diviserunt sibi vestimenta mea | et super vestem meam miserunt sortem
+      postquam crucifixerunt=after they crucified; diviserunt=they parted; vestimenta=his garments; sortem mittentes=casting lots; ut impleretur=that it might be fulfilled; quod dictum est=that which was spoken; per prophetam=by the prophet; dicentes=saying; diviserunt sibi=they divided among themselves; vestem meam=my garment; miserunt sortem=cast lots
+      → And after they had crucified him, they divided his garments, casting lots; that it might be fulfilled what was spoken by the prophet saying: They divided my garments among them, and upon my vesture they cast lots.
+
+27:36 Et sedentes servabant eum.
+      Et sedentes servabant eum
+      sedentes=sitting; servabant=they guarded; eum=him
+      → And sitting down, they guarded him.
+
+27:37 Et imposuerunt super caput ejus causam ipsius scriptam: Hic est Jesus rex Judæorum.
+      Et imposuerunt super caput ejus causam ipsius scriptam | Hic est Jesus rex Judæorum
+      imposuerunt=they put; super caput ejus=over his head; causam=the accusation (acc.); ipsius scriptam=written (acc. fem.); hic est=this is; rex judæorum=king of the Jews
+      → And they put over his head the charge against him written: This is Jesus the king of the Jews.
+
+27:38 Tunc crucifixi sunt cum eo duo latrones: unus a dextris, et unus a sinistris.
+      Tunc crucifixi sunt cum eo duo latrones | unus a dextris | et unus a sinistris
+      crucifixi sunt=were crucified; cum eo=with him; duo latrones=two robbers; unus=one; a dextris=on the right; a sinistris=on the left
+      → Then two robbers were crucified with him: one on the right hand and one on the left.
+
+27:39 Prætereuntes autem blasphemabant eum moventes capita sua,
+      Prætereuntes autem blasphemabant eum | moventes capita sua
+      prætereuntes=those passing by; blasphemabant=reviled; eum=him; moventes=shaking; capita sua=their heads
+      → And they that passed by blasphemed him, shaking their heads,
+
+27:40 et dicentes: Vah! qui destruis templum Dei, et in triduo illud reædificas: salva temetipsum: si Filius Dei es, descende de cruce.
+      et dicentes | Vah | qui destruis templum Dei | et in triduo illud reædificas | salva temetipsum | si Filius Dei es, descende de cruce
+      dicentes=saying; vah=ah; qui destruis=thou that destroyest; templum dei=the temple of God; in triduo=in three days; reædificas=thou buildest it again; salva=save; temetipsum=thyself; si filius dei es=if thou be the Son of God; descende=come down; cruce=from the cross
+      → and saying: Vah, thou that destroyest the temple of God, and in three days buildest it again; save thyself; if thou be the Son of God, come down from the cross.
+
+27:41 Similiter et principes sacerdotum illudentes cum scribis et senioribus dicebant:
+      Similiter et principes sacerdotum | illudentes cum scribis et senioribus | dicebant
+      similiter=likewise; principes sacerdotum=the chief priests; illudentes=mocking; cum scribis et senioribus=with the scribes and elders; dicebant=said
+      → In like manner the chief priests, with the scribes and elders, mocking, said:
+
+27:42 Alios salvos fecit, seipsum non potest salvum facere: si rex Israël est, descendat nunc de cruce, et credimus ei:
+      Alios salvos fecit | seipsum non potest salvum facere | si rex Israël est | descendat nunc de cruce | et credimus ei
+      alios=others; salvos fecit=he saved; seipsum=himself; non potest salvum facere=he cannot save; si rex israël=if he be the king of Israel; descendat=let him come down; nunc=now; credimus=we will believe; ei=him
+      → He saved others, he cannot save himself; if he be the king of Israel, let him come down now from the cross, and we will believe him:
+
+27:43 confidit in Deo: liberet nunc, si vult eum: dixit enim: Quia Filius Dei sum.
+      confidit in Deo | liberet nunc | si vult eum | dixit enim | Quia Filius Dei sum
+      confidit=he trusteth; deo=in God; liberet=let deliver; nunc=now; si vult eum=if he will have him; dixit enim=for he said; quia filius dei sum=I am the Son of God
+      → He trusteth in God; let Him deliver him now if He will have him; for he said: I am the Son of God.
+
+27:44 Idipsum autem et latrones, qui crucifixi erant cum eo, improperabant ei.
+      Idipsum autem et latrones | qui crucifixi erant cum eo | improperabant ei
+      idipsum autem=in the same way; latrones=the robbers; qui crucifixi erant=who were crucified; cum eo=with him; improperabant=reviled; ei=him
+      → And the robbers also, that were crucified with him, reviled him in the same manner.
+
+27:45 A sexta autem hora tenebræ factæ sunt super universam terram usque ad horam nonam.
+      A sexta autem hora | tenebræ factæ sunt | super universam terram | usque ad horam nonam
+      a sexta hora=from the sixth hour; tenebræ factæ sunt=darkness came; super universam terram=over all the land; usque ad horam nonam=until the ninth hour
+      → Now from the sixth hour there was darkness over all the land until the ninth hour.
+
+27:46 Et circa horam nonam clamavit Jesus voce magna, dicens: Eli, Eli, lamma sabacthani? hoc est: Deus meus, Deus meus, ut quid dereliquisti me?
+      Et circa horam nonam | clamavit Jesus voce magna | dicens | Eli, Eli, lamma sabacthani | hoc est | Deus meus, Deus meus, ut quid dereliquisti me
+      circa horam nonam=about the ninth hour; clamavit=cried out; voce magna=with a loud voice; dicens=saying; eli eli=my God, my God (Aramaic); lamma sabacthani=why hast thou forsaken me; hoc est=that is; deus meus=my God; ut quid dereliquisti=why hast thou forsaken
+      → And about the ninth hour Jesus cried out with a loud voice, saying: Eli, Eli, lamma sabacthani? that is, My God, my God, why hast thou forsaken me?
+
+27:47 Quidam autem illic stantes, et audientes, dicebant: Eliam vocat iste.
+      Quidam autem illic stantes | et audientes | dicebant | Eliam vocat iste
+      quidam=some; illic stantes=standing there; audientes=hearing; dicebant=said; eliam vocat=he calleth Elias; iste=this one
+      → And some of them that stood there, and heard, said: This man calleth Elias.
+
+27:48 Et continuo currens unus ex eis, acceptam spongiam implevit aceto, et imposuit arundini, et dabat ei bibere.
+      Et continuo currens unus ex eis | acceptam spongiam implevit aceto | et imposuit arundini | et dabat ei bibere
+      continuo=forthwith; currens=running; unus ex eis=one of them; acceptam spongiam=taking a sponge; implevit aceto=filled with vinegar; imposuit=put it on; arundini=a reed (dat.); dabat ei bibere=gave it to him to drink
+      → And immediately one of them ran, and taking a sponge, filled it with vinegar, and put it on a reed, and gave it to him to drink.
+
+27:49 Ceteri vero dicebant: Sine, videamus an veniat Elias liberans eum.
+      Ceteri vero dicebant | Sine, videamus | an veniat Elias liberans eum
+      ceteri=the rest; dicebant=said; sine=leave off; videamus=let us see; an veniat=whether cometh; elias=Elias; liberans=to deliver; eum=him
+      → But the rest said: Let be; let us see whether Elias will come to deliver him.
+
+27:50 Jesus autem iterum clamans voce magna, emisit spiritum.
+      Jesus autem iterum clamans voce magna | emisit spiritum
+      iterum clamans=crying out again; voce magna=with a loud voice; emisit=he gave up; spiritum=the ghost/his spirit
+      → And Jesus again crying out with a loud voice, gave up the ghost.
+
+27:51 Et ecce velum templi scissum est in duas partes a summo usque deorsum: et terra mota est, et petræ scissæ sunt,
+      Et ecce velum templi scissum est in duas partes | a summo usque deorsum | et terra mota est | et petræ scissæ sunt
+      ecce=behold; velum templi=the veil of the temple; scissum est=was rent; duas partes=in two pieces; a summo=from top; deorsum=to bottom; terra mota est=the earth shook; petræ=rocks; scissæ sunt=were split
+      → And behold, the veil of the temple was rent in two from top to bottom, and the earth quaked, and the rocks were split,
+
+27:52 et monumenta aperta sunt: et multa corpora sanctorum, qui dormierant, surrexerunt.
+      et monumenta aperta sunt | et multa corpora sanctorum | qui dormierant | surrexerunt
+      monumenta=the tombs; aperta sunt=were opened; corpora=bodies; sanctorum=of saints; qui dormierant=who had fallen asleep; surrexerunt=arose/rose again
+      → and the tombs were opened; and many bodies of the saints that had slept arose,
+
+27:53 Et exeuntes de monumentis post resurrectionem ejus, venerunt in sanctam civitatem, et apparuerunt multis.
+      Et exeuntes de monumentis | post resurrectionem ejus | venerunt in sanctam civitatem | et apparuerunt multis
+      exeuntes=coming out; monumentis=the tombs; post resurrectionem ejus=after his resurrection; venerunt=they came; sanctam civitatem=the holy city; apparuerunt=appeared; multis=to many
+      → and coming forth from the tombs after his resurrection, they came into the holy city and appeared to many.
+
+27:54 Centurio autem, et qui cum eo erant, custodientes Jesum, viso terræmotu, et his quæ fiebant, timuerunt valde, dicentes: Vere Filius Dei erat iste.
+      Centurio autem, et qui cum eo erant | custodientes Jesum | viso terræmotu | et his quæ fiebant | timuerunt valde | dicentes | Vere Filius Dei erat iste
+      centurio=the centurion; qui cum eo erant=those that were with him; custodientes=guarding; jesum=Jesus; viso terræmotu=seeing the earthquake; his quæ fiebant=the things that were happening; timuerunt valde=feared greatly; vere=truly; filius dei=the Son of God; erat iste=was this (one)
+      → Now the centurion and they that were with him guarding Jesus, seeing the earthquake and the things that were done, feared greatly, saying: Truly this was the Son of God.
+
+27:55 Erant autem ibi mulieres multæ a longe, quæ secutæ erant Jesum a Galilæa, ministrantes ei:
+      Erant autem ibi mulieres multæ a longe | quæ secutæ erant Jesum a Galilæa | ministrantes ei
+      erant ibi=there were; mulieres multæ=many women; a longe=afar off; quæ secutæ erant=who had followed; jesum=Jesus; a galilæa=from Galilee; ministrantes=ministering; ei=to him
+      → Now there were there many women afar off, who had followed Jesus from Galilee, ministering unto him:
+
+27:56 inter quas erat Maria Magdalene, et Maria Jacobi, et Joseph mater, et mater filiorum Zebedæi.
+      inter quas erat Maria Magdalene | et Maria Jacobi, et Joseph mater | et mater filiorum Zebedæi
+      inter quas=among whom; erat=were; maria magdalene=Mary Magdalene; maria jacobi=Mary the mother of James; joseph mater=and mother of Joseph; mater filiorum zebedæi=mother of the sons of Zebedee
+      → among whom was Mary Magdalene, and Mary the mother of James and Joseph, and the mother of the sons of Zebedee.
+
+27:57 Cum autem sero factum esset, venit quidam homo dives ab Arimathæa, nomine Joseph, qui et ipse discipulus erat Jesu:
+      Cum autem sero factum esset | venit quidam homo dives ab Arimathæa | nomine Joseph | qui et ipse discipulus erat Jesu
+      cum sero factum esset=when evening was come; venit=came; homo dives=a rich man; ab arimathæa=from Arimathea; nomine=named; joseph=Joseph; qui ipse discipulus erat=who himself was a disciple
+      → And when it was evening, there came a certain rich man of Arimathea, named Joseph, who was also a disciple of Jesus:
+
+27:58 hic accessit ad Pilatum, et petiit corpus Jesu. Tunc Pilatus jussit reddi corpus.
+      hic accessit ad Pilatum | et petiit corpus Jesu | Tunc Pilatus jussit reddi corpus
+      hic accessit=he went to; pilatum=Pilate (acc.); petiit=asked for; corpus jesu=the body of Jesus; jussit reddi=commanded to give; corpus=the body
+      → He went to Pilate and asked for the body of Jesus. Then Pilate commanded that the body should be given.
+
+27:59 Et accepto corpore, Joseph involvit illud in sindone munda,
+      Et accepto corpore | Joseph involvit illud in sindone munda
+      accepto corpore=having received the body; joseph=Joseph; involvit=wrapped; illud=it; sindone munda=clean linen (abl. fem.)
+      → And Joseph took the body and wrapped it in a clean linen shroud,
+
+27:60 et posuit illud in monumento suo novo, quod exciderat in petra. Et advolvit saxum magnum ad ostium monumenti, et abiit.
+      et posuit illud in monumento suo novo | quod exciderat in petra | Et advolvit saxum magnum ad ostium monumenti | et abiit
+      posuit=laid it; monumento suo novo=his own new tomb; quod exciderat=which he had hewn; petra=out of rock; advolvit=he rolled; saxum magnum=a great stone; ostium=the entrance; monumenti=of the tomb; abiit=and went away
+      → and laid it in his own new tomb, which he had hewn out of the rock. And he rolled a great stone to the entrance of the tomb, and went away.
+
+27:61 Erant autem ibi Maria Magdalene, et altera Maria, sedentes contra sepulchrum.
+      Erant autem ibi Maria Magdalene | et altera Maria | sedentes contra sepulchrum
+      erant ibi=there were; maria magdalene=Mary Magdalene; altera maria=the other Mary; sedentes=sitting; contra=opposite; sepulchrum=the tomb
+      → And Mary Magdalene was there, and the other Mary, sitting opposite the tomb.
+
+27:62 Altera autem die, quæ est post Parasceven, convenerunt principes sacerdotum et pharisæi ad Pilatum,
+      Altera autem die | quæ est post Parasceven | convenerunt principes sacerdotum et pharisæi | ad Pilatum
+      altera die=the next day; quæ est post parasceven=which is after the Preparation; convenerunt=were gathered; principes sacerdotum=the chief priests; pharisæi=and Pharisees; ad pilatum=to Pilate
+      → Now the next day, which is after the Preparation, the chief priests and the Pharisees gathered together to Pilate,
+
+27:63 dicentes: Domine, recordati sumus, quia seductor ille dixit adhuc vivens: Post tres dies resurgam.
+      dicentes | Domine, recordati sumus | quia seductor ille dixit adhuc vivens | Post tres dies resurgam
+      dicentes=saying; domine=Sir; recordati sumus=we remember; quia=that; seductor ille=that impostor/deceiver; dixit adhuc vivens=said while still living; post tres dies=after three days; resurgam=I will rise again
+      → saying: Sir, we remember that that deceiver said, while still living: After three days I will rise again.
+
+27:64 Jube ergo custodiri sepulchrum usque in diem tertium: ne forte veniant discipuli ejus, et furentur eum, et dicant plebi: Surrexit a mortuis: et erit novissimus error pejor priore.
+      Jube ergo custodiri sepulchrum | usque in diem tertium | ne forte veniant discipuli ejus | et furentur eum | et dicant plebi | Surrexit a mortuis | et erit novissimus error pejor priore
+      jube=command; custodiri=to be guarded; sepulchrum=the tomb; usque in diem tertium=until the third day; ne forte veniant=lest his disciples come; furentur=steal; eum=him; dicant plebi=tell the people; surrexit a mortuis=he is risen from the dead; erit novissimus error=the last error will be; pejor priore=worse than the first
+      → Command therefore that the tomb be guarded until the third day; lest his disciples come and steal him, and tell the people: He is risen from the dead; and the last error will be worse than the first.
+
+27:65 Ait illis Pilatus: Habetis custodiam, ite, custodite sicut scitis.
+      Ait illis Pilatus | Habetis custodiam | ite, custodite | sicut scitis
+      ait=said; habetis=ye have; custodiam=a guard; ite=go; custodite=guard; sicut scitis=as ye know
+      → Pilate said to them: You have a guard; go, guard it as you know.
+
+27:66 Illi autem abeuntes, munierunt sepulchrum, signantes lapidem, cum custodibus.
+      Illi autem abeuntes | munierunt sepulchrum | signantes lapidem | cum custodibus
+      abeuntes=going; munierunt=they secured; sepulchrum=the tomb; signantes lapidem=sealing the stone; cum custodibus=with the guards
+      → And they going, secured the tomb, sealing the stone, and setting a watch.

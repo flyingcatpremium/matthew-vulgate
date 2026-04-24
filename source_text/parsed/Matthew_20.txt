@@ -1,0 +1,179 @@
+Evangelium secundum Matthæum — Capitulum 20 (parsed)
+
+Format per verse:
+  [ref] Latin original
+        phrase | phrase | phrase       (how the sentence breaks up)
+        word=meaning; ...              (gloss of non-obvious words)
+        → English translation
+-----------------------------------------------------------------
+
+20:1 Simile est regnum cælorum homini patrifamilias, qui exiit primo mane conducere operarios in vineam suam.
+     Simile est regnum cælorum | homini patrifamilias, qui exiit primo mane | conducere operarios in vineam suam
+     simile est=is like; regnum cælorum=kingdom of heaven; patrifamilias=a householder; exiit=went out (perf.); primo mane=early in the morning; conducere=to hire; operarios=laborers; vineam=vineyard
+     → The kingdom of heaven is like to a householder, who went out early in the morning to hire laborers into his vineyard.
+
+20:2 Conventione autem facta cum operariis ex denario diurno, misit eos in vineam suam.
+     Conventione autem facta cum operariis | ex denario diurno | misit eos in vineam suam
+     conventione facta=agreement made; cum operariis=with the laborers; denario diurno=a penny a day; misit=he sent (perf.); vineam suam=his vineyard
+     → And having agreed with the laborers for a penny a day, he sent them into his vineyard.
+
+20:3 Et egressus circa horam tertiam, vidit alios stantes in foro otiosos,
+     Et egressus circa horam tertiam | vidit alios stantes in foro otiosos
+     egressus=going out (ptc.); circa horam tertiam=about the third hour; vidit=he saw (perf.); alios stantes=others standing; in foro=in the marketplace; otiosos=idle
+     → And going out about the third hour, he saw others standing in the marketplace idle.
+
+20:4 et dixit illis: Ite et vos in vineam meam, et quod justum fuerit dabo vobis.
+     et dixit illis | Ite et vos in vineam meam | et quod justum fuerit dabo vobis
+     dixit=he said; ite=go (imperative); et vos=you also; vineam meam=my vineyard; quod justum fuerit=what shall be just; dabo=I will give (fut.)
+     → And he said to them: Go you also into my vineyard, and I will give you what shall be just.
+
+20:5 Illi autem abierunt. Iterum autem exiit circa sextam et nonam horam: et fecit similiter.
+     Illi autem abierunt | Iterum autem exiit circa sextam et nonam horam | et fecit similiter
+     abierunt=went away (perf.); iterum=again; exiit=he went out (perf.); circa sextam et nonam horam=about the sixth and ninth hour; fecit similiter=he did likewise
+     → And they went their way. Again he went out about the sixth and the ninth hour, and did in like manner.
+
+20:6 Circa undecimam vero exiit, et invenit alios stantes, et dicit illis: Quid hic statis tota die otiosi?
+     Circa undecimam vero exiit | et invenit alios stantes | et dicit illis | Quid hic statis tota die otiosi?
+     circa undecimam=about the eleventh; exiit=he went out (perf.); invenit=he found (perf.); alios stantes=others standing; quid hic statis=why stand you here; tota die=all day; otiosi=idle
+     → About the eleventh hour he went out and found others standing, and he saith to them: Why do you stand here all day idle?
+
+20:7 Dicunt ei: Quia nemo nos conduxit. Dicit illis: Ite et vos in vineam meam.
+     Dicunt ei | Quia nemo nos conduxit | Dicit illis | Ite et vos in vineam meam
+     dicunt=they say; quia nemo=because no one; nos conduxit=hired us (perf.); dicit=he saith; ite=go (imperative); et vos=you also
+     → They say to him: Because no man hath hired us. He saith to them: Go you also into my vineyard.
+
+20:8 Cum sero autem factum esset, dicit dominus vineæ procuratori suo: Voca operarios, et redde illis mercedem incipiens a novissimis usque ad primos.
+     Cum sero autem factum esset | dicit dominus vineæ procuratori suo | Voca operarios, et redde illis mercedem | incipiens a novissimis usque ad primos
+     cum sero factum esset=when evening was come; dominus vineæ=the lord of the vineyard; procuratori=to the steward; voca=call (imperative); operarios=the laborers; redde=pay (imperative); mercedem=the wages; novissimis=the last; primos=the first
+     → And when evening was come, the lord of the vineyard saith to his steward: Call the laborers and pay them their hire, beginning from the last even to the first.
+
+20:9 Cum venissent ergo qui circa undecimam horam venerant, acceperunt singulos denarios.
+     Cum venissent ergo qui circa undecimam horam venerant | acceperunt singulos denarios
+     cum venissent=when they came (subj.); qui circa undecimam venerant=those who came about the eleventh hour; acceperunt=they received (perf.); singulos denarios=each a penny
+     → When therefore they were come that came about the eleventh hour, they received every man a penny.
+
+20:10 Venientes autem et primi, arbitrati sunt quod plus essent accepturi: acceperunt autem et ipsi singulos denarios.
+     Venientes autem et primi | arbitrati sunt quod plus essent accepturi | acceperunt autem et ipsi singulos denarios
+     venientes et primi=the first also coming; arbitrati sunt=they thought (perf.); quod plus essent accepturi=that they should receive more; ipsi=they themselves; singulos denarios=each a penny
+     → But when the first came, they thought they should receive more: and they also received every man a penny.
+
+20:11 Et accipientes murmurabant adversus patremfamilias,
+     Et accipientes murmurabant adversus patremfamilias
+     accipientes=receiving (ptc.); murmurabant=they murmured (imperf.); adversus patremfamilias=against the householder
+     → And receiving it they murmured against the householder,
+
+20:12 dicentes: Hi novissimi una hora fecerunt, et pares illos nobis fecisti, qui portavimus pondus diei, et æstus.
+     dicentes | Hi novissimi una hora fecerunt | et pares illos nobis fecisti | qui portavimus pondus diei, et æstus
+     dicentes=saying; hi novissimi=these last; una hora=one hour; fecerunt=they worked (perf.); pares=equal; illos nobis=them with us; fecisti=thou hast made (perf.); portavimus=we have borne (perf.); pondus=the burden; æstus=the heat
+     → Saying: These last have worked but one hour, and thou hast made them equal to us, who have borne the burden of the day and the heats.
+
+20:13 At ille respondens uni eorum, dixit: Amice, non facio tibi injuriam: nonne ex denario convenisti mecum?
+     At ille respondens uni eorum | dixit | Amice, non facio tibi injuriam | nonne ex denario convenisti mecum?
+     respondens=answering (ptc.); amice=friend; non facio tibi injuriam=I do thee no wrong; nonne=did not; ex denario convenisti=thou didst agree with me for a penny
+     → But he answering said to one of them: Friend, I do thee no wrong: didst not thou agree with me for a penny?
+
+20:14 Tolle quod tuum est, et vade: volo autem et huic novissimo dare sicut et tibi.
+     Tolle quod tuum est, et vade | volo autem et huic novissimo dare sicut et tibi
+     tolle=take (imperative); quod tuum est=what is thine; vade=go (imperative); volo=I will/wish; huic novissimo=to this last; sicut et tibi=as to thee
+     → Take what is thine, and go: but I will give to this last even as to thee.
+
+20:15 Aut non licet mihi quod volo, facere? an oculus tuus nequam est, quia ego bonus sum?
+     Aut non licet mihi quod volo, facere? | an oculus tuus nequam est | quia ego bonus sum?
+     aut non licet=is it not lawful; quod volo=what I will; facere=to do; oculus tuus nequam=thine eye evil; quia ego bonus=because I am good
+     → Or is it not lawful for me to do what I will? Is thy eye evil, because I am good?
+
+20:16 Sic erunt novissimi primi, et primi novissimi. Multi enim sunt vocati, pauci vero electi.
+     Sic erunt novissimi primi, et primi novissimi | Multi enim sunt vocati | pauci vero electi
+     sic erunt=so shall be; novissimi primi=the last first; primi novissimi=the first last; multi sunt vocati=many are called; pauci electi=few are chosen
+     → So shall the last be first, and the first last. For many are called, but few are chosen.
+
+20:17 Et ascendens Jesus Jerosolymam, assumpsit duodecim discipulos secreto, et ait illis:
+     Et ascendens Jesus Jerosolymam | assumpsit duodecim discipulos secreto | et ait illis
+     ascendens=going up (ptc.); Jerosolymam=to Jerusalem; assumpsit=he took (perf.); duodecim discipulos=the twelve disciples; secreto=apart/in private; ait=he said
+     → And Jesus going up to Jerusalem, took the twelve disciples apart, and said to them:
+
+20:18 Ecce ascendimus Jerosolymam, et Filius hominis tradetur principibus sacerdotum, et scribis, et condemnabunt eum morte,
+     Ecce ascendimus Jerosolymam | et Filius hominis tradetur principibus sacerdotum, et scribis | et condemnabunt eum morte
+     ecce=behold; ascendimus=we go up; filius hominis=the son of man; tradetur=shall be delivered (fut. pass.); principibus sacerdotum=the chief priests; scribis=the scribes; condemnabunt=they will condemn (fut.); morte=to death
+     → Behold we go up to Jerusalem, and the Son of Man shall be delivered to the chief priests and the scribes, and they shall condemn him to death,
+
+20:19 et tradent eum gentibus ad illudendum, et flagellandum, et crucifigendum, et tertia die resurget.
+     et tradent eum gentibus | ad illudendum, et flagellandum, et crucifigendum | et tertia die resurget
+     tradent=they shall deliver (fut.); eum=him; gentibus=to the nations/gentiles; ad illudendum=to mock (gerund); flagellandum=to scourge; crucifigendum=to crucify; tertia die=on the third day; resurget=he shall rise (fut.)
+     → And they shall deliver him to the gentiles to be mocked, and scourged, and crucified, and the third day he shall rise again.
+
+20:20 Tunc accessit ad eum mater filiorum Zebedæi cum filiis suis, adorans et petens aliquid ab eo.
+     Tunc accessit ad eum mater filiorum Zebedæi cum filiis suis | adorans et petens aliquid ab eo
+     accessit=came (perf.); mater filiorum Zebedæi=the mother of the sons of Zebedee; cum filiis suis=with her sons; adorans=adoring (ptc.); petens=asking (ptc.); aliquid=something
+     → Then came to him the mother of the sons of Zebedee with her sons, adoring and asking something of him.
+
+20:21 Qui dixit ei: Quid vis? Ait illi: Dic ut sedeant hi duo filii mei, unus ad dexteram tuam, et unus ad sinistram in regno tuo.
+     Qui dixit ei | Quid vis? | Ait illi | Dic ut sedeant hi duo filii mei | unus ad dexteram tuam, et unus ad sinistram | in regno tuo
+     qui dixit=who said; quid vis=what wilt thou; ait=she said; dic=tell (imperative); ut sedeant=that they may sit (subj.); hi duo filii=these two sons; ad dexteram=on the right hand; ad sinistram=on the left hand; in regno tuo=in thy kingdom
+     → He said to her: What wilt thou? She saith to him: Say that these my two sons may sit, the one on thy right hand, and the other on thy left, in thy kingdom.
+
+20:22 Respondens autem Jesus, dixit: Nescitis quid petatis. Potestis bibere calicem, quem ego bibiturus sum? Dicunt ei: Possumus.
+     Respondens autem Jesus, dixit | Nescitis quid petatis | Potestis bibere calicem, quem ego bibiturus sum? | Dicunt ei | Possumus
+     respondens=answering (ptc.); nescitis=you know not; quid petatis=what you ask; potestis=can you; bibere calicem=to drink the cup; bibiturus sum=I am about to drink; possumus=we can
+     → But Jesus answering said: You know not what you ask. Can you drink the chalice that I shall drink? They say to him: We can.
+
+20:23 Ait illis: Calicem quidem meum bibetis: sedere autem ad dexteram meam vel sinistram non est meum dare vobis, sed quibus paratum est a Patre meo.
+     Ait illis | Calicem quidem meum bibetis | sedere autem ad dexteram meam vel sinistram non est meum dare vobis | sed quibus paratum est a Patre meo
+     ait=he said; calicem meum bibetis=you shall drink my chalice; sedere=to sit; ad dexteram vel sinistram=on my right or left; non est meum dare=it is not mine to give; vobis=to you; quibus=to whom; paratum est=it is prepared (perf. pass.); a Patre meo=by my Father
+     → He saith to them: My chalice indeed you shall drink: but to sit on my right or left hand, is not mine to give to you, but to them for whom it is prepared by my Father.
+
+20:24 Et audientes decem, indignati sunt de duobus fratribus.
+     Et audientes decem | indignati sunt de duobus fratribus
+     audientes decem=the ten hearing; indignati sunt=they were indignant; de duobus fratribus=at the two brothers
+     → And the ten hearing it, were moved with indignation against the two brothers.
+
+20:25 Jesus autem vocavit eos ad se, et ait: Scitis quia principes gentium dominantur eorum: et qui majores sunt, potestatem exercent in eos.
+     Jesus autem vocavit eos ad se | et ait | Scitis quia principes gentium dominantur eorum | et qui majores sunt | potestatem exercent in eos
+     vocavit=he called (perf.); eos=them; ait=he said; scitis=you know; principes gentium=the princes of the gentiles; dominantur=they lord it; majores sunt=the greater ones are; potestatem exercent=they exercise authority; in eos=over them
+     → But Jesus called them unto him, and said: You know that the princes of the gentiles lord it over them, and they that are the greater, exercise power upon them.
+
+20:26 Non ita erit inter vos: sed quicumque voluerit inter vos major fieri, sit vester minister:
+     Non ita erit inter vos | sed quicumque voluerit inter vos major fieri | sit vester minister
+     non ita erit=it shall not be so; inter vos=among you; quicumque voluerit=whosoever will; major fieri=to be great; sit vester minister=let him be your minister
+     → It shall not be so among you: but whosoever will be the greater among you, let him be your minister:
+
+20:27 et qui voluerit inter vos primus esse, erit vester servus.
+     et qui voluerit inter vos primus esse | erit vester servus
+     qui voluerit=whosoever will; primus esse=to be first; erit vester servus=shall be your servant
+     → And he that will be first among you, shall be your servant.
+
+20:28 Sicut Filius hominis non venit ministrari, sed ministrare, et dare animam suam redemptionem pro multis.
+     Sicut Filius hominis | non venit ministrari | sed ministrare, et dare animam suam redemptionem pro multis
+     sicut=even as; filius hominis=the son of man; non venit ministrari=came not to be served; ministrare=to serve (inf.); animam suam=his life/soul; redemptionem=a ransom; pro multis=for many
+     → Even as the Son of Man came not to be ministered unto, but to minister, and to give his life a redemption for many.
+
+20:29 Et egredientibus illis ab Jericho, secuta est eum turba multa,
+     Et egredientibus illis ab Jericho | secuta est eum turba multa
+     egredientibus=going forth (ptc.); ab Jericho=from Jericho; secuta est=followed; turba multa=a great multitude
+     → And as they went out from Jericho, a great multitude followed him.
+
+20:30 et ecce duo cæci sedentes secus viam audierunt quia Jesus transiret: et clamaverunt, dicentes: Domine, miserere nostri, fili David.
+     et ecce duo cæci sedentes secus viam | audierunt quia Jesus transiret | et clamaverunt, dicentes | Domine, miserere nostri, fili David
+     ecce duo cæci=behold two blind; sedentes=sitting; secus viam=beside the way; audierunt=heard; transiret=he was passing by (subj.); clamaverunt=they cried out (perf.); miserere nostri=have mercy on us; fili David=son of David
+     → And behold two blind men sitting by the way side, heard that Jesus passed by, and they cried out, saying: O Lord, have mercy on us, O son of David.
+
+20:31 Turba autem increpabat eos ut tacerent. At illi magis clamabant, dicentes: Domine, miserere nostri, fili David.
+     Turba autem increpabat eos ut tacerent | At illi magis clamabant | dicentes | Domine, miserere nostri, fili David
+     turba=the multitude; increpabat=rebuked (imperf.); ut tacerent=that they should be silent (subj.); at illi=but they; magis clamabant=cried out the more; miserere nostri=have mercy on us; fili David=son of David
+     → But the multitude rebuked them that they should hold their peace. And they cried out the more, saying: O Lord, have mercy on us, O son of David.
+
+20:32 Et stetit Jesus, et vocavit eos, et ait: Quid vultis ut faciam vobis?
+     Et stetit Jesus | et vocavit eos | et ait | Quid vultis ut faciam vobis?
+     stetit=he stood (perf.); vocavit=he called; eos=them; quid vultis=what will ye; ut faciam=that I do (subj.); vobis=for you
+     → And Jesus stood and called them, and said: What will you that I do to you?
+
+20:33 Dicunt illi: Domine, ut aperiantur oculi nostri.
+     Dicunt illi | Domine, ut aperiantur oculi nostri
+     dicunt=they said; ut aperiantur=that they be opened (subj.); oculi nostri=our eyes
+     → They say to him: Lord, that our eyes be opened.
+
+20:34 Misertus autem eorum Jesus, tetigit oculos eorum. Et confestim viderunt, et secuti sunt eum.
+     Misertus autem eorum Jesus | tetigit oculos eorum | Et confestim viderunt | et secuti sunt eum
+     misertus=moved with compassion (ptc.); tetigit=he touched (perf.); oculos=the eyes; confestim=immediately; viderunt=they saw (perf.); secuti sunt=they followed (perf.)
+     → And Jesus, being moved with compassion, touched their eyes. And immediately they saw, and followed him.
+

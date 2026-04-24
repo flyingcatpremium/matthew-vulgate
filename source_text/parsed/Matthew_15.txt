@@ -1,0 +1,203 @@
+Evangelium secundum Matthæum — Capitulum 15 (parsed)
+
+Format per verse:
+  [ref] Latin original
+        phrase | phrase | phrase       (how the sentence breaks up)
+        word=meaning; ...              (gloss of non-obvious words)
+        → English translation
+-----------------------------------------------------------------
+
+15:1  Tunc accesserunt ad eum ab Jerosolymis scribæ et pharisæi, dicentes:
+      Tunc accesserunt ad eum ab Jerosolymis | scribæ et pharisæi | dicentes
+      Tunc=then; accesserunt=came (perf.); ad eum=to him; ab Jerosolymis=from Jerusalem (abl.); scribæ=scribes (nom.); pharisæi=Pharisees (nom.); dicentes=saying (ptc.)
+      → Then came to him from Jerusalem scribes and Pharisees, saying:
+
+15:2  Quare discipuli tui transgrediuntur traditionem seniorum? non enim lavant manus suas cum panem manducant.
+      Quare discipuli tui transgrediuntur traditionem seniorum | non enim lavant manus suas | cum panem manducant
+      Quare=why; discipuli=disciples (nom.); tui=your; transgrediuntur=do transgress (pres.); traditionem=the tradition (acc.); seniorum=of the elders (gen.); lavant=they wash (pres.); manus=hands (acc.); suas=their; cum panem manducant=when they eat bread (impf.)
+      → Why do your disciples transgress the tradition of the elders? for they do not wash their hands when they eat bread.
+
+15:3  Ipse autem respondens ait illis: Quare et vos transgredimini mandatum Dei propter traditionem vestram? Nam Deus dixit:
+      Ipse autem respondens ait illis | Quare et vos transgredimini mandatum Dei | propter traditionem vestram | Nam Deus dixit
+      Ipse=he (nom.); respondens=answering (ptc.); ait=he said; illis=to them; transgredimini=do transgress (pres.); mandatum=the commandment (acc.); Dei=of God; propter traditionem=because of the tradition (acc.); vestram=your; Nam=for
+      → But he, answering, said to them: Why do you also transgress the commandment of God because of your tradition? For God said:
+
+15:4  Honora patrem, et matrem: et, Qui maledixerit patri, vel matri, morte moriatur.
+      Honora patrem, et matrem | et, Qui maledixerit patri, vel matri | morte moriatur
+      Honora=honor (impv.); patrem=father (acc.); matrem=mother (acc.); Qui maledixerit=whoever curses (perf. subj.); patri=father (dat.); matri=mother (dat.); morte moriatur=shall surely die (perf. subj.); morte=by death (abl.)
+      → Honor your father and mother, and whoever curses father or mother shall surely die.
+
+15:5  Vos autem dicitis: Quicumque dixerit patri, vel matri: Munus, quodcumque est ex me, tibi proderit:
+      Vos autem dicitis | Quicumque dixerit patri, vel matri | Munus, quodcumque est ex me, tibi proderit
+      dicitis=you say (pres.); Quicumque dixerit=whoever shall say (perf. subj.); Munus=a gift (nom.); quodcumque est ex me=whatever of mine (nom.); tibi=to you (dat.); proderit=shall profit (perf. subj.)
+      → But you say: Whoever shall say to father or mother, 'It is a gift, whatever of mine is yours,' he shall profit.
+
+15:6  et non honorificabit patrem suum, aut matrem suam: et irritum fecistis mandatum Dei propter traditionem vestram.
+      et non honorificabit patrem suum, aut matrem suam | et irritum fecistis mandatum Dei | propter traditionem vestram
+      non honorificabit=shall not honor (fut.); patrem suum=his father (acc.); matrem suam=his mother (acc.); irritum fecistis=you have made void (perf.); mandatum Dei=the commandment of God (acc.); propter traditionem=because of the tradition (acc.)
+      → And he shall not honor his father or his mother, and you have made void the commandment of God because of your tradition.
+
+15:7  Hypocritæ, bene prophetavit de vobis Isaias, dicens:
+      Hypocritæ | bene prophetavit de vobis Isaias | dicens
+      Hypocritæ=hypocrites (nom. pl. voc.); bene prophetavit=well prophesied (perf.); de vobis=concerning you; Isaias=Isaiah (nom.); dicens=saying
+      → Hypocrites! well did Isaiah prophesy of you, saying:
+
+15:8  Populus hic labiis me honorat: cor autem eorum longe est a me.
+      Populus hic labiis me honorat | cor autem eorum longe est a me
+      Populus=people (nom.); labiis me honorat=honors me with lips (abl.); cor=heart (nom.); eorum=their; longe=far (adv.); est=is; a me=from me (abl.)
+      → 'This people honor me with their lips, but their heart is far from me.
+
+15:9  Sine causa autem colunt me, docentes doctrinas et mandata hominum.
+      Sine causa autem colunt me | docentes doctrinas et mandata hominum
+      Sine causa=in vain (abl.); colunt me=they worship me (pres.); docentes=teaching (ptc.); doctrinas=doctrines (acc.); mandata=precepts (acc.); hominum=of men (gen.)
+      → In vain do they worship me, teaching as doctrines the precepts of men.'
+
+15:10 Et convocatis ad se turbis, dixit eis: Audite, et intelligite.
+      Et convocatis ad se turbis | dixit eis | Audite, et intelligite
+      convocatis=having called together (perf. ptc. abl. pl.); ad se=to himself; turbis=the crowds (abl.); dixit=he said; eis=to them; Audite=hear (impv.); intelligite=understand (impv.)
+      → And having called the crowds to him, he said to them: Hear and understand.
+
+15:11 Non quod intrat in os, coinquinat hominem: sed quod procedit ex ore, hoc coinquinat hominem.
+      Non quod intrat in os, coinquinat hominem | sed quod procedit ex ore | hoc coinquinat hominem
+      Non quod intrat=not what enters (pres. ptc. nom.); in os=into the mouth (acc.); coinquinat=defiles (pres.); hominem=man (acc.); quod procedit=what proceeds (pres. ptc.); ex ore=from the mouth (abl.); hoc=this (nom.)
+      → Not what enters into the mouth defiles a man, but what proceeds out of the mouth, this defiles a man.
+
+15:12 Tunc accedentes discipuli ejus, dixerunt ei: Scis quia pharisæi audito verbo hoc, scandalizati sunt?
+      Tunc accedentes discipuli ejus | dixerunt ei | Scis quia pharisæi audito verbo hoc, scandalizati sunt
+      accedentes=approaching (ptc.); discipuli=disciples (nom.); dixerunt=they said (perf.); Scis=do you know (pres.); pharisæi=Pharisees (nom.); audito verbo=hearing this word (abl. abs.); scandalizati sunt=they took offense (perf. pass.)
+      → Then his disciples came and said to him: Do you know that the Pharisees, hearing this word, took offense?
+
+15:13 At ille respondens ait: Omnis plantatio, quam non plantavit Pater meus cælestis, eradicabitur.
+      At ille respondens ait | Omnis plantatio, quam non plantavit Pater meus cælestis | eradicabitur
+      ille=he (nom.); respondens=answering (ptc.); ait=he said; Omnis plantatio=every plant (nom.); quam non plantavit=which my heavenly Father has not planted (perf.); cælestis=heavenly (nom.); eradicabitur=shall be rooted up (fut. pass.)
+      → But he, answering, said: Every plant which my heavenly Father has not planted shall be rooted up.
+
+15:14 Sinite illos: cæci sunt, et duces cæcorum; cæcus autem si cæco ducatum præstet, ambo in foveam cadunt.
+      Sinite illos | cæci sunt, et duces cæcorum | cæcus autem si cæco ducatum præstet | ambo in foveam cadunt
+      Sinite=let (impv.); illos=them (acc.); cæci=blind (nom. pl.); duces=guides (nom.); cæcorum=of the blind (gen.); si cæco ducatum præstet=if a blind man leads the blind (pres. subj.); ambo=both (nom.); foveam=a pit (acc.); cadunt=fall (pres.)
+      → Let them alone; they are blind guides of the blind. And if a blind man guides a blind man, both shall fall into a pit.
+
+15:15 Respondens autem Petrus dixit ei: Edissere nobis parabolam istam.
+      Respondens autem Petrus dixit ei | Edissere nobis parabolam istam
+      Respondens=answering (ptc.); dixit=he said (perf.); ei=to him; Edissere=explain (impv.); nobis=to us (dat.); parabolam=the parable (acc.); istam=this
+      → And Peter, answering, said to him: Explain this parable to us.
+
+15:16 At ille dixit: Adhuc et vos sine intellectu estis?
+      At ille dixit | Adhuc et vos sine intellectu estis
+      ille=he (nom.); dixit=he said; Adhuc=still (adv.); sine intellectu=without understanding (abl.); estis=are you
+      → And he said: Are you still without understanding?
+
+15:17 Non intelligitis quia omne quod in os intrat, in ventrem vadit, et in secessum emittitur?
+      Non intelligitis | quia omne quod in os intrat | in ventrem vadit | et in secessum emittitur
+      intelligitis=do you understand (pres.); omne quod=everything that (nom.); in os intrat=enters into the mouth (pres.); in ventrem=into the belly (acc.); vadit=goes (pres.); in secessum=into the privy (acc.); emittitur=is cast out (pres. pass.)
+      → Do you not understand that everything that enters into the mouth goes into the belly and is cast out into the privy?
+
+15:18 Quæ autem procedunt de ore, de corde exeunt, et ea coinquinant hominem:
+      Quæ autem procedunt de ore | de corde exeunt | et ea coinquinant hominem
+      Quæ=what (nom. pl. fem.); procedunt=proceed (pres.); de ore=from the mouth (abl.); de corde exeunt=come from the heart (pres.); ea=these things (acc.); coinquinant=defile (pres.); hominem=man (acc.)
+      → But the things that proceed from the mouth come from the heart, and these defile a man.
+
+15:19 de corde enim exeunt cogitationes malæ, homicidia, adulteria, fornicationes, furta, falsa testimonia, blasphemiæ:
+      de corde enim exeunt | cogitationes malæ, homicidia, adulteria, fornicationes, furta, falsa testimonia, blasphemiæ
+      corde=heart (abl.); exeunt=come out (pres.); cogitationes malæ=evil thoughts (nom. pl.); homicidia=murders (nom. pl.); adulteria=adulteries (nom. pl.); fornicationes=fornications (nom. pl.); furta=thefts (nom. pl.); testimonia=false testimonies (nom. pl.); blasphemiæ=blasphemies (nom. pl.)
+      → For from the heart proceed evil thoughts, murders, adulteries, fornications, thefts, false testimonies, blasphemies.
+
+15:20 hæc sunt, quæ coinquinant hominem. Non lotis autem manibus manducare, non coinquinat hominem.
+      hæc sunt, quæ coinquinant hominem | Non lotis autem manibus manducare | non coinquinat hominem
+      hæc sunt=these are (pres.); quæ coinquinant=which defile (pres.); Non lotis manibus=with unwashed hands (abl.); manducare=to eat; non coinquinat=does not defile (pres.)
+      → These are the things that defile a man. But to eat with unwashed hands does not defile a man.
+
+15:21 Et egressus inde Jesus secessit in partes Tyri et Sidonis.
+      Et egressus inde Jesus | secessit in partes Tyri et Sidonis
+      egressus=going out (ptc.); inde=thence; Jesus=Jesus (nom.); secessit=he withdrew (perf.); in partes=into the regions (acc.); Tyri et Sidonis=of Tyre and Sidon (gen.)
+      → And going out thence, Jesus withdrew into the regions of Tyre and Sidon.
+
+15:22 Et ecce mulier chananæa a finibus illis egressa clamavit, dicens ei: Miserere mei, Domine fili David: filia mea male a dæmonio vexatur.
+      Et ecce mulier chananæa a finibus illis egressa | clamavit, dicens ei | Miserere mei, Domine fili David | filia mea male a dæmonio vexatur
+      ecce=behold; mulier chananæa=a Canaanite woman (nom.); a finibus illis=from those borders (abl.); egressa=having come out (ptc.); clamavit=she cried out (perf.); dicens=saying; Miserere mei=have mercy on me (impv.); Domine=Lord (voc.); fili David=son of David (voc.); filia mea=my daughter (nom.); male=grievously; a dæmonio=by a demon (abl.); vexatur=is tormented (pres. pass.)
+      → And behold, a Canaanite woman, coming from those borders, cried out, saying: Have mercy on me, Lord, son of David! My daughter is grievously tormented by a demon.
+
+15:23 Qui non respondit ei verbum. Et accedentes discipuli ejus rogabant eum dicentes: Dimitte eam: quia clamat post nos.
+      Qui non respondit ei verbum | Et accedentes discipuli ejus | rogabant eum dicentes | Dimitte eam | quia clamat post nos
+      Qui=he (nom.); non respondit=did not answer (perf.); ei=to her (dat.); verbum=a word (acc.); accedentes=approaching (ptc.); discipuli=disciples (nom.); rogabant=they asked (impf.); dicentes=saying; Dimitte=send away (impv.); eam=her; clamat=she cries out (pres.); post nos=after us
+      → But he did not answer her a word. And his disciples, approaching, asked him, saying: Send her away, because she cries out after us.
+
+15:24 Ipse autem respondens ait: Non sum missus nisi ad oves, quæ perierunt domus Israël.
+      Ipse autem respondens ait | Non sum missus nisi ad oves, quæ perierunt domus Israël
+      ipse=he (nom.); respondens=answering (ptc.); ait=he said; Non sum missus=I was not sent (perf. pass.); nisi=except; ad oves=to the sheep (acc.); quæ perierunt=which have perished (perf.); domus Israël=of the house of Israel (gen.)
+      → But he, answering, said: I was not sent except to the sheep that have perished of the house of Israel.
+
+15:25 At illa venit, et adoravit eum, dicens: Domine, adjuva me.
+      At illa venit, et adoravit eum, dicens | Domine, adjuva me
+      illa=she (nom.); venit=came (perf.); adoravit=she worshipped (perf.); eum=him; dicens=saying; Domine=Lord (voc.); adjuva me=help me (impv.)
+      → But she came and worshipped him, saying: Lord, help me.
+
+15:26 Qui respondens ait: Non est bonum sumere panem filiorum, et mittere canibus.
+      Qui respondens ait | Non est bonum sumere panem filiorum | et mittere canibus
+      Qui=he (nom.); respondens=answering (ptc.); ait=he said; Non est bonum=it is not good (pres.); sumere=to take (inf.); panem=the bread (acc.); filiorum=of the children (gen.); mittere canibus=to cast to the dogs (inf.); canibus=to the dogs (dat.)
+      → And he, answering, said: It is not good to take the bread of the children and cast it to the dogs.
+
+15:27 At illa dixit: Etiam Domine: nam et catelli edunt de micis quæ cadunt de mensa dominorum suorum.
+      At illa dixit | Etiam Domine | nam et catelli edunt de micis | quæ cadunt de mensa dominorum suorum
+      illa=she (nom.); dixit=she said (perf.); Etiam=yes (adv.); Domine=Lord (voc.); nam=for; catelli=little dogs (nom. pl.); edunt=eat (pres.); de micis=of the crumbs (abl.); quæ cadunt=which fall (pres.); de mensa=from the table (abl.); dominorum suorum=of their masters (gen.)
+      → And she said: Yes, Lord, for even the little dogs eat of the crumbs that fall from the table of their masters.
+
+15:28 Tunc respondens Jesus, ait illi: O mulier, magna est fides tua: fiat tibi sicut vis. Et sanata est filia ejus ex illa hora.
+      Tunc respondens Jesus, ait illi | O mulier, magna est fides tua | fiat tibi sicut vis | Et sanata est filia ejus ex illa hora
+      Tunc=then; respondens=answering (ptc.); Jesus=Jesus (nom.); ait=he said; illi=to her (dat.); O mulier=O woman (voc.); magna=great (nom.); fides tua=your faith (nom.); fiat=let it be (impv. subj.); tibi=to you (dat.); sicut vis=as you wish (pres.); sanata est=was healed (perf. pass.); filia ejus=her daughter (nom.); ex illa hora=from that hour (abl.)
+      → Then Jesus, answering, said to her: O woman, great is your faith! Let it be done to you as you wish. And her daughter was healed from that hour.
+
+15:29 Et cum transisset inde Jesus, venit secus mare Galilææ: et ascendens in montem, sedebat ibi.
+      Et cum transisset inde Jesus | venit secus mare Galilææ | et ascendens in montem, sedebat ibi
+      cum transisset=when he had passed (plupf. subj.); inde=thence; Jesus=Jesus (nom.); venit=he came (perf.); secus mare=beside the sea (acc.); Galilææ=of Galilee (gen.); ascendens=going up (ptc.); montem=mountain (acc.); sedebat=he was sitting (impf.)
+      → And when Jesus had passed from there, he came beside the sea of Galilee, and going up on the mountain, sat there.
+
+15:30 Et accesserunt ad eum turbæ multæ, habentes secum mutos, cæcos, claudos, debiles, et alios multos: et projecerunt eos ad pedes ejus, et curavit eos,
+      Et accesserunt ad eum turbæ multæ | habentes secum mutos, cæcos, claudos, debiles, et alios multos | et projecerunt eos ad pedes ejus | et curavit eos
+      accesserunt=they came (perf.); turbæ multæ=great crowds (nom. pl.); habentes=having (ptc.); secum=with them; mutos=mute (acc.); cæcos=blind (acc.); claudos=lame (acc.); debiles=weak (acc.); projecerunt=they cast (perf.); eos=them; ad pedes ejus=at his feet (acc.); curavit=he healed (perf.)
+      → And great crowds came to him, having with them the dumb, the blind, the lame, the weak, and many others, and they cast them at his feet, and he healed them.
+
+15:31 ita ut turbæ mirarentur, videntes mutos loquentes, claudos ambulantes, cæcos videntes: et magnificabant Deum Israël.
+      ita ut turbæ mirarentur | videntes mutos loquentes, claudos ambulantes, cæcos videntes | et magnificabant Deum Israël
+      ita ut=so that (conj.); turbæ mirarentur=the crowds wondered (impf. subj.); videntes=seeing (ptc.); mutos loquentes=the dumb speaking; claudos ambulantes=the lame walking; cæcos videntes=the blind seeing; magnificabant=they glorified (impf.); Deum=God (acc.); Israël=of Israel
+      → So that the crowds wondered, seeing the dumb speaking, the lame walking, the blind seeing, and they glorified the God of Israel.
+
+15:32 Jesus autem, convocatis discipulis suis, dixit: Misereor turbæ, quia triduo jam perseverant mecum, et non habent quod manducent: et dimittere eos jejunos nolo, ne deficiant in via.
+      Jesus autem, convocatis discipulis suis, dixit | Misereor turbæ | quia triduo jam perseverant mecum | et non habent quod manducent | et dimittere eos jejunos nolo | ne deficiant in via
+      convocatis=having called together (perf. ptc. abl.); discipulis=disciples (abl.); dixit=he said; Misereor turbæ=I have compassion on the crowd (pres.); triduo=for three days (abl.); perseverant mecum=they have remained with me (pres.); habent=they have (pres.); manducent=to eat (subj.); dimittere=to send away; jejunos=fasting (acc.); nolo=I am unwilling (pres.); ne deficiant=lest they fail (pres. subj.); via=on the way (abl.)
+      → And Jesus, having called his disciples together, said: I have compassion on the crowd, because they have now been with me three days and have nothing to eat. And I am unwilling to send them away fasting, lest they fail on the way.
+
+15:33 Et dicunt ei discipuli: Unde ergo nobis in deserto panes tantos, ut saturemus turbam tantam?
+      Et dicunt ei discipuli | Unde ergo nobis in deserto panes tantos | ut saturemus turbam tantam
+      dicunt=they say (pres.); ei=to him (dat.); discipuli=disciples (nom.); Unde=whence (adv.); ergo=then; nobis=to us (dat.); in deserto=in the wilderness (abl.); panes tantos=so many loaves (acc.); ut saturemus=so that we might fill (pres. subj.); turbam tantam=so great a crowd (acc.)
+      → And the disciples say to him: Whence should we have so many loaves in the wilderness to fill so great a crowd?
+
+15:34 Et ait illis Jesus: Quot habetis panes? At illi dixerunt: Septem, et paucos pisciculos.
+      Et ait illis Jesus | Quot habetis panes | At illi dixerunt | Septem, et paucos pisciculos
+      ait=he said; illis=to them (dat.); Quot=how many; habetis=have you (pres.); panes=loaves (acc.); dixerunt=they said (perf.); Septem=seven; paucos=few (acc.); pisciculos=fish (acc.)
+      → And Jesus said to them: How many loaves do you have? And they said: Seven, and a few small fish.
+
+15:35 Et præcepit turbæ ut discumberent super terram.
+      Et præcepit turbæ | ut discumberent super terram
+      præcepit=he commanded (perf.); turbæ=to the crowd (dat.); ut discumberent=so that they might recline (impf. subj.); super terram=upon the ground (acc.)
+      → And he commanded the crowd to recline upon the ground.
+
+15:36 Et accipiens septem panes, et pisces, et gratias agens, fregit, et dedit discipulis suis, et discipuli dederunt populo.
+      Et accipiens septem panes, et pisces, et gratias agens | fregit | et dedit discipulis suis | et discipuli dederunt populo
+      accipiens=taking (ptc.); septem panes=seven loaves (acc.); pisces=fish (acc.); gratias agens=giving thanks (ptc. abl.); fregit=he broke (perf.); dedit=he gave (perf.); discipulis suis=to his disciples (dat.); populo=to the people (dat.)
+      → And taking the seven loaves and the fish, and giving thanks, he broke and gave to his disciples, and the disciples gave to the people.
+
+15:37 Et comederunt omnes, et saturati sunt. Et quod superfuit de fragmentis, tulerunt septem sportas plenas.
+      Et comederunt omnes, et saturati sunt | Et quod superfuit de fragmentis | tulerunt septem sportas plenas
+      comederunt=they ate (perf.); omnes=all (nom. pl.); saturati sunt=they were filled (perf. pass.); quod superfuit=what remained (perf.); de fragmentis=of the fragments (abl.); tulerunt=they took (perf.); septem sportas=seven baskets (acc.); plenas=full (acc. pl.)
+      → And all ate and were filled. And they took up what remained of the fragments, seven baskets full.
+
+15:38 Erant autem qui manducaverunt quatuor millia hominum, extra parvulos et mulieres.
+      Erant autem qui manducaverunt | quatuor millia hominum | extra parvulos et mulieres
+      Erant=there were (impf.); qui manducaverunt=those who ate (perf.); quatuor millia=four thousand; hominum=of men (gen.); extra=besides (prep.); parvulos=little ones (acc.); mulieres=women (acc.)
+      → Now those who ate were four thousand men, besides little ones and women.
+
+15:39 Et, dimissa turba, ascendit in naviculam: et venit in fines Magedan.
+      Et, dimissa turba, ascendit in naviculam | et venit in fines Magedan
+      dimissa turba=the crowd dismissed (abl. abs.); ascendit=he went up (perf.); naviculam=boat (acc.); venit=he came (perf.); in fines=into the regions (acc.); Magedan=of Magadan (gen.)
+      → And having sent the crowd away, he went up into the boat, and came into the regions of Magadan.

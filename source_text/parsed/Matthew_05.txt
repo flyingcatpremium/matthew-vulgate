@@ -1,0 +1,248 @@
+Evangelium secundum Matthæum — Capitulum 5 (parsed)
+
+Format per verse:
+  [ref] Latin original
+        phrase | phrase | phrase       (how the sentence breaks up)
+        word=meaning; ...              (gloss of non-obvious words)
+        → English translation
+-----------------------------------------------------------------
+
+5:1  Videns autem Jesus turbas, ascendit in montem, et cum sedisset, accesserunt ad eum discipuli ejus,
+     Videns autem Jesus turbas | ascendit in montem | et cum sedisset | accesserunt ad eum discipuli ejus
+     videns=seeing (pres. ptc.); turbas=the crowds (f. acc.); ascendit=he went up (perf.); montem=the mountain (acc.); cum sedisset=when he had sat (plup. subj.); accesserunt=they came (perf.); discipuli ejus=his disciples (nom.)
+     → But when Jesus saw the crowds, he went up into the mountain, and when he had sat down, his disciples came to him.
+
+5:2  et aperiens os suum docebat eos dicens:
+     et aperiens os suum | docebat eos | dicens
+     aperiens=opening (pres. ptc.); os=mouth (acc.); suum=his; docebat=he was teaching (imperf.); eos=them (acc.); dicens=saying (pres. ptc.)
+     → And opening his mouth, he was teaching them, saying:
+
+5:3  Beati pauperes spiritu: quoniam ipsorum est regnum cælorum.
+     Beati pauperes spiritu | quoniam ipsorum est regnum cælorum
+     beati=blessed (nom.); pauperes spiritu=the poor in spirit (nom.); quoniam=for; ipsorum=theirs (gen.); regnum cælorum=the kingdom of heaven (nom.)
+     → "Blessed are the poor in spirit: for theirs is the kingdom of heaven."
+
+5:4  Beati mites: quoniam ipsi possidebunt terram.
+     Beati mites | quoniam ipsi possidebunt terram
+     beati=blessed (nom.); mites=the meek (nom.); possidebunt=shall possess (fut.); terram=the earth (acc.)
+     → "Blessed are the meek: for they shall possess the earth."
+
+5:5  Beati qui lugent: quoniam ipsi consolabuntur.
+     Beati qui lugent | quoniam ipsi consolabuntur
+     beati=blessed (nom.); qui lugent=who mourn (pres.); consolabuntur=shall be comforted (fut. pass.)
+     → "Blessed are those who mourn: for they shall be comforted."
+
+5:6  Beati qui esuriunt et sitiunt justitiam: quoniam ipsi saturabuntur.
+     Beati qui esuriunt et sitiunt justitiam | quoniam ipsi saturabuntur
+     beati=blessed (nom.); qui esuriunt et sitiunt=who hunger and thirst; justitiam=righteousness (acc.); saturabuntur=shall be satisfied (fut. pass.)
+     → "Blessed are those who hunger and thirst for righteousness: for they shall be satisfied."
+
+5:7  Beati misericordes: quoniam ipsi misericordiam consequentur.
+     Beati misericordes | quoniam ipsi misericordiam consequentur
+     beati=blessed (nom.); misericordes=the merciful (nom.); misericordiam=mercy (acc.); consequentur=shall obtain (fut. dep.)
+     → "Blessed are the merciful: for they shall obtain mercy."
+
+5:8  Beati mundo corde: quoniam ipsi Deum videbunt.
+     Beati mundo corde | quoniam ipsi Deum videbunt
+     beati=blessed (nom.); mundo=pure (abl.); corde=in heart (abl.); videbunt=shall see (fut.); deum=God (acc.)
+     → "Blessed are the pure of heart: for they shall see God."
+
+5:9  Beati pacifici: quoniam filii Dei vocabuntur.
+     Beati pacifici | quoniam filii Dei vocabuntur
+     beati=blessed (nom.); pacifici=the peacemakers (nom.); filii Dei=sons of God (nom.); vocabuntur=shall be called (fut. pass.)
+     → "Blessed are the peacemakers: for they shall be called the children of God."
+
+5:10 Beati qui persecutionem patiuntur propter justitiam: quoniam ipsorum est regnum cælorum.
+     Beati qui persecutionem patiuntur propter justitiam | quoniam ipsorum est regnum cælorum
+     beati=blessed (nom.); qui persecutionem patiuntur=who suffer persecution (pres.); propter justitiam=for the sake of righteousness (acc.); ipsorum=theirs (gen.); regnum cælorum=the kingdom of heaven (nom.)
+     → "Blessed are those who suffer persecution for the sake of righteousness: for theirs is the kingdom of heaven."
+
+5:11 Beati estis cum maledixerint vobis, et persecuti vos fuerint, et dixerint omne malum adversum vos mentientes, propter me:
+     Beati estis | cum maledixerint vobis | et persecuti vos fuerint | et dixerint omne malum adversum vos mentientes | propter me
+     beati estis=blessed are you (2nd p.); cum maledixerint=when they shall have cursed (fut. perf. subj.); vobis=you (dat.); persecuti vos fuerint=shall have persecuted you (fut. perf. subj.); dixerint=shall have said (fut. perf. subj.); omne malum=all evil (acc.); adversum vos=against you (acc.); mentientes=lying (pres. ptc.); propter me=for my sake (acc.)
+     → "Blessed are you when they shall have cursed you, and persecuted you, and spoken all evil against you, lying, for my sake."
+
+5:12 gaudete, et exsultate, quoniam merces vestra copiosa est in cælis. Sic enim persecuti sunt prophetas, qui fuerunt ante vos.
+     gaudete, et exsultate | quoniam merces vestra copiosa est in cælis | Sic enim persecuti sunt prophetas | qui fuerunt ante vos
+     gaudete=rejoice (imp.); exsultate=be exceeding glad (imp.); merces=the reward (nom.); vestra copiosa=your abundant (nom.); cælis=in the heavens (abl.); sic=thus; persecuti sunt=they persecuted (perf.); prophetas=the prophets (acc.); qui fuerunt=who were; ante vos=before you (acc.)
+     → "Rejoice and be exceeding glad, for your reward is abundant in the heavens; for thus they persecuted the prophets who were before you."
+
+5:13 Vos estis sal terræ. Quod si sal evanuerit, in quo salietur? ad nihilum valet ultra, nisi ut mittatur foras, et conculcetur ab hominibus.
+     Vos estis sal terræ | Quod si sal evanuerit, in quo salietur? | ad nihilum valet ultra | nisi ut mittatur foras, et conculcetur ab hominibus
+     vos estis=you are; sal=salt (nom.); terræ=of the earth (gen.); quod si=but if; evanuerit=shall have lost its power (fut. perf. subj.); in quo salietur=with what shall it be salted (fut. pass.); ad nihilum valet=is good for nothing (pres.); ultra=further; mittatur=it is cast (pres. subj. pass.); foras=outside (adv.); conculcetur=is trodden under foot (pres. subj. pass.); ab hominibus=by men (abl.)
+     → "You are the salt of the earth; but if the salt shall have lost its power, with what shall it be salted? It is good for nothing further, except to be cast outside and trodden under foot by men."
+
+5:14 Vos estis lux mundi. Non potest civitas abscondi supra montem posita,
+     Vos estis lux mundi | Non potest civitas abscondi | supra montem posita
+     vos estis=you are; lux=the light (nom.); mundi=of the world (gen.); non potest=cannot (pres.); civitas=a city (nom.); abscondi=to be hidden (inf. pass.); supra montem=on a mountain (acc.); posita=placed (perf. ptc. f. nom.)
+     → "You are the light of the world; a city cannot be hidden when it is placed on a mountain."
+
+5:15 neque accendunt lucernam, et ponunt eam sub modio, sed super candelabrum, ut luceat omnibus qui in domo sunt.
+     neque accendunt lucernam | et ponunt eam sub modio | sed super candelabrum | ut luceat omnibus qui in domo sunt
+     neque accendunt=nor do they light (pres.); lucernam=a lamp (f. acc.); ponunt=do they put (pres.); eam=it (f. acc.); sub modio=under a bushel (abl.); super candelabrum=on a lampstand (acc.); luceat=might shine (pres. subj.); omnibus=all (dat.); qui in domo=who are in the house (pres. abl.)
+     → "Nor do they light a lamp and put it under a bushel, but on a lampstand, that it might shine to all who are in the house."
+
+5:16 Sic luceat lux vestra coram hominibus: ut videant opera vestra bona, et glorificent Patrem vestrum, qui in cælis est.
+     Sic luceat lux vestra coram hominibus | ut videant opera vestra bona | et glorificent Patrem vestrum, qui in cælis est
+     sic luceat=thus let shine (pres. subj.); lux vestra=your light (nom.); coram hominibus=before men (abl.); ut videant=that they may see (pres. subj.); opera vestra bona=your good works (acc.); glorificent=may glorify (pres. subj.); patrem vestrum=your Father (acc.); qui in cælis est=who is in heaven (pres. abl.)
+     → "Thus let your light shine before men, that they may see your good works and glorify your Father who is in heaven."
+
+5:17 Nolite putare quoniam veni solvere legem aut prophetas: non veni solvere, sed adimplere.
+     Nolite putare | quoniam veni solvere legem aut prophetas | non veni solvere | sed adimplere
+     nolite putare=do not think (imp.); quoniam=that; veni=I have come (perf.); solvere=to destroy (inf.); legem=the law (acc.); prophetas=the prophets (acc.); adimplere=to fulfill (inf.)
+     → "Do not think that I have come to destroy the law or the prophets; I have not come to destroy, but to fulfill."
+
+5:18 Amen quippe dico vobis, donec transeat cælum et terra, jota unum aut unus apex non præteribit a lege, donec omnia fiant.
+     Amen quippe dico vobis | donec transeat cælum et terra | jota unum aut unus apex non præteribit a lege | donec omnia fiant
+     amen quippe=amen indeed; dico=I say; vobis=to you (dat.); donec transeat=until shall have passed (pres. subj.); cælum et terra=heaven and earth (nom.); jota=a jot (nom.); apex=a tittle/stroke (nom.); præteribit=shall not pass away (fut.); lege=from the law (abl.); donec omnia fiant=until all things come to pass (pres. subj.)
+     → "Amen indeed I say to you, until heaven and earth shall pass, not one jot or one tittle shall pass from the law until all things come to pass."
+
+5:19 Qui ergo solverit unum de mandatis istis minimis, et docuerit sic homines, minimus vocabitur in regno cælorum: qui autem fecerit et docuerit, hic magnus vocabitur in regno cælorum.
+     Qui ergo solverit unum de mandatis istis minimis | et docuerit sic homines | minimus vocabitur in regno cælorum | qui autem fecerit et docuerit | hic magnus vocabitur in regno cælorum
+     qui solverit=whoever shall break (fut. perf. subj.); unum de mandatis istis minimis=one of these least commandments (acc.); docuerit=shall teach (fut. perf. subj.); sic=thus; homines=men (acc.); minimus=the least (nom.); vocabitur=shall be called (fut. pass.); fecerit=shall have done (fut. perf. subj.); hic=he (nom.); magnus=great (nom.)
+     → "Whoever therefore shall break one of these least commandments and shall teach men so, shall be called the least in the kingdom of heaven; but whoever shall do and teach them, he shall be called great in the kingdom of heaven."
+
+5:20 Dico enim vobis, quia nisi abundaverit justitia vestra plus quam scribarum et pharisæorum, non intrabitis in regnum cælorum.
+     Dico enim vobis | quia nisi abundaverit justitia vestra plus quam scribarum et pharisæorum | non intrabitis in regnum cælorum
+     dico enim=for I say; vobis=to you; quia nisi abundaverit=that unless your righteousness shall have abounded (fut. perf. subj.); justitia vestra=your righteousness (nom.); plus quam=more than (acc.); scribarum et pharisæorum=of the scribes and Pharisees (gen.); intrabitis=you shall enter (fut.); regnum cælorum=the kingdom of heaven (acc.)
+     → "For I say to you, that unless your righteousness shall have abounded more than that of the scribes and Pharisees, you shall not enter the kingdom of heaven."
+
+5:21 Audistis quia dictum est antiquis: Non occides: qui autem occiderit, reus erit judicio.
+     Audistis quia dictum est antiquis | Non occides | qui autem occiderit, reus erit judicio
+     audistis=you have heard (perf.); quia dictum est=that it was said; antiquis=to the ancients (dat.); non occides=you shall not kill (fut.); qui occiderit=whoever shall have killed (fut. perf. subj.); reus erit=shall be liable (fut.); judicio=to judgment (dat.)
+     → "You have heard that it was said to the ancients: 'You shall not kill'; but whoever shall have killed shall be liable to judgment."
+
+5:22 Ego autem dico vobis: quia omnis qui irascitur fratri suo, reus erit judicio. Qui autem dixerit fratri suo, raca: reus erit concilio. Qui autem dixerit, fatue: reus erit gehennæ ignis.
+     Ego autem dico vobis | quia omnis qui irascitur fratri suo | reus erit judicio | Qui autem dixerit fratri suo, raca | reus erit concilio | Qui autem dixerit, fatue | reus erit gehennæ ignis
+     ego autem dico=but I say; vobis=to you; qui irascitur=whoever is angry (pres. dep.); fratri suo=to his brother (dat.); reux erit=shall be liable (fut.); dixerit=shall have said (fut. perf. subj.); raca=raca (nonsense insult); concilio=to the council (dat.); fatue=fool (voc.); gehennæ ignis=the hell of fire (dat.)
+     → "But I say to you, that whoever is angry with his brother shall be liable to judgment; whoever shall have said 'Raca' to his brother shall be liable to the council; and whoever shall have said 'Fool' shall be liable to the hell of fire."
+
+5:23 Si ergo offers munus tuum ad altare, et ibi recordatus fueris quia frater tuus habet aliquid adversum te:
+     Si ergo offers munus tuum ad altare | et ibi recordatus fueris | quia frater tuus habet aliquid adversum te
+     si offers=if you offer (pres.); munus=a gift (acc.); tuum=your; altare=the altar (acc.); recordatus fueris=shall have remembered (fut. perf. subj. dep.); ibi=there; quia frater tuus=that your brother; habet aliquid=has something; adversum te=against you (acc.)
+     → "If therefore you offer your gift at the altar, and there shall remember that your brother has something against you:
+
+5:24 relinque ibi munus tuum ante altare, et vade prius reconciliari fratri tuo: et tunc veniens offeres munus tuum.
+     relinque ibi munus tuum ante altare | et vade prius reconciliari fratri tuo | et tunc veniens offeres munus tuum
+     relinque=leave (imp.); ibi=there; munus tuum=your gift (acc.); ante altare=before the altar (acc.); vade=go (imp.); prius=first (adv.); reconciliari=to be reconciled (inf. pass. dep.); fratri tuo=to your brother (dat.); veniens offeres=coming you shall offer (pres. ptc. + fut.)
+     → Leave your gift there before the altar, and go first to be reconciled to your brother; and then coming you shall offer your gift."
+
+5:25 Esto consentiens adversario tuo cito dum es in via cum eo: ne forte tradat te adversarius judici, et judex tradat te ministro: et in carcerem mittaris.
+     Esto consentiens adversario tuo cito | dum es in via cum eo | ne forte tradat te adversarius judici | et judex tradat te ministro | et in carcerem mittaris
+     esto consentiens=be agreeing/pleasing (imp.); adversario tuo=to your adversary (dat.); cito=quickly (adv.); dum es in via=while you are on the way (pres. abl.); cum eo=with him; ne forte tradat=lest he deliver (neg. subj.); adversarius=the adversary (nom.); judici=to the judge (dat.); judex=the judge (nom.); ministro=to the officer (dat.); mittaris=you be cast (pres. subj. pass.)
+     → "Be pleasing to your adversary quickly while you are on the way with him, lest the adversary deliver you to the judge, and the judge to the officer, and you be cast into prison."
+
+5:26 Amen dico tibi, non exies inde, donec reddas novissimum quadrantem.
+     Amen dico tibi | non exies inde | donec reddas novissimum quadrantem
+     amen dico=amen I say; tibi=to you; non exies=you shall not come out (fut.); inde=from there; donec reddas=until you pay (pres. subj.); novissimum quadrantem=the last penny/farthing (acc.)
+     → "Amen I say to you, you shall not come out until you pay the last penny."
+
+5:27 Audistis quia dictum est antiquis: Non mœchaberis.
+     Audistis quia dictum est antiquis | Non mœchaberis
+     audistis=you have heard; quia dictum est=that it was said; antiquis=to the ancients (dat.); non mœchaberis=you shall not commit adultery (fut.)
+     → "You have heard that it was said to the ancients: 'You shall not commit adultery.'"
+
+5:28 Ego autem dico vobis: quia omnis qui viderit mulierem ad concupiscendum eam, jam mœchatus est eam in corde suo.
+     Ego autem dico vobis | quia omnis qui viderit mulierem | ad concupiscendum eam | jam mœchatus est eam in corde suo
+     ego autem dico=but I say; qui viderit=whoever sees (fut. perf. subj.); mulierem=a woman (acc.); ad concupiscendum=for the purpose of lusting after (gerund); mœchatus est=has committed adultery; corde suo=in his heart (abl.)
+     → "But I say to you, that whoever sees a woman to lust after her has already committed adultery with her in his heart."
+
+5:29 Quod si oculus tuus dexter scandalizat te, erue eum, et projice abs te: expedit enim tibi ut pereat unum membrorum tuorum, quam totum corpus tuum mittatur in gehennam.
+     Quod si oculus tuus dexter scandalizat te | erue eum, et projice abs te | expedit enim tibi | ut pereat unum membrorum tuorum | quam totum corpus tuum mittatur in gehennam
+     quod si=and if; oculus tuus dexter=your right eye (nom.); scandalizat=causes you to stumble (pres.); erue=tear it out (imp.); projice abs te=cast it from you (imp.); expedit=it is expedient (pres.); tibi=to you; pereat=perish (pres. subj.); unum membrorum=one of your members (nom.); quam=rather than; mittatur=be cast (pres. subj. pass.); gehennam=hell (acc.)
+     → "And if your right eye causes you to stumble, tear it out and cast it from you; for it is expedient for you that one of your members perish rather than your whole body be cast into hell."
+
+5:30 Et si dextra manus tua scandalizat te, abscide eam, et projice abs te: expedit enim tibi ut pereat unum membrorum tuorum, quam totum corpus tuum eat in gehennam.
+     Et si dextra manus tua scandalizat te | abscide eam, et projice abs te | expedit enim tibi | ut pereat unum membrorum tuorum | quam totum corpus tuum eat in gehennam
+     si dextra manus tua=your right hand (nom.); scandalizat=causes to stumble (pres.); abscide=cut it off (imp.); eam=it (f. acc.); expedit=it is expedient; pereat=perish (pres. subj.); unum membrorum=one of your members (nom.); eat=go (pres. subj.)
+     → "And if your right hand causes you to stumble, cut it off and cast it from you; for it is expedient for you that one of your members perish rather than your whole body go into hell."
+
+5:31 Dictum est autem: Quicumque dimiserit uxorem suam, det ei libellum repudii.
+     Dictum est autem | Quicumque dimiserit uxorem suam | det ei libellum repudii
+     dictum est=it was said; quicumque dimiserit=whoever divorces (fut. perf. subj.); uxorem suam=his wife (acc.); det ei=let him give her (pres. subj.); libellum repudii=a certificate of divorce (acc.)
+     → "Moreover it was said: 'Whoever divorces his wife, let him give her a certificate of divorce.'"
+
+5:32 Ego autem dico vobis: quia omnis qui dimiserit uxorem suam, excepta fornicationis causa, facit eam mœchari: et qui dimissam duxerit, adulterat.
+     Ego autem dico vobis | quia omnis qui dimiserit uxorem suam | excepta fornicationis causa | facit eam mœchari | et qui dimissam duxerit | adulterat
+     ego autem dico=but I say; qui dimiserit=whoever divorces (fut. perf. subj.); uxorem suam=his wife (acc.); excepta fornicationis causa=except for the cause of fornication (abl.); facit eam mœchari=he makes her commit adultery (pres.); qui dimissam duxerit=whoever marries (fut. perf. subj.); dimissam=a divorced woman (f. acc.); adulterat=commits adultery (pres.)
+     → "But I say to you, that whoever divorces his wife, except for the cause of fornication, makes her commit adultery; and whoever marries a divorced woman commits adultery."
+
+5:33 Iterum audistis quia dictum est antiquis: Non perjurabis: reddes autem Domino juramenta tua.
+     Iterum audistis quia dictum est antiquis | Non perjurabis | reddes autem Domino juramenta tua
+     iterum audistis=again you have heard; quia dictum est=that it was said; antiquis=to the ancients (dat.); non perjurabis=you shall not swear falsely (fut.); reddes=you shall pay (fut.); domino=to the Lord (dat.); juramenta tua=your oaths (acc.)
+     → "Again you have heard that it was said to the ancients: 'You shall not swear falsely; but you shall pay your oaths to the Lord.'"
+
+5:34 Ego autem dico vobis, non jurare omnino, neque per cælum, quia thronus Dei est:
+     Ego autem dico vobis | non jurare omnino | neque per cælum | quia thronus Dei est
+     ego autem dico=but I say; non jurare omnino=do not swear at all (imp.); neque per=nor by (acc.); cælum=heaven (acc.); thronus Dei=the throne of God (nom.)
+     → "But I say to you, do not swear at all: neither by heaven, for it is the throne of God:
+
+5:35 neque per terram, quia scabellum est pedum ejus: neque per Jerosolymam, quia civitas est magni regis:
+     neque per terram | quia scabellum est pedum ejus | neque per Jerosolymam | quia civitas est magni regis
+     neque per=nor by (acc.); terram=the earth (acc.); scabellum=the footstool (nom.); pedum ejus=of his feet (gen.); jerosolymam=Jerusalem (acc.); magni regis=of the great king (gen.)
+     → "Nor by the earth, for it is the footstool of his feet; nor by Jerusalem, for it is the city of the great king:
+
+5:36 neque per caput tuum juraveris, quia non potes unum capillum album facere, aut nigrum.
+     neque per caput tuum juraveris | quia non potes | unum capillum album facere, aut nigrum
+     neque per caput=nor by your head; juraveris=you shall swear (fut.); quia non potes=for you cannot; unum capillum=one hair (m. acc.); album=white (m. acc.); facere=to make (inf.); aut nigrum=or black (m. acc.)
+     → "Nor shall you swear by your head, for you cannot make one hair white or black."
+
+5:37 Sit autem sermo vester, est, est: non, non: quod autem his abundantius est, a malo est.
+     Sit autem sermo vester | est, est | non, non | quod autem his abundantius est | a malo est
+     sit autem=let be (pres. subj.); sermo vester=your word (nom.); est, est=yes, yes; non, non=no, no; quod abundantius est=what is in excess; malo=from evil (abl.)
+     → "But let your word be 'Yes, yes'; 'No, no'; and what is in excess of this comes from evil."
+
+5:38 Audistis quia dictum est: Oculum pro oculo, et dentem pro dente.
+     Audistis quia dictum est | Oculum pro oculo, et dentem pro dente
+     audistis=you have heard; quia dictum est=that it was said; oculum pro oculo=an eye for an eye (acc.); dentem pro dente=a tooth for a tooth (acc.)
+     → "You have heard that it was said: 'An eye for an eye, and a tooth for a tooth.'"
+
+5:39 Ego autem dico vobis, non resistere malo: sed si quis te percusserit in dexteram maxillam tuam, præbe illi et alteram:
+     Ego autem dico vobis | non resistere malo | sed si quis te percusserit | in dexteram maxillam tuam | præbe illi et alteram
+     ego autem dico=but I say; non resistere=do not resist (inf.); malo=evil/an evil person (dat.); si quis te percusserit=if someone strikes you (fut. perf. subj.); dexteram maxillam=your right cheek (acc.); præbe=offer (imp.); illi=to him (dat.); alteram=the other (f. acc.)
+     → "But I say to you, do not resist an evil person; but if someone strikes you on your right cheek, offer him the other as well:
+
+5:40 et ei, qui vult tecum judicio contendere, et tunicam tuam tollere, dimitte ei et pallium:
+     et ei, qui vult tecum judicio contendere | et tunicam tuam tollere | dimitte ei et pallium
+     ei=to him (dat.); qui vult=who wishes; tecum judicio contendere=to contend with you in judgment; tunicam=your tunic/shirt (acc.); tollere=to take (inf.); dimitte=let go (imp.); pallium=your cloak/mantle (acc.)
+     → "And to him who wishes to contend with you in judgment and take your tunic, let go also your cloak:
+
+5:41 et quicumque te angariaverit mille passus, vade cum illo et alia duo.
+     et quicumque te angariaverit mille passus | vade cum illo | et alia duo
+     quicumque te angariaverit=whoever compels you (fut. perf. subj.); mille passus=a thousand paces (m. acc.); vade cum illo=go with him (imp.); alia duo=another two (n. acc.)
+     → "And whoever shall compel you to go one thousand paces, go with him two more."
+
+5:42 Qui petit a te, da ei: et volenti mutuari a te, ne avertaris.
+     Qui petit a te | da ei | et volenti mutuari a te | ne avertaris
+     qui petit=he who asks (pres.); da ei=give to him (imp.); volenti mutuari=to him who wishes to borrow (pres. ptc. dat.); ne avertaris=do not turn away (imp. pass. dep.)
+     → "He who asks you, give to him; and do not turn away from him who wishes to borrow from you."
+
+5:43 Audistis quia dictum est: Diliges proximum tuum, et odio habebis inimicum tuum.
+     Audistis quia dictum est | Diliges proximum tuum | et odio habebis inimicum tuum
+     audistis=you have heard; quia dictum est=that it was said; diliges=you shall love (fut.); proximum tuum=your neighbor (acc.); odio habebis=you shall hate (fut.); inimicum tuum=your enemy (acc.)
+     → "You have heard that it was said: 'You shall love your neighbor and hate your enemy.'"
+
+5:44 Ego autem dico vobis: diligite inimicos vestros, benefacite his qui oderunt vos, et orate pro persequentibus et calumniantibus vos:
+     Ego autem dico vobis | diligite inimicos vestros | benefacite his qui oderunt vos | et orate pro persequentibus et calumniantibus vos
+     ego autem dico=but I say; diligite=love ye (imp.); inimicos vestros=your enemies (m. acc.); benefacite=do good (imp.); his=to those (dat.); qui oderunt=who hate (perf.); orate=pray ye (imp.); persequentibus et calumniantibus=persecuting and reviling (pres. ptc. abl.)
+     → "But I say to you: love your enemies, do good to those who hate you, and pray for those who persecute and revile you:
+
+5:45 ut sitis filii Patris vestri, qui in cælis est: qui solem suum oriri facit super bonos et malos: et pluit super justos et injustos.
+     ut sitis filii Patris vestri | qui in cælis est | qui solem suum oriri facit | super bonos et malos | et pluit super justos et injustos
+     ut sitis=that you may be (pres. subj.); filii patris vestri=sons of your Father (nom.); qui in cælis=who is in heaven; solem suum oriri facit=he causes his sun to rise (pres. + inf.); super bonos et malos=on the good and bad (acc.); pluit=he causes rain (pres.); super justos et injustos=on the just and unjust (acc.)
+     → "That you may be sons of your Father who is in heaven; who causes his sun to rise on the good and bad, and causes rain to fall on the just and the unjust."
+
+5:46 Si enim diligitis eos qui vos diligunt, quam mercedem habebitis? nonne et publicani hoc faciunt?
+     Si enim diligitis eos qui vos diligunt | quam mercedem habebitis? | nonne et publicani hoc faciunt?
+     si diligitis=if you love (pres.); eos qui vos diligunt=those who love you; quam mercedem=what reward (acc.); habebitis=shall you have (fut.); nonne=do not (expecting yes); publicani=tax collectors (nom.); hoc faciunt=do this (pres.)
+     → "For if you love those who love you, what reward shall you have? Do not the tax collectors also do this?"
+
+5:47 Et si salutaveritis fratres vestros tantum, quid amplius facitis? nonne et ethnici hoc faciunt?
+     Et si salutaveritis fratres vestros tantum | quid amplius facitis? | nonne et ethnici hoc faciunt?
+     si salutaveritis=if you greet (fut. perf. subj.); fratres vestros=your brothers (m. acc.); tantum=only (adv.); quid amplius=what more; facitis=do you do (pres.); ethnici=the gentiles (nom.); hoc faciunt=do this (pres.)
+     → "And if you greet your brothers only, what more do you do? Do not the gentiles also do this?"
+
+5:48 Estote ergo vos perfecti, sicut et Pater vester cælestis perfectus est.
+     Estote ergo vos perfecti | sicut et Pater vester cælestis perfectus est
+     estote=be ye (imp.); ergo=therefore (adv.); vos perfecti=you perfect (nom.); sicut=as/just as; pater vester cælestis=your heavenly Father (nom.); perfectus est=is perfect (pres.)
+     → "Therefore be you perfect, just as your heavenly Father is perfect."

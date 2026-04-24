@@ -1,0 +1,203 @@
+Evangelium secundum Matthæum — Capitulum 23 (parsed)
+
+Format per verse:
+  [ref] Latin original
+        phrase | phrase | phrase       (how the sentence breaks up)
+        word=meaning; ...              (gloss of non-obvious words)
+        → English translation
+-----------------------------------------------------------------
+
+23:1 Tunc Jesus locutus est ad turbas, et ad discipulos suos,
+     Tunc Jesus locutus est | ad turbas | et ad discipulos suos
+     tunc=then; locutus est=he spoke; ad turbas=to the crowds (acc.); discipulos=disciples (acc.); suos=his
+     → Then Jesus spoke to the multitudes and to his disciples,
+
+23:2 dicens: Super cathedram Moysi sederunt scribæ et pharisæi.
+     dicens | Super cathedram Moysi sederunt scribæ et pharisæi
+     dicens=saying (ptc.); super=upon (acc.); cathedram=the seat (acc.); moysi=of Moses (gen.); sederunt=have sat; scribæ=scribes (nom.); pharisæi=Pharisees (nom.)
+     → Saying: The scribes and Pharisees have sat down upon the seat of Moses.
+
+23:3 Omnia ergo quæcumque dixerint vobis, servate, et facite: secundum opera vero eorum nolite facere: dicunt enim, et non faciunt.
+     Omnia ergo quæcumque dixerint vobis | servate, et facite | secundum opera vero eorum nolite facere | dicunt enim, et non faciunt
+     omnia=all things (acc.); ergo=therefore; quæcumque=whatever (acc.); dixerint=they shall say (subj.); vobis=to you; servate=observe (imperative); facite=do (imperative); secundum=according to (acc.); opera=deeds (acc.); eorum=their; nolite=do not (imperative); dicunt=they say; enim=for; non faciunt=they do not do
+     → All things, therefore, whatsoever they shall say to you, observe and do: but according to their works do not, for they say and do not.
+
+23:4 Alligant enim onera gravia, et importabilia, et imponunt in humeros hominum: digito autem suo nolunt ea movere.
+     Alligant enim onera gravia, et importabilia | et imponunt in humeros hominum | digito autem suo nolunt ea movere
+     alligant=they bind (pres.); enim=for; onera=burdens (acc.); gravia=heavy (acc.); importabilia=intolerable (acc.); imponunt=they place (pres.); humeros=shoulders (acc.); hominum=of men (gen.); digito=with a finger (abl.); suo=his; nolunt=they are unwilling; movere=to move (inf.)
+     → For they bind heavy and insupportable burdens, and lay them on men's shoulders: but with a finger they will not move them.
+
+23:5 Omnia vero opera sua faciunt ut videantur ab hominibus: dilatant enim phylacteria sua, et magnificant fimbrias.
+     Omnia vero opera sua faciunt | ut videantur ab hominibus | dilatant enim phylacteria sua | et magnificant fimbrias
+     omnia=all (acc.); vero=moreover; opera=works (acc.); sua=their; faciunt=they do; ut videantur=so that they might be seen (subj.); hominibus=by men (abl.); dilatant=they enlarge (pres.); phylacteria=phylacteries (acc.); magnificant=they make great (pres.); fimbrias=fringes (acc.)
+     → But all their works they do for to be seen of men: for they make broad their phylacteries, and enlarge their fringes.
+
+23:6 Amant autem primos recubitus in cœnis, et primas cathedras in synagogis,
+     Amant autem primos recubitus in cœnis | et primas cathedras in synagogis
+     amant=they love (pres.); autem=and; primos=the first (acc.); recubitus=places of reclining (acc.); cœnis=at dinners (abl.); primas=the first (acc.); cathedras=seats (acc.); synagogis=in synagogues (abl.)
+     → And they love the first places at feasts, and the chief seats in the synagogues,
+
+23:7 et salutationes in foro, et vocari ab hominibus Rabbi.
+     et salutationes in foro | et vocari ab hominibus Rabbi
+     salutationes=greetings (acc.); foro=in the forum/marketplace (abl.); vocari=to be called (pass. inf.); hominibus=by men (abl.); rabbi=Rabbi (voc.)
+     → And salutations in the marketplace, and to be called by men, Rabbi.
+
+23:8 Vos autem nolite vocari Rabbi: unus est enim magister vester, omnes autem vos fratres estis.
+     Vos autem nolite vocari Rabbi | unus est enim magister vester | omnes autem vos fratres estis
+     vos=you; autem=but; nolite vocari=do not be called (imperative); rabbi=Rabbi (voc.); unus est=one is; enim=for; magister=master (nom.); vester=your; omnes=all (nom.); fratres=brothers (nom.)
+     → But be not you called Rabbi: for one is your master, and all you are brethren.
+
+23:9 Et patrem nolite vocare vobis super terram: unus est enim pater vester qui in cælis est.
+     Et patrem nolite vocare vobis super terram | unus est enim pater vester | qui in cælis est
+     patrem=father (acc.); nolite vocare=do not call (imperative); vobis=on yourselves; super terram=on earth (acc.); unus est=one is; enim=for; pater=father (nom.); vester=your; qui=who; cælis=in the heavens (abl.)
+     → And call none your father upon earth: for one is your father, who is in heaven.
+
+23:10 Nec vocemini magistri: quia magister vester unus est, Christus.
+     Nec vocemini magistri | quia magister vester unus est | Christus
+     nec=nor; vocemini=be called (imperative); magistri=masters (nom.); quia=for; magister=master (nom.); vester=your; unus est=is one; christus=Christ (nom.)
+     → Neither be ye called masters: for one is your master, Christ.
+
+23:11 Qui major est vestrum, erit minister vester.
+     Qui major est vestrum | erit minister vester
+     qui=he who (nom.); major=greatest (nom.); vestrum=of you (gen.); erit=shall be (fut.); minister=servant (nom.); vester=your
+     → He that is the greatest among you shall be your servant.
+
+23:12 Qui autem se exaltaverit, humiliabitur: et qui se humiliaverit, exaltabitur.
+     Qui autem se exaltaverit | humiliabitur | et qui se humiliaverit | exaltabitur
+     qui=he who (nom.); autem=and; se exaltaverit=shall have exalted himself (perf. subj.); humiliabitur=shall be humbled (fut. pass.); humiliaverit=shall have humbled himself; exaltabitur=shall be exalted (fut. pass.)
+     → And whosoever shall exalt himself, shall be humbled: and he that shall humble himself, shall be exalted.
+
+23:13 Væ autem vobis scribæ et pharisæi hypocritæ, quia clauditis regnum cælorum ante homines! vos enim non intratis, nec introëuntes sinitis intrare.
+     Væ autem vobis scribæ et pharisæi hypocritæ | quia clauditis regnum cælorum ante homines | vos enim non intratis | nec introëuntes sinitis intrare
+     væ=woe (nom.); vobis=to you (dat.); scribæ et pharisæi=scribes and Pharisees (nom.); hypocritæ=hypocrites (nom.); clauditis=you shut (pres.); regnum=kingdom (acc.); cælorum=of heaven (gen.); ante=before (acc.); homines=men (acc.); intratis=you enter; introëuntes=those entering (acc. ptc.); sinitis=you allow; intrare=to enter (inf.)
+     → But woe to you, scribes and Pharisees, hypocrites, because you shut up the kingdom of heaven before men: for you yourselves do not enter, nor do you allow those who are entering to go in.
+
+23:14 Væ vobis scribæ et pharisæi hypocritæ, quia comeditis domos viduarum, orationes longas orantes! propter hoc amplius accipietis judicium.
+     Væ vobis scribæ et pharisæi hypocritæ | quia comeditis domos viduarum | orationes longas orantes | propter hoc amplius accipietis judicium
+     væ=woe (nom.); vobis=to you (dat.); scribæ et pharisæi=scribes and Pharisees (nom.); hypocritæ=hypocrites (nom.); comeditis=you devour (pres.); domos=houses (acc.); viduarum=of widows (gen.); orationes=prayers (acc.); longas=long (acc.); orantes=praying (nom. ptc.); propter hoc=for this reason; amplius=more; accipietis=you shall receive (fut.); judicium=judgment (acc.)
+     → Woe to you, scribes and Pharisees, hypocrites, because you devour the houses of widows, praying long prayers: for this you shall receive the greater judgment.
+
+23:15 Væ vobis scribæ et pharisæi hypocritæ, quia circuitis mare, et aridam, ut faciatis unum proselytum, et cum fuerit factus, facitis eum filium gehennæ duplo quam vos.
+     Væ vobis scribæ et pharisæi hypocritæ | quia circuitis mare, et aridam | ut faciatis unum proselytum | et cum fuerit factus | facitis eum filium gehennæ duplo quam vos
+     væ=woe (nom.); vobis=to you (dat.); scribæ et pharisæi=scribes and Pharisees (nom.); hypocritæ=hypocrites (nom.); circuitis=you travel around (pres.); mare=the sea (acc.); aridam=the dry land (acc.); ut faciatis=so that you might make (subj.); unum proselytum=one proselyte (acc.); cum fuerit factus=when he has been made (perf. subj. pass.); facitis=you make (pres.); eum=him (acc.); filium=a son (acc.); gehennæ=of Gehenna (gen.); duplo=doubly (adv.); quam vos=than you
+     → Woe to you, scribes and Pharisees, hypocrites, because you compass sea and land to make one proselyte, and when he is made, you make him a child of Gehenna twofold more than yourselves.
+
+23:16 Væ vobis duces cæci, qui dicitis: Quicumque juraverit per templum, nihil est: qui autem juraverit in auro templi, debet.
+     Væ vobis duces cæci | qui dicitis | Quicumque juraverit per templum | nihil est | qui autem juraverit in auro templi | debet
+     væ=woe (nom.); vobis=to you (dat.); duces=leaders (nom.); cæci=blind (nom.); dicitis=you say (pres.); quicumque juraverit=whoever swears (subj.); per templum=by the temple (acc.); nihil est=is nothing; in auro=in the gold (abl.); templi=of the temple (gen.); debet=he is bound/owes (pres.)
+     → Woe to you, blind guides, who say: Whosoever shall swear by the temple, it is nothing; but he that shall swear by the gold of the temple, is a debtor.
+
+23:17 Stulti et cæci: quid enim majus est? aurum, an templum, quod sanctificat aurum?
+     Stulti et cæci | quid enim majus est | aurum, an templum | quod sanctificat aurum
+     stulti=foolish (nom.); cæci=blind (nom.); quid=what; enim=for; majus=greater; aurum=gold (nom.); an=or; templum=the temple (nom.); quod=which (nom.); sanctificat=makes holy (pres.); aurum=the gold (acc.)
+     → Foolish and blind: for which is greater, the gold, or the temple that sanctifies the gold?
+
+23:18 Et quicumque juraverit in altari, nihil est: quicumque autem juraverit in dono, quod est super illud, debet.
+     Et quicumque juraverit in altari | nihil est | quicumque autem juraverit in dono | quod est super illud | debet
+     quicumque juraverit=whoever swears (subj.); altari=at the altar (abl.); nihil est=is nothing; in dono=in the gift (abl.); quod=which (nom.); est=is; super illud=upon it (acc.); debet=is bound/owes
+     → And whosoever shall swear by the altar, it is nothing; but he that shall swear by the gift that is upon it, is a debtor.
+
+23:19 Cæci: quid enim majus est, donum, an altare, quod sanctificat donum?
+     Cæci | quid enim majus est | donum, an altare | quod sanctificat donum
+     cæci=blind (nom.); quid=what; enim=for; majus=greater; donum=the gift (nom.); an=or; altare=the altar (nom.); quod=which (nom.); sanctificat=makes holy (pres.); donum=the gift (acc.)
+     → Blind ones: for which is greater, the gift, or the altar that sanctifies the gift?
+
+23:20 Qui ergo jurat in altari, jurat in eo, et in omnibus quæ super illud sunt.
+     Qui ergo jurat in altari | jurat in eo | et in omnibus quæ super illud sunt
+     qui=he who (nom.); ergo=therefore; jurat=swears (pres.); altari=at the altar (abl.); eo=it (abl.); omnibus=all things (abl.); quæ=which (nom. pl.); super=upon (acc.); illud=it (acc.); sunt=are
+     → He therefore that swears by the altar, swears by it, and by all things that are upon it.
+
+23:21 Et quicumque juraverit in templo, jurat in illo, et in eo qui habitat in ipso:
+     Et quicumque juraverit in templo | jurat in illo | et in eo qui habitat in ipso
+     quicumque juraverit=whoever swears (subj.); templo=at the temple (abl.); jurat=swears (pres.); illo=it (abl.); eo qui=he who (abl.); habitat=dwells (pres.); ipso=it (abl.)
+     → And whosoever shall swear by the temple, swears by it, and by him that dwelleth in it:
+
+23:22 et qui jurat in cælo, jurat in throno Dei, et in eo qui sedet super eum.
+     et qui jurat in cælo | jurat in throno Dei | et in eo qui sedet super eum
+     qui jurat=he who swears (pres.); cælo=in heaven (abl.); throno=throne (abl.); dei=of God (gen.); eo qui=he who (abl.); sedet=sits (pres.); super eum=upon it (acc.)
+     → And he that swears by heaven, swears by the throne of God, and by him that sitteth upon it.
+
+23:23 Væ vobis scribæ et pharisæi hypocritæ, qui decimatis mentham, et anethum, et cyminum, et reliquistis quæ graviora sunt legis, judicium, et misericordiam, et fidem! hæc oportuit facere, et illa non omittere.
+     Væ vobis scribæ et pharisæi hypocritæ | qui decimatis mentham, et anethum, et cyminum | et reliquistis quæ graviora sunt legis | judicium, et misericordiam, et fidem | hæc oportuit facere | et illa non omittere
+     væ=woe (nom.); vobis=to you (dat.); scribæ et pharisæi=scribes and Pharisees (nom.); hypocritæ=hypocrites (nom.); decimatis=you tithe (pres.); mentham=mint (acc.); anethum=dill (acc.); cyminum=cummin (acc.); reliquistis=you neglected (perf.); quæ graviora=the weightier (acc.); legis=of the law (gen.); judicium=justice (acc.); misericordiam=mercy (acc.); fidem=faith (acc.); hæc=these (acc.); oportuit=it behooved (impf.); facere=to do (inf.); illa=those (acc.); omittere=to omit (inf.)
+     → Woe to you, scribes and Pharisees, hypocrites, because you tithe mint, and dill, and cummin, and have left undone the weightier things of the law, judgment and mercy, and faith: but these you ought to have done, and not to have left those undone.
+
+23:24 Duces cæci, excolantes culicem, camelum autem glutientes.
+     Duces cæci | excolantes culicem | camelum autem glutientes
+     duces=leaders (nom.); cæci=blind (nom.); excolantes=straining out (nom. ptc.); culicem=a gnat (acc.); camelum=a camel (acc.); autem=but; glutientes=swallowing (nom. ptc.)
+     → Blind guides, straining out a gnat, but swallowing a camel.
+
+23:25 Væ vobis scribæ et pharisæi hypocritæ, quia mundatis quod deforis est calicis et paropsidis; intus autem pleni estis rapina et immunditia!
+     Væ vobis scribæ et pharisæi hypocritæ | quia mundatis quod deforis est calicis et paropsidis | intus autem pleni estis rapina et immunditia
+     væ=woe (nom.); vobis=to you (dat.); scribæ et pharisæi=scribes and Pharisees (nom.); hypocritæ=hypocrites (nom.); mundatis=you cleanse (pres.); quod deforis=what is on the outside (acc.); calicis=of the cup (gen.); paropsidis=of the platter (gen.); intus=within; autem=but; pleni estis=you are full (pres. 2nd pl.); rapina=plunder (nom./abl.); immunditia=uncleanness (nom./abl.)
+     → Woe to you, scribes and Pharisees, hypocrites, because you make clean the outside of the cup and of the dish, but within you are full of rapine and uncleanness.
+
+23:26 Pharisæe cæce, munda prius quod intus est calicis, et paropsidis, ut fiat id, quod deforis est, mundum.
+     Pharisæe cæce | munda prius quod intus est calicis, et paropsidis | ut fiat id, quod deforis est, mundum
+     pharisæe=Pharisee (voc.); cæce=blind (voc.); munda=cleanse (imperative); prius=first; quod intus est=what is within (acc.); calicis=of the cup (gen.); paropsidis=of the platter (gen.); ut fiat=so that it might become (subj.); id=it (nom.); quod deforis=what is on the outside; mundum=clean (nom. neut.)
+     → Thou blind Pharisee, first make clean the inside of the cup and of the dish, that the outside may become clean also.
+
+23:27 Væ vobis scribæ et pharisæi hypocritæ, quia similes estis sepulchris dealbatis, quæ a foris parent hominibus speciosa, intus vero pleni sunt ossibus mortuorum, et omni spurcitia!
+     Væ vobis scribæ et pharisæi hypocritæ | quia similes estis sepulchris dealbatis | quæ a foris parent hominibus speciosa | intus vero pleni sunt ossibus mortuorum, et omni spurcitia
+     væ=woe (nom.); vobis=to you (dat.); scribæ et pharisæi=scribes and Pharisees (nom.); hypocritæ=hypocrites (nom.); similes estis=you are like (pres. 2nd pl.); sepulchris=to tombs (dat.); dealbatis=whitewashed (dat. pl.); quæ=which (nom.); a foris=from without (abl.); parent=appear (pres.); hominibus=to men (dat.); speciosa=beautiful (nom. pl.); intus=within; vero=indeed; pleni=full (nom. pl.); ossibus=with bones (abl.); mortuorum=of the dead (gen.); spurcitia=filthiness (abl.)
+     → Woe to you, scribes and Pharisees, hypocrites, because you are like to whited sepulchres, which outwardly appear to men beautiful, but within are full of the bones of the dead and of all uncleanness.
+
+23:28 Sic et vos a foris quidem paretis hominibus justi: intus autem pleni estis hypocrisi et iniquitate.
+     Sic et vos a foris quidem paretis hominibus justi | intus autem pleni estis hypocrisi et iniquitate
+     sic=so; et vos=you also; a foris=from without (abl.); quidem=indeed; paretis=you appear (pres. 2nd pl.); hominibus=to men (dat.); justi=just/righteous (nom.); intus=within; autem=but; pleni estis=you are full (pres. 2nd pl.); hypocrisi=with hypocrisy (abl.); iniquitate=with iniquity (abl.)
+     → So you also outwardly indeed appear just to men, but within you are full of hypocrisy and iniquity.
+
+23:29 Væ vobis scribæ et pharisæi hypocritæ, qui ædificatis sepulchra prophetarum, et ornatis monumenta justorum,
+     Væ vobis scribæ et pharisæi hypocritæ | qui ædificatis sepulchra prophetarum | et ornatis monumenta justorum
+     væ=woe (nom.); vobis=to you (dat.); scribæ et pharisæi=scribes and Pharisees (nom.); hypocritæ=hypocrites (nom.); ædificatis=you build (pres.); sepulchra=tombs (acc.); prophetarum=of prophets (gen.); ornatis=you adorn (pres.); monumenta=monuments (acc.); justorum=of the just (gen.)
+     → Woe to you, scribes and Pharisees, hypocrites, because you build the sepulchres of the prophets, and adorn the monuments of the just,
+
+23:30 et dicitis: Si fuissemus in diebus patrum nostrorum, non essemus socii eorum in sanguine prophetarum!
+     et dicitis | Si fuissemus in diebus patrum nostrorum | non essemus socii eorum | in sanguine prophetarum
+     dicitis=you say (pres.); si fuissemus=if we had been (plup. subj.); diebus=in the days (abl.); patrum nostrorum=of our fathers (gen.); non essemus=we would not have been (impf. subj.); socii=partners (nom.); eorum=of them (gen.); sanguine=in the blood (abl.); prophetarum=of prophets (gen.)
+     → And you say: If we had been in the days of our fathers, we would not have been partakers with them in the blood of the prophets.
+
+23:31 itaque testimonio estis vobismetipsis, quia filii estis eorum, qui prophetas occiderunt.
+     itaque testimonio estis vobismetipsis | quia filii estis eorum | qui prophetas occiderunt
+     itaque=wherefore; testimonio estis=you are a testimony (pres. 2nd pl.); vobismetipsis=against yourselves; quia=for; filii estis=you are sons (pres. 2nd pl.); eorum=of those (gen.); qui occiderunt=who killed (perf.); prophetas=the prophets (acc.)
+     → Wherefore you are witnesses against yourselves, that you are the sons of them that killed the prophets.
+
+23:32 Et vos implete mensuram patrum vestrorum.
+     Et vos implete mensuram patrum vestrorum
+     vos=you; implete=fill up (imperative); mensuram=the measure (acc.); patrum vestrorum=of your fathers (gen.)
+     → And fill you up the measure of your fathers.
+
+23:33 Serpentes, genimina viperarum, quomodo fugietis a judicio gehennæ?
+     Serpentes, genimina viperarum | quomodo fugietis a judicio gehennæ
+     serpentes=serpents (nom.); genimina=broods (nom.); viperarum=of vipers (gen.); quomodo=how; fugietis=shall you escape (fut. 2nd pl.); judicio=from the judgment (abl.); gehennæ=of Gehenna (gen.)
+     → Serpents, brood of vipers, how will you escape from the judgment of Gehenna?
+
+23:34 Ideo ecce ego mitto ad vos prophetas, et sapientes, et scribas, et ex illis occidetis, et crucifigetis, et ex eis flagellabitis in synagogis vestris, et persequemini de civitate in civitatem:
+     Ideo ecce ego mitto ad vos | prophetas, et sapientes, et scribas | et ex illis occidetis, et crucifigetis | et ex eis flagellabitis in synagogis vestris | et persequemini de civitate in civitatem
+     ideo=therefore; ecce=behold; ego mitto=I send (pres.); vobis=to you (dat.); prophetas=prophets (acc.); sapientes=wise ones (acc.); scribas=scribes (acc.); ex illis occidetis=of them you will kill (fut. 2nd pl.); crucifigetis=you will crucify (fut. 2nd pl.); ex eis flagellabitis=of them you will scourge (fut. 2nd pl.); synagogis=in synagogues (abl.); vestris=your; persequemini=you will persecute (fut. 2nd pl.); civitate=from city (abl.)
+     → Therefore, behold, I send to you prophets, and wise men, and scribes: and some of them you will put to death and crucify, and some you will scourge in your synagogues, and persecute from city to city:
+
+23:35 ut veniat super vos omnis sanguis justus, qui effusus est super terram, a sanguine Abel justi usque ad sanguinem Zachariæ, filii Barachiæ, quem occidistis inter templum et altare.
+     ut veniat super vos omnis sanguis justus | qui effusus est super terram | a sanguine Abel justi usque ad sanguinem Zachariæ | filii Barachiæ | quem occidistis inter templum et altare
+     ut veniat=so that there might come (subj.); super=upon (acc.); vobis=you; omnis=all (nom.); sanguis=blood (nom.); justus=just (nom.); effusus est=was shed (perf. pass.); super=upon (acc.); terram=the earth (acc.); a sanguine Abel=from the blood of Abel (abl.); justi=the just (gen.); usque=up to; sanguinem Zachariæ=the blood of Zacharias (acc.); filii Barachiæ=son of Barachias (gen.); quem=whom (acc.); occidistis=you killed (perf. 2nd pl.); inter=between (acc.)
+     → That upon you may come all the just blood that was shed upon the earth, from the blood of Abel the just, even unto the blood of Zacharias the son of Barachias, whom you killed between the temple and the altar.
+
+23:36 Amen dico vobis, venient hæc omnia super generationem istam.
+     Amen dico vobis | venient hæc omnia | super generationem istam
+     amen=amen (adv.); dico=I say (pres.); vobis=to you (dat.); venient=shall come (fut.); hæc=these (nom. neut. pl.); omnia=all (nom.); super=upon (acc.); generationem=the generation (acc.); istam=this (acc.)
+     → Amen I say to you, all these things shall come upon this generation.
+
+23:37 Jerusalem, Jerusalem, quæ occidis prophetas, et lapidas eos, qui ad te missi sunt, quoties volui congregare filios tuos, quemadmodum gallina congregat pullos suos sub alas, et noluisti?
+     Jerusalem, Jerusalem | quæ occidis prophetas, et lapidas eos | qui ad te missi sunt | quoties volui congregare filios tuos | quemadmodum gallina congregat pullos suos sub alas | et noluisti
+     jerusalem=Jerusalem (voc.); quæ occidis=you who kill (pres. 2nd sg.); prophetas=prophets (acc.); lapidas=you stone (pres.); eos=them; qui=who (nom.); missi sunt=have been sent (perf. pass.); quoties=how often; volui=I desired (perf.); congregare=to gather (inf.); filios tuos=your children (acc.); quemadmodum=as/like; gallina=a hen (nom.); congregat=gathers (pres.); pullos=her chicks (acc.); sub alas=under her wings (acc.); noluisti=you were unwilling (perf. 2nd sg.)
+     → Jerusalem, Jerusalem, thou that killest the prophets, and stonest those that are sent unto thee, how often would I have gathered together thy children, as the hen doth gather her chickens under her wings, and thou wouldst not?
+
+23:38 Ecce relinquetur vobis domus vestra deserta.
+     Ecce relinquetur vobis domus vestra deserta
+     ecce=behold; relinquetur=shall be left (fut. pass.); vobis=to you (dat.); domus vestra=your house (nom.); deserta=desolate (nom. fem.)
+     → Behold, your house shall be left to you desolate.
+
+23:39 Dico enim vobis, non me videbitis amodo, donec dicatis: Benedictus, qui venit in nomine Domini.
+     Dico enim vobis | non me videbitis amodo | donec dicatis | Benedictus, qui venit in nomine Domini
+     dico=I say (pres.); enim=for; vobis=to you (dat.); me videbitis=you shall see me (fut. 2nd pl.); amodo=henceforth (adv.); donec=until; dicatis=you shall say (subj.); benedictus=blessed (nom.); qui venit=who comes (pres. ptc.); nomine=in the name (abl.); domini=of the Lord (gen.)
+     → For I say to you, you shall not see me henceforth, till you say: Blessed is he that cometh in the name of the Lord.

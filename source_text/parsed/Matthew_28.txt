@@ -1,0 +1,108 @@
+Evangelium secundum Matthæum — Capitulum 28 (parsed)
+
+Format per verse:
+  [ref] Latin original
+        phrase | phrase | phrase       (how the sentence breaks up)
+        word=meaning; ...              (gloss of non-obvious words)
+        → English translation
+-----------------------------------------------------------------
+
+28:1  Vespere autem sabbati, quæ lucescit in prima sabbati, venit Maria Magdalene, et altera Maria, videre sepulchrum.
+      Vespere autem sabbati | quæ lucescit in prima sabbati | venit Maria Magdalene, et altera Maria | videre sepulchrum
+      vespere sabbati=in the evening of the Sabbath; quæ lucescit=which beginneth to shine/dawn (fem.); in prima sabbati=on the first day of the week; venit=came; videre=to see; sepulchrum=the tomb
+      → Now in the evening of the Sabbath, as it began to dawn toward the first day of the week, came Mary Magdalene and the other Mary to see the tomb.
+
+28:2  Et ecce terræmotus factus est magnus. Angelus enim Domini descendit de cælo: et accedens revolvit lapidem, et sedebat super eum:
+      Et ecce terræmotus factus est magnus | Angelus enim Domini descendit de cælo | et accedens revolvit lapidem | et sedebat super eum
+      ecce=behold; terræmotus=an earthquake; factus est=there was; angelus domini=an angel of the Lord; descendit=came down; de cælo=from heaven; accedens=coming; revolvit=he rolled away; lapidem=the stone; sedebat=sat; super eum=upon it
+      → And behold, there was a great earthquake; for an angel of the Lord descended from heaven, and coming, rolled back the stone, and sat upon it:
+
+28:3  erat autem aspectus ejus sicut fulgur: et vestimentum ejus sicut nix.
+      erat autem aspectus ejus sicut fulgur | et vestimentum ejus sicut nix
+      aspectus=appearance; ejus=his; sicut fulgur=like lightning; vestimentum=raiment; sicut nix=like snow
+      → And his appearance was as lightning, and his raiment as snow.
+
+28:4  Præ timore autem ejus exterriti sunt custodes, et facti sunt velut mortui.
+      Præ timore autem ejus | exterriti sunt custodes | et facti sunt velut mortui
+      præ timore=for fear; ejus=of him; exterriti sunt=the guards were frightened; custodes=the guards; facti sunt=became; velut mortui=as dead men
+      → And for fear of him, the guards were struck with terror, and became as dead men.
+
+28:5  Respondens autem angelus dixit mulieribus: Nolite timere vos: scio enim, quod Jesum, qui crucifixus est, quæritis.
+      Respondens autem angelus dixit mulieribus | Nolite timere vos | scio enim, quod Jesum, qui crucifixus est, quæritis
+      respondens=answering; angelus=the angel; dixit=said; mulieribus=to the women; nolite timere=fear not; scio enim=for I know; jesum=Jesus; qui crucifixus est=who was crucified; quæritis=ye seek
+      → But the angel answering said to the women: Fear not you; for I know that you seek Jesus who was crucified.
+
+28:6  Non est hic: surrexit enim, sicut dixit: venite, et videte locum ubi positus erat Dominus.
+      Non est hic | surrexit enim, sicut dixit | venite, et videte locum | ubi positus erat Dominus
+      non est hic=he is not here; surrexit enim=for he is risen; sicut dixit=as he said; venite=come; videte=see; locum=the place; ubi positus erat=where he lay; dominus=the Lord
+      → He is not here; for he is risen, as he said; come, and see the place where the Lord was laid.
+
+28:7  Et cito euntes, dicite discipulis ejus quia surrexit: et ecce præcedit vos in Galilæam: ibi eum videbitis: ecce prædixi vobis.
+      Et cito euntes | dicite discipulis ejus | quia surrexit | et ecce præcedit vos in Galilæam | ibi eum videbitis | ecce prædixi vobis
+      cito euntes=going quickly; dicite=tell; discipulis ejus=his disciples; quia=that; surrexit=he is risen; præcedit=he goeth before; vos=you; videbitis=ye shall see; prædixi vobis=I have foretold you
+      → And go quickly, and tell his disciples that he is risen; and behold, he goeth before you into Galilee; there you shall see him. Behold, I have foretold it to you.
+
+28:8  Et exierunt cito de monumento cum timore et gaudio magno, currentes nuntiare discipulis ejus.
+      Et exierunt cito de monumento | cum timore et gaudio magno | currentes nuntiare discipulis ejus
+      exierunt cito=they went out quickly; monumento=the tomb; cum timore et gaudio=with fear and great joy; currentes=running; nuntiare=to announce; discipulis ejus=to his disciples
+      → And they went out quickly from the tomb with fear and great joy, running to tell his disciples.
+
+28:9  Et ecce Jesus occurrit illis, dicens: Avete. Illæ autem accesserunt, et tenuerunt pedes ejus, et adoraverunt eum.
+      Et ecce Jesus occurrit illis | dicens | Avete | Illæ autem accesserunt | et tenuerunt pedes ejus | et adoraverunt eum
+      ecce=behold; jesus=Jesus; occurrit=met; illis=them; avete=hail; accesserunt=came; tenuerunt=they held; pedes ejus=his feet; adoraverunt=they worshipped; eum=him
+      → And behold, Jesus met them, saying: All hail. But they came and took hold of his feet, and adored him.
+
+28:10 Tunc ait illis Jesus: Nolite timere: ite, nuntiate fratribus meis ut eant in Galilæam; ibi me videbunt.
+      Tunc ait illis Jesus | Nolite timere | ite, nuntiate fratribus meis | ut eant in Galilæam | ibi me videbunt
+      ait=said; nolite timere=fear not; ite=go; nuntiate=tell; fratribus meis=my brethren; eant=let them go; videbunt=they shall see
+      → Then Jesus said to them: Fear not; go tell my brethren to go into Galilee; there they shall see me.
+
+28:11 Quæ cum abiissent, ecce quidam de custodibus venerunt in civitatem, et nuntiaverunt principibus sacerdotum omnia quæ facta fuerant.
+      Quæ cum abiissent | ecce quidam de custodibus venerunt in civitatem | et nuntiaverunt principibus sacerdotum | omnia quæ facta fuerant
+      quæ cum abiissent=while they were going; ecce=behold; quidam de custodibus=some of the guards; venerunt=came; civitatem=into the city; nuntiaverunt=announced; principibus sacerdotum=to the chief priests; omnia quæ facta fuerant=all the things that had been done
+      → Now whilst they were going, behold some of the guards came into the city, and told the chief priests all the things that had been done.
+
+28:12 Et congregati cum senioribus consilio accepto, pecuniam copiosam dederunt militibus,
+      Et congregati cum senioribus | consilio accepto | pecuniam copiosam dederunt militibus
+      congregati=being gathered together; cum senioribus=with the elders; consilio accepto=having taken counsel; pecuniam copiosam=a large sum of money; dederunt=they gave; militibus=to the soldiers
+      → And when they were assembled with the elders, taking counsel, they gave a large sum of money to the soldiers,
+
+28:13 dicentes: Dicite quia discipuli ejus nocte venerunt, et furati sunt eum, nobis dormientibus.
+      dicentes | Dicite quia discipuli ejus nocte venerunt | et furati sunt eum | nobis dormientibus
+      dicentes=saying; dicite=say; quia=that; discipuli ejus=his disciples; nocte=by night; venerunt=came; furati sunt=they stole; eum=him; nobis dormientibus=whilst we slept
+      → saying: Say you, His disciples came by night and stole him away while we were asleep.
+
+28:14 Et si hoc auditum fuerit a præside, nos suadebimus ei, et securos vos faciemus.
+      Et si hoc auditum fuerit a præside | nos suadebimus ei | et securos vos faciemus
+      si hoc auditum fuerit=if this should be heard; a præside=by the governor; suadebimus=we will persuade; ei=him; securos vos faciemus=we will make you secure/safe
+      → And if this should be heard by the governor, we will persuade him and keep you safe.
+
+28:15 At illi, accepta pecunia, fecerunt sicut erant edocti. Et divulgatum est verbum istud apud Judæos, usque in hodiernum diem.
+      At illi | accepta pecunia | fecerunt sicut erant edocti | Et divulgatum est verbum istud apud Judæos | usque in hodiernum diem
+      illi=they; accepta pecunia=having taken the money; fecerunt=they did; sicut erant edocti=as they were instructed; divulgatum est=was spread; verbum istud=this story/word; apud judæos=among the Jews; usque in hodiernum diem=until this very day
+      → So they took the money and did as they were instructed; and this story has been spread among the Jews, even until this day.
+
+28:16 Undecim autem discipuli abierunt in Galilæam in montem ubi constituerat illis Jesus.
+      Undecim autem discipuli abierunt in Galilæam | in montem ubi constituerat illis Jesus
+      undecim discipuli=the eleven disciples; abierunt=went; galilæam=into Galilee; montem=a mountain; ubi constituerat illis=which Jesus had appointed to them; jesus=Jesus
+      → And the eleven disciples went into Galilee, to the mountain where Jesus had appointed them.
+
+28:17 Et videntes eum adoraverunt: quidam autem dubitaverunt.
+      Et videntes eum adoraverunt | quidam autem dubitaverunt
+      videntes eum=seeing him; adoraverunt=they adored; quidam=some; dubitaverunt=doubted
+      → And seeing him they adored him; but some doubted.
+
+28:18 Et accedens Jesus locutus est eis, dicens: Data est mihi omnis potestas in cælo et in terra:
+      Et accedens Jesus locutus est eis | dicens | Data est mihi omnis potestas | in cælo et in terra
+      accedens=coming; locutus est=he spoke; eis=to them; dicens=saying; data est=has been given; omnis potestas=all power; in cælo=in heaven; in terra=on earth
+      → And Jesus coming spoke to them, saying: All power is given to me in heaven and in earth:
+
+28:19 euntes ergo docete omnes gentes: baptizantes eos in nomine Patris, et Filii, et Spiritus Sancti:
+      euntes ergo docete omnes gentes | baptizantes eos | in nomine Patris, et Filii, et Spiritus Sancti
+      euntes=going therefore; docete=teach; omnes gentes=all nations; baptizantes=baptizing; eos=them; nomine=in the name; patris=of the Father; filii=and of the Son; spiritus sancti=and of the Holy Spirit
+      → Go ye therefore and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost:
+
+28:20 docentes eos servare omnia quæcumque mandavi vobis: et ecce ego vobiscum sum omnibus diebus, usque ad consummationem sæculi.
+      docentes eos servare omnia quæcumque mandavi vobis | et ecce ego vobiscum sum | omnibus diebus | usque ad consummationem sæculi
+      docentes eos=teaching them; servare=to observe; omnia quæcumque=all things whatsoever; mandavi vobis=I have commanded you; vobiscum=with you; sum=I am; omnibus diebus=all days; usque ad consummationem=until the end; sæculi=of the world
+      → teaching them to observe all things whatsoever I have commanded you; and behold, I am with you all days, even to the consummation of the world.

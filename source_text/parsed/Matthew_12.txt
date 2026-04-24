@@ -1,0 +1,258 @@
+Evangelium secundum Matthæum — Capitulum 12 (parsed)
+
+Format per verse:
+  [ref] Latin original
+        phrase | phrase | phrase       (how the sentence breaks up)
+        word=meaning; ...              (gloss of non-obvious words)
+        → English translation
+-----------------------------------------------------------------
+
+12:1 In illo tempore abiit Jesus per sata sabbato: discipuli autem ejus esurientes cœperunt vellere spicas, et manducare.
+     In illo tempore abiit Jesus per sata sabbato | discipuli autem ejus esurientes | cœperunt vellere spicas, et manducare
+     in illo tempore=at that time; abiit=went; sata=grain fields (n. pl. acc.); sabbato=on the Sabbath (abl.); discipuli=disciples; esurientes=hungry (nom. pl. ptc.); cœperunt=began; vellere=to pluck; spicas=ears/heads of grain (acc.); manducare=to eat
+     → At that time Jesus went through the grain fields on the Sabbath: and his disciples being hungry began to pluck the ears of grain, and to eat.
+
+12:2 Pharisæi autem videntes, dixerunt ei: Ecce discipuli tui faciunt quod non licet facere sabbatis.
+     Pharisæi autem videntes | dixerunt ei | Ecce discipuli tui faciunt quod non licet facere sabbatis
+     pharisæi=Pharisees; videntes=seeing (pres. ptc.); dixerunt=said; ei=to him; ecce=behold; discipuli tui=your disciples; quod non licet=what is not lawful; sabbatis=on the Sabbaths (abl.)
+     → But the Pharisees seeing this said to him: Behold thy disciples do that which is not lawful to do on the sabbaths.
+
+12:3 At ille dixit eis: Non legistis quid fecerit David, quando esuriit, et qui cum eo erant:
+     At ille dixit eis | Non legistis quid fecerit David | quando esuriit, et qui cum eo erant
+     at ille=but he; dixit=said; eis=to them; non legistis=have you not read; quid fecerit=what David did (perf. subj.); quando=when; esuriit=he hungered; qui cum eo erant=those who were with him
+     → But he said to them: Have you not read what David did when he was hungry, and those who were with him?
+
+12:4 quomodo intravit in domum Dei, et panes propositionis comedit, quos non licebat ei edere, neque his qui cum eo erant, nisi solis sacerdotibus?
+     quomodo intravit in domum Dei | et panes propositionis comedit | quos non licebat ei edere | neque his qui cum eo erant | nisi solis sacerdotibus
+     quomodo=how; intravit=he entered; domum dei=the house of God (acc.); panes propositionis=the loaves of proposition/showbread (acc.); comedit=he ate; quos=which (acc.); licebat=was lawful; ei=to him; nisi solis sacerdotibus=except to the priests alone (dat.)
+     → How he entered into the house of God, and did eat the loaves of proposition, which it was not lawful for him to eat, nor for those that were with him, but for the priests only?
+
+12:5 aut non legistis in lege quia sabbatis sacerdotes in templo sabbatum violant, et sine crimine sunt?
+     aut non legistis in lege | quia sabbatis sacerdotes in templo sabbatum violant | et sine crimine sunt
+     aut non legistis=or have you not read; in lege=in the law; sabbatis=on the Sabbaths (abl.); sacerdotes=priests; in templo=in the temple (abl.); sabbatum violant=violate the Sabbath (3rd pl.); sine crimine=without blame (abl.); sunt=are
+     → Or have you not read in the law that on the sabbath days the priests in the temple break the sabbath, and are without blame?
+
+12:6 Dico autem vobis, quia templo maior est hic.
+     Dico autem vobis | quia templo maior est hic
+     dico vobis=I say to you; quia=that; templo=than the temple (abl.); maior=greater; est hic=is he here (nom.)
+     → But I say to you that a greater than the temple is here.
+
+12:7 Si autem sciretis, quid est: Misericordiam volo, et non sacrificium: numquam condemnassetis innocentes:
+     Si autem sciretis, quid est | Misericordiam volo, et non sacrificium | numquam condemnassetis innocentes
+     si sciretis=if you knew (plup. subj.); quid est=what is (nom.); misericordiam volo=I desire mercy (acc.); sacrificium=sacrifice (acc.); numquam=never; condemnassetis=you would have condemned (plup. subj.); innocentes=the innocent (acc.)
+     → But if you knew what this meaneth, I will have mercy, and not sacrifice, you would never have condemned the innocent.
+
+12:8 dominus enim est Filius hominis etiam sabbati.
+     dominus enim est Filius hominis | etiam sabbati
+     dominus=lord (nom.); filius hominis=the Son of Man (nom.); etiam=even; sabbati=of the Sabbath (gen.)
+     → For the Son of Man is Lord even of the sabbath.
+
+12:9 Et cum inde transisset, venit in synagogam eorum.
+     Et cum inde transisset | venit in synagogam eorum
+     cum transisset=when he had passed (plup. subj.); inde=from there; venit=he came; synagogam eorum=their synagogue (acc.)
+     → And when he had departed from there, he came into their synagogue.
+
+12:10 Et ecce homo manum habens aridam, et interrogabant eum, dicentes: Si licet sabbatis curare? ut accusarent eum.
+     Et ecce homo manum habens aridam | et interrogabant eum, dicentes | Si licet sabbatis curare | ut accusarent eum
+     ecce homo=behold a man; manum habens aridam=having a withered hand (pres. ptc.); interrogabant=they asked; dicentes=saying; si licet=is it lawful; sabbatis curare=to heal on the Sabbath (dat. inf.); ut accusarent=so that they might accuse (subj.); eum=him
+     → And behold a man who had a withered hand: and they asked him, saying: Is it lawful to heal on the sabbath? that they might accuse him.
+
+12:11 Ipse autem dixit illis: Quis erit ex vobis homo, qui habeat ovem unam, et si ceciderit hæc sabbatis in foveam, nonne tenebit et levabit eam?
+     Ipse autem dixit illis | Quis erit ex vobis homo, qui habeat ovem unam | et si ceciderit hæc sabbatis in foveam | nonne tenebit et levabit eam
+     ipse=he himself; dixit=said; illis=to them; quis erit=who would be; homo=a man (nom.); habeat ovem unam=who has one sheep (subj. acc.); si ceciderit=if it falls (perf. subj.); hæc=it (f.); sabbatis=on the Sabbath (abl.); foveam=a pit (acc.); nonne=will not he; tenebit=seize (3rd sing. fut.); levabit=lift it up; eam=it (f. acc.)
+     → But he said to them: What man shall there be among you, that hath one sheep: and if it fall into a pit on the sabbath day, will he not take it out and lift it up?
+
+12:12 Quanto magis melior est homo ove? itaque licet sabbatis benefacere.
+     Quanto magis melior est homo ove | itaque licet sabbatis benefacere
+     quanto magis=how much more; melior est=is better; homo=a man (nom.); ove=than a sheep (abl.); itaque=therefore; licet=it is lawful; sabbatis=on the Sabbath (abl.); benefacere=to do good (inf.)
+     → How much more is a man of value than a sheep? Therefore it is lawful to do good on the sabbath.
+
+12:13 Tunc ait homini: Extende manum tuam. Et extendit, et restituta est sanitati sicut altera.
+     Tunc ait homini | Extende manum tuam | Et extendit | et restituta est sanitati sicut altera
+     tunc=then; ait=he said; homini=to the man (dat.); extende=stretch out (2nd sing. imper.); manum tuam=your hand (acc.); extendit=he stretched out; restituta est=it was restored (perf. pass.); sanitati=to health (dat.); sicut altera=like the other (f. nom.)
+     → Then he saith to the man: Stretch forth thy hand. And he stretched it forth, and it was restored to health even as the other.
+
+12:14 Exeuntes autem pharisæi, consilium faciebant adversus eum, quomodo perderent eum.
+     Exeuntes autem pharisæi | consilium faciebant adversus eum | quomodo perderent eum
+     exeuntes=going out (pres. ptc.); pharisæi=Pharisees; consilium faciebant=they took counsel (impf.); adversus eum=against him (acc.); quomodo=how; perderent=they might destroy/kill (plup. subj.); eum=him
+     → But the Pharisees going out made a plot against him, how they might destroy him.
+
+12:15 Jesus autem sciens recessit inde: et secuti sunt eum multi, et curavit eos omnes:
+     Jesus autem sciens recessit inde | et secuti sunt eum multi | et curavit eos omnes
+     sciens=knowing (pres. ptc.); recessit=he withdrew (perf.); inde=from there; secuti sunt=followed (perf.); eum=him; multi=many; curavit=he healed (perf.); eos omnes=them all (acc.)
+     → But Jesus knowing it, withdrew from thence: and many followed him, and he healed them all.
+
+12:16 et præcepit eis ne manifestum eum facerent.
+     et præcepit eis | ne manifestum eum facerent
+     præcepit eis=he commanded them (dat.); ne facerent=that they should not make (neg. subj.); manifestum eum=him manifest (acc.); facerent=they make
+     → And he charged them not to make him known.
+
+12:17 Ut adimpleretur quod dictum est per Isaiam prophetam, dicentem:
+     Ut adimpleretur quod dictum est | per Isaiam prophetam, dicentem
+     ut adimpleretur=so that it might be fulfilled (subj.); quod dictum est=what was spoken; per Isaiam prophetam=through Isaiah the prophet (acc.); dicentem=saying (acc. ptc.)
+     → That it might be fulfilled what was spoken by Isaias the prophet, saying:
+
+12:18 Ecce puer meus, quem elegi, dilectus meus, in quo bene complacuit animæ meæ. Ponam spiritum meum super eum, et judicium gentibus nuntiabit.
+     Ecce puer meus, quem elegi, dilectus meus | in quo bene complacuit animæ meæ | Ponam spiritum meum super eum | et judicium gentibus nuntiabit
+     ecce puer=behold my servant (nom.); quem elegi=whom I have chosen (acc.); dilectus meus=my beloved; in quo=in whom (abl.); complacuit=he has been well pleased (perf.); animæ meæ=my soul (abl.); ponam=I will put (1st sing. fut.); spiritum meum=my spirit (acc.); super eum=upon him (acc.); judicium=judgment (acc.); gentibus=to the nations (dat.); nuntiabit=he will proclaim (3rd sing. fut.)
+     → Behold my servant, whom I have chosen, my beloved, in whom my soul hath been well pleased. I will put my spirit upon him, and he shall show judgment to the gentiles.
+
+12:19 Non contendet, neque clamabit, neque audiet aliquis in plateis vocem ejus:
+     Non contendet, neque clamabit | neque audiet aliquis in plateis vocem ejus
+     non contendet=he will not quarrel (3rd sing. fut.); clamabit=nor cry out; aliquis=anyone (nom.); audiet=will hear (3rd sing. fut.); plateis=in the streets (abl.); vocem=his voice (acc.); ejus=his
+     → He will not contend, nor cry out, neither shall any one hear his voice in the streets.
+
+12:20 arundinem quassatam non confringet, et linum fumigans non extinguet, donec ejiciat ad victoriam judicium:
+     arundinem quassatam non confringet | et linum fumigans non extinguet | donec ejiciat ad victoriam judicium
+     arundinem quassatam=a bruised reed (acc.); non confringet=he will not break (3rd sing. fut.); linum fumigans=smoking flax (acc.); non extinguet=he will not quench; donec=until; ejiciat=he brings forth (subj.); ad victoriam=to victory (acc.); judicium=judgment (acc.)
+     → A bruised reed he will not break: and smoking flax he will not quench: until he send forth judgment unto victory.
+
+12:21 et in nomine ejus gentes sperabunt.
+     et in nomine ejus | gentes sperabunt
+     in nomine ejus=in his name (abl.); gentes=the nations (nom.); sperabunt=will hope (3rd pl. fut.)
+     → And in his name the gentiles will hope.
+
+12:22 Tunc oblatus est ei dæmonium habens, cæcus, et mutus, et curavit eum ita ut loqueretur, et videret.
+     Tunc oblatus est ei dæmonium habens, cæcus, et mutus | et curavit eum | ita ut loqueretur, et videret
+     tunc=then; oblatus est=was brought (perf. pass.); ei=to him (dat.); dæmonium habens=possessed by a demon (pres. ptc.); cæcus=blind; mutus=mute; curavit=he healed (perf.); eum=him; ita ut loqueretur=so that he spoke (subj.); videret=and saw (subj.)
+     → Then was brought to him one possessed with a demon, blind and dumb: and he healed him, so that he spoke and saw.
+
+12:23 Et stupebant omnes turbæ, et dicebant: Numquid hic est filius David?
+     Et stupebant omnes turbæ | et dicebant | Numquid hic est filius David
+     stupebant=they were amazed (impf.); omnes turbæ=all the crowds (nom.); dicebant=they said; numquid=can this be; hic=this one; filius David=the Son of David (nom.)
+     → And all the multitudes were amazed, and said: Is not this the son of David?
+
+12:24 Pharisæi autem audientes, dixerunt: Hic non ejicit dæmones nisi in Beelzebub principe dæmoniorum.
+     Pharisæi autem audientes | dixerunt | Hic non ejicit dæmones nisi in Beelzebub principe dæmoniorum
+     pharisæi audientes=the Pharisees hearing; dixerunt=said; hic=he; ejicit dæmones=casts out demons (3rd sing.); nisi=except; beelzebub=Beelzebub; principe dæmoniorum=by the prince of demons (abl.)
+     → But the Pharisees hearing it said: This man casteth not out demons but by Beelzebub the prince of demons.
+
+12:25 Jesus autem sciens cogitationes eorum, dixit eis: Omne regnum divisum contra se desolabitur: et omnis civitas vel domus divisa contra se, non stabit.
+     Jesus autem sciens cogitationes eorum | dixit eis | Omne regnum divisum contra se desolabitur | et omnis civitas vel domus divisa contra se, non stabit
+     sciens=knowing (pres. ptc.); cogitationes eorum=their thoughts (acc.); dixit eis=he said to them; omne regnum=every kingdom (nom.); divisum contra se=divided against itself (nom. ptc.); desolabitur=will be desolated (3rd sing. fut.); civitas=a city; domus=a house; divisa contra se=divided against itself; non stabit=will not stand
+     → But Jesus knowing their thoughts, said to them: Every kingdom divided against itself is brought to desolation: and every city or house divided against itself shall not stand.
+
+12:26 Et si Satanas Satanam ejicit, adversus se divisus est: quomodo ergo stabit regnum ejus?
+     Et si Satanas Satanam ejicit | adversus se divisus est | quomodo ergo stabit regnum ejus
+     si satanas ejicit=if Satan casts out; satanam=Satan (acc.); adversus se=against himself (acc.); divisus est=he is divided (perf. pass.); quomodo=how; stabit=will stand (3rd sing. fut.); regnum ejus=his kingdom (nom.)
+     → And if Satan casteth out Satan, he is divided against himself: how then shall his kingdom stand?
+
+12:27 Et si ego in Beelzebub ejicio dæmones, filii vestri in quo ejiciunt? ideo ipsi judices vestri erunt.
+     Et si ego in Beelzebub ejicio dæmones | filii vestri in quo ejiciunt | ideo ipsi judices vestri erunt
+     ego in beelzebub ejicio=I cast out demons by Beelzebub (1st sing.); dæmones=demons (acc.); filii vestri=your sons (nom.); in quo=by what; ejiciunt=do they cast out (3rd pl.); ideo=therefore; ipsi=they themselves; judices=judges (nom.); vestri=your
+     → And if I by Beelzebub cast out demons, by whom do your children cast them out? Therefore they shall be your judges.
+
+12:28 Si autem ego in Spiritu Dei ejicio dæmones, igitur pervenit in vos regnum Dei.
+     Si autem ego in Spiritu Dei ejicio dæmones | igitur pervenit in vos regnum Dei
+     si ego ejicio=if I cast out (1st sing.); in spiritu dei=by the Spirit of God (abl.); dæmones=demons; igitur=then; pervenit=has come (perf.); in vos=upon you (acc.); regnum dei=the kingdom of God (nom.)
+     → But if I by the Spirit of God cast out demons, then the kingdom of God is come upon you.
+
+12:29 Aut quomodo potest quisquam intrare in domum fortis, et vasa ejus diripere, nisi prius alligaverit fortem? et tunc domum illius diripiet.
+     Aut quomodo potest quisquam intrare in domum fortis | et vasa ejus diripere | nisi prius alligaverit fortem | et tunc domum illius diripiet
+     aut quomodo potest=or how can; quisquam=anyone (nom.); intrare=to enter (inf.); domum fortis=the house of the strong man (acc.); vasa ejus=his goods (acc.); diripere=to rob (inf.); nisi alligaverit=unless he has bound (perf. subj.); prius=first; fortem=the strong man (acc.); diripiet=he will plunder (3rd sing. fut.); domum illius=his house (acc.)
+     → Or how can any one enter into the house of the strong, and rob him of his goods, unless he first bind the strong one, and then rob his house?
+
+12:30 Qui non est mecum, contra me est; et qui non congregat mecum, spargit.
+     Qui non est mecum | contra me est | et qui non congregat mecum | spargit
+     qui non est mecum=he who is not with me (nom.); contra me=against me (acc.); congregat=gathers (3rd sing.); mecum=with me; spargit=scatters (3rd sing.)
+     → He that is not with me is against me: and he that gathereth not with me scattereth.
+
+12:31 Ideo dico vobis: Omne peccatum et blasphemia remittetur hominibus, Spiritus autem blasphemia non remittetur.
+     Ideo dico vobis | Omne peccatum et blasphemia remittetur hominibus | Spiritus autem blasphemia non remittetur
+     ideo=therefore; dico vobis=I say to you; omne peccatum=every sin (nom.); blasphemia=blasphemy (nom.); remittetur hominibus=will be forgiven to men (dat.); spiritus=against the Spirit; autem=but; non remittetur=will not be forgiven
+     → Therefore I say to you, all manner of sin and blasphemy shall be forgiven to men, but the blasphemy against the Holy Spirit shall not be forgiven.
+
+12:32 Et quicumque dixerit verbum contra Filium hominis, remittetur ei: qui autem dixerit contra Spiritum Sanctum, non remittetur ei, neque in hoc sæculo, neque in futuro.
+     Et quicumque dixerit verbum contra Filium hominis | remittetur ei | qui autem dixerit contra Spiritum Sanctum | non remittetur ei | neque in hoc sæculo, neque in futuro
+     quicumque dixerit=whoever speaks (3rd sing. subj.); verbum=a word (acc.); contra filium hominis=against the Son of Man (acc.); remittetur ei=it will be forgiven to him (dat.); qui dixerit contra spiritu sanctum=whoever speaks against the Holy Spirit (subj.); non remittetur=will not be forgiven; neque in hoc sæculo=neither in this age (abl.); neque in futuro=nor in the future
+     → And whosoever shall speak a word against the Son of Man, it shall be forgiven him: but he that shall speak against the Holy Ghost, it shall not be forgiven him, neither in this world, nor in the world to come.
+
+12:33 Aut facite arborem bonam, et fructum ejus bonum: aut facite arborem malam, et fructum ejus malum: siquidem ex fructu arbor agnoscitur.
+     Aut facite arborem bonam, et fructum ejus bonum | aut facite arborem malam, et fructum ejus malum | siquidem ex fructu arbor agnoscitur
+     facite=make (2nd pl. imper.); arborem bonam=a good tree (acc.); fructum ejus=its fruit (acc.); arborem malam=an evil tree (acc.); siquidem=for indeed; ex fructu=from the fruit (abl.); arbor=a tree (nom.); agnoscitur=is known (3rd sing. pass.)
+     → Either make the tree good, and his fruit good: or make the tree evil, and his fruit evil. For a tree is known by its fruit.
+
+12:34 Progenies viperarum, quomodo potestis bona loqui, cum sitis mali? ex abundantia enim cordis os loquitur.
+     Progenies viperarum | quomodo potestis bona loqui | cum sitis mali | ex abundantia enim cordis os loquitur
+     progenies viperarum=generation of vipers (nom.); quomodo potestis=how can you; loqui=speak (inf.); bona=good things (neut. acc.); cum sitis=since you are (subj.); mali=evil; ex abundantia=out of the abundance (abl.); cordis=of the heart (gen.); os=the mouth (nom.); loquitur=speaks (3rd sing.)
+     → Generation of vipers, how can you speak good things, when you are evil? for out of the abundance of the heart the mouth speaketh.
+
+12:35 Bonus homo de bono thesauro profert bona: et malus homo de malo thesauro profert mala.
+     Bonus homo de bono thesauro profert bona | et malus homo de malo thesauro profert mala
+     bonus homo=a good man (nom.); de bono thesauro=from a good treasury (abl.); profert bona=brings forth good things (3rd sing. acc.); malus homo=an evil man (nom.); de malo thesauro=from an evil treasury (abl.); profert mala=brings forth evil things (acc.)
+     → A good man out of the good treasure of his heart bringeth forth good things: and an evil man out of the evil treasure bringeth forth evil things.
+
+12:36 Dico autem vobis quoniam omne verbum otiosum, quod locuti fuerint homines, reddent rationem de eo in die judicii.
+     Dico autem vobis quoniam omne verbum otiosum | quod locuti fuerint homines | reddent rationem de eo in die judicii
+     dico vobis=I say to you; quoniam=that; omne verbum otiosum=every idle word (nom.); quod locuti fuerint=which men have spoken (perf. subj.); homines=men (nom.); reddent=they will render (3rd pl. fut.); rationem=an account (acc.); de eo=of it (abl.); die judicii=in the day of judgment (abl.)
+     → But I say unto you, that every idle word that men shall speak, they shall render an account for it in the day of judgment.
+
+12:37 Ex verbis enim tuis justificaberis et ex verbis tuis condemnaberis.
+     Ex verbis enim tuis | justificaberis | et ex verbis tuis condemnaberis
+     ex verbis tuis=by your words (abl.); justificaberis=you will be justified (2nd sing. fut. pass.); condemnaberis=you will be condemned (2nd sing. fut. pass.)
+     → For by thy words thou shalt be justified, and by thy words thou shalt be condemned.
+
+12:38 Tunc responderunt ei quidam de scribis et pharisæis, dicentes: Magister, volumus a te signum videre.
+     Tunc responderunt ei quidam de scribis et pharisæis | dicentes | Magister, volumus a te signum videre
+     tunc=then; responderunt ei=answered him (dat.); quidam de scribis et pharisæis=some of the scribes and Pharisees; dicentes=saying; magister=master; volumus=we wish; a te=from you; signum videre=to see a sign (acc. inf.)
+     → Then some of the scribes and Pharisees answered him, saying: Master, we would see a sign from thee.
+
+12:39 Qui respondens ait illis: Generatio mala et adultera signum quærit: et signum non dabitur ei, nisi signum Jonæ prophetæ.
+     Qui respondens ait illis | Generatio mala et adultera signum quærit | et signum non dabitur ei | nisi signum Jonæ prophetæ
+     qui respondens=he answering (nom. ptc.); ait=said; illis=to them; generatio mala et adultera=an evil and adulterous generation (nom.); signum quærit=seeks a sign (acc.); dabitur ei=will be given to it (dat.); nisi signum jonæ=except the sign of Jonah (nom.); prophetæ=the prophet (gen.)
+     → But he answered and said to them: An evil and adulterous generation seeketh a sign: and a sign shall not be given it, but the sign of Jonas the prophet.
+
+12:40 Sicut enim fuit Jonas in ventre ceti tribus diebus, et tribus noctibus, sic erit Filius hominis in corde terræ tribus diebus et tribus noctibus.
+     Sicut enim fuit Jonas in ventre ceti tribus diebus, et tribus noctibus | sic erit Filius hominis in corde terræ tribus diebus et tribus noctibus
+     sicut=as; fuit=was (perf.); jonas=Jonah (nom.); ventre=in the belly (abl.); ceti=of the whale (gen.); tribus diebus=three days (abl.); tribus noctibus=three nights (abl.); sic erit=so shall be; filius hominis=the Son of Man (nom.); corde terræ=in the heart of the earth (abl.)
+     → For as Jonas was in the whale's belly three days and three nights, so shall the Son of Man be in the heart of the earth three days and three nights.
+
+12:41 Viri Ninivitæ surgent in judicio cum generatione ista, et condemnabunt eam: quia pœnitentiam egerunt in prædicatione Jonæ, et ecce plus quam Jonas hic.
+     Viri Ninivitæ surgent in judicio cum generatione ista | et condemnabunt eam | quia pœnitentiam egerunt in prædicatione Jonæ | et ecce plus quam Jonas hic
+     viri ninivitæ=the men of Nineveh (nom.); surgent=will rise (3rd pl. fut.); judicio=in judgment (abl.); generatione ista=with this generation (abl.); condemnabunt eam=will condemn it (f. acc.); pœnitentiam egerunt=they did penance (perf.); prædicatione jonæ=in the preaching of Jonah (abl.); plus quam=greater than; jonas=Jonah
+     → The men of Nineveh shall rise in judgment with this generation, and shall condemn it: because they did penance at the preaching of Jonas. And behold a greater than Jonas here.
+
+12:42 Regina austri surget in judicio cum generatione ista, et condemnabit eam: quia venit a finibus terræ audire sapientiam Salomonis, et ecce plus quam Salomon hic.
+     Regina austri surget in judicio cum generatione ista | et condemnabit eam | quia venit a finibus terræ audire sapientiam Salomonis | et ecce plus quam Salomon hic
+     regina austri=the queen of the south (nom.); surget=will rise (3rd sing. fut.); judicio=in judgment (abl.); generatione ista=with this generation (abl.); condemnabit eam=will condemn it (f. acc.); a finibus terræ=from the ends of the earth (abl.); audire sapientiam=to hear the wisdom (acc. inf.); salomonis=of Solomon (gen.); plus quam=greater than
+     → The queen of the south shall rise in judgment with this generation, and shall condemn it: because she came from the ends of the earth to hear the wisdom of Solomon, and behold a greater than Solomon here.
+
+12:43 Cum autem immundus spiritus exierit ab homine, ambulat per loca arida, quærens requiem, et non invenit.
+     Cum autem immundus spiritus exierit ab homine | ambulat per loca arida | quærens requiem | et non invenit
+     cum exierit=when he has gone out (perf. subj.); immundus spiritus=an unclean spirit (nom.); ab homine=from a man (abl.); ambulat=he walks (3rd sing.); per loca arida=through dry places (acc.); quærens=seeking (pres. ptc.); requiem=rest (acc.); invenit=he finds (3rd sing.)
+     → But when an unclean spirit goeth out of a man, he walketh through dry places seeking rest, and findeth none.
+
+12:44 Tunc dicit: Revertar in domum meam, unde exivi. Et veniens invenit eam vacantem, scopis mundatam, et ornatam.
+     Tunc dicit | Revertar in domum meam, unde exivi | Et veniens invenit eam vacantem, scopis mundatam, et ornatam
+     tunc dicit=then he says (3rd sing.); revertar=I will return (1st sing. fut.); domum meam=my house (acc.); unde exivi=from which I went out; veniens=coming (pres. ptc.); invenit eam=he found it (acc. f.); vacantem=empty (acc. f. ptc.); scopis mundatam=swept with brooms (acc. f. ptc.); ornatam=and adorned (acc. f. ptc.)
+     → Then he saith: I will return into my house from whence I came out. And coming he findeth it empty, swept, and garnished.
+
+12:45 Tunc vadit, et assumit septem alios spiritus secum nequiores se, et intrantes habitant ibi: et fiunt novissima hominis illius pejora prioribus. Sic erit et generationi huic pessimæ.
+     Tunc vadit, et assumit septem alios spiritus secum nequiores se | et intrantes habitant ibi | et fiunt novissima hominis illius pejora prioribus | Sic erit et generationi huic pessimæ
+     tunc vadit=then he goes (3rd sing.); assumit=he takes (3rd sing.); septem alios spiritus=seven other spirits (acc.); secum=with him; nequiores=worse/more wicked (nom. f. ptc.); se=than himself (abl.); intrantes=entering (pres. ptc.); habitant=they dwell (3rd pl.); ibi=there; fiunt=they become (3rd pl.); novissima=the last things (nom. neut.); hominis illius=of that man (gen.); pejora=worse (nom. neut.); prioribus=than the former (abl. neut.); generationi huic pessimæ=for this evil generation (dat.)
+     → Then he goeth, and taketh with him seven other spirits more wicked than himself, and they enter in and dwell there: and the last state of that man is made worse than the first. So shall it be also to this wicked generation.
+
+12:46 Adhuc eo loquente ad turbas, ecce mater ejus et fratres stabant foris, quærentes loqui ei.
+     Adhuc eo loquente ad turbas | ecce mater ejus et fratres stabant foris | quærentes loqui ei
+     adhuc=while; eo loquente=he was speaking (abl. abs.); ad turbas=to the crowds (acc.); ecce=behold; mater ejus=his mother (nom.); fratres=brothers (nom.); stabant foris=stood outside (3rd pl. impf.); quærentes=seeking (pres. ptc.); loqui ei=to speak to him (dat. inf.)
+     → While he was yet speaking to the multitudes, behold his mother and his brethren stood without, seeking to speak to him.
+
+12:47 Dixit autem ei quidam: Ecce mater tua, et fratres tui foris stant quærentes te.
+     Dixit autem ei quidam | Ecce mater tua, et fratres tui foris stant quærentes te
+     dixit ei=one said to him (dat.); ecce=behold; mater tua=your mother (nom.); fratres tui=your brothers (nom.); foris stant=stand outside (3rd pl.); quærentes=seeking (pres. ptc.); te=you (acc.)
+     → And one said unto him: Behold thy mother and thy brethren stand without, seeking thee.
+
+12:48 At ipse respondens dicenti sibi, ait: Quæ est mater mea, et qui sunt fratres mei?
+     At ipse respondens dicenti sibi | ait | Quæ est mater mea, et qui sunt fratres mei
+     ipse respondens=he answering (nom. ptc.); dicenti sibi=to him that said (pres. ptc. dat.); ait=said; quæ est=who is (f. nom.); mater mea=my mother; qui sunt=who are (nom.); fratres mei=my brothers
+     → But he answering him that told him, said: Who is my mother, and who are my brethren?
+
+12:49 Et extendens manum in discipulos suos, dixit: Ecce mater mea, et fratres mei.
+     Et extendens manum in discipulos suos | dixit | Ecce mater mea, et fratres mei
+     extendens=stretching out (pres. ptc.); manum=his hand (acc.); in discipulos=towards his disciples (acc.); dixit=he said; ecce=behold; mater mea=my mother (nom.); fratres mei=my brothers (nom.)
+     → And stretching forth his hand towards his disciples, he said: Behold my mother and my brethren.
+
+12:50 Quicumque enim fecerit voluntatem Patris mei, qui in cælis est, ipse meus frater, et soror, et mater est.
+     Quicumque enim fecerit voluntatem Patris mei, qui in cælis est | ipse meus frater, et soror, et mater est
+     quicumque fecerit=whosoever does (3rd sing. subj.); voluntatem=the will (acc.); patris mei=of my Father (gen.); qui in cælis est=who is in heaven (nom.); ipse=he himself; meus frater=my brother (nom.); soror=sister (nom.); mater=mother (nom.); est=is (3rd sing.)
+     → For whosoever shall do the will of my Father, that is in heaven, he is my brother, and sister, and mother.

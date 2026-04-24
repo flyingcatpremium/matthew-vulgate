@@ -1,0 +1,93 @@
+Evangelium secundum Matthæum — Capitulum 3 (parsed)
+
+Format per verse:
+  [ref] Latin original
+        phrase | phrase | phrase       (how the sentence breaks up)
+        word=meaning; ...              (gloss of non-obvious words)
+        → English translation
+-----------------------------------------------------------------
+
+3:1  In diebus autem illis venit Joannes Baptista prædicans in deserto Judææ,
+     In diebus autem illis | venit Joannes Baptista | prædicans in deserto Judææ
+     diebus illis=in those days (abl.); venit=he came; Joannes Baptista=John the Baptist; prædicans=preaching (pres. ptc.); deserto Judææ=the desert of Judea (abl.)
+     → Now in those days came John the Baptist, preaching in the desert of Judea.
+
+3:2  et dicens: Pœnitentiam agite: appropinquavit enim regnum cælorum.
+     et dicens | Pœnitentiam agite | appropinquavit enim regnum cælorum
+     dicens=saying (pres. ptc.); pœnitentiam agite=do penance (imp.; lit. "practice repentance"); appropinquavit=has drawn near (perf.); regnum cælorum=the kingdom of heaven (nom.)
+     → And saying: "Do penance, for the kingdom of heaven is at hand."
+
+3:3  Hic est enim, qui dictus est per Isaiam prophetam dicentem: Vox clamantis in deserto: Parate viam Domini; rectas facite semitas ejus.
+     Hic est enim, qui dictus est per Isaiam prophetam dicentem | Vox clamantis in deserto | Parate viam Domini | rectas facite semitas ejus
+     hic est=this is (nom.); qui dictus est=who was spoken of; per Isaiam=through Isaiah (acc.); dicentem=saying (acc. ptc.); vox=voice (nom.); clamantis=of one crying (gen. ptc.); parate=make ready (imp.); viam=the way (acc.); semitas=the paths (acc.); rectas=straight (f. acc. pl.)
+     → For this is he of whom it was spoken by the prophet Isaiah, saying: "The voice of one crying in the desert: Make straight the way of the Lord; make his paths straight."
+
+3:4  Ipse autem Joannes habebat vestimentum de pilis camelorum, et zonam pelliceam circa lumbos suos: esca autem ejus erat locustæ, et mel silvestre.
+     Ipse autem Joannes | habebat vestimentum de pilis camelorum | et zonam pelliceam circa lumbos suos | esca autem ejus erat locustæ, et mel silvestre
+     ipse=he himself; habebat=he had (imperf.); vestimentum=clothing (acc.); de pilis camelorum=of the hair of camels (abl.); zona pelliceam=a girdle of leather (acc.); circa lumbos=around the loins (acc.); esca=food (nom.); locustæ=locusts (nom.); mel silvestre=wild honey (n. nom.)
+     → Now John himself had his garment of camel's hair and a leather girdle about his loins; and his food was locusts and wild honey.
+
+3:5  Tunc exibat ad eum Jerosolyma, et omnis Judæa, et omnis regio circa Jordanem;
+     Tunc exibat ad eum | Jerosolyma, et omnis Judæa, et omnis regio circa Jordanem
+     exibat=went forth (imperf.); ad eum=to him (acc.); Jerosolyma=Jerusalem (nom.); regio=region (nom.); circa Jordanem=around the Jordan (acc.)
+     → Then went out to him Jerusalem and all Judea, and all the region around the Jordan.
+
+3:6  et baptizabantur ab eo in Jordane, confitentes peccata sua.
+     et baptizabantur ab eo in Jordane | confitentes peccata sua
+     baptizabantur=they were being baptized (imperf. pass.); ab eo=by him (abl.); in Jordane=in the Jordan (abl.); confitentes=confessing (pres. ptc.); peccata=sins (acc.); sua=their
+     → And they were baptized by him in the Jordan, confessing their sins.
+
+3:7  Videns autem multos pharisæorum, et sadducæorum, venientes ad baptismum suum, dixit eis: Progenies viperarum, quis demonstravit vobis fugere a ventura ira?
+     Videns autem multos pharisæorum, et sadducæorum | venientes ad baptismum suum | dixit eis | Progenies viperarum | quis demonstravit vobis fugere a ventura ira
+     videns=seeing (pres. ptc.); multos=many (m. acc.); pharisæorum=of Pharisees (gen.); sadducæorum=of Sadducees (gen.); venientes=coming (pres. ptc.); baptismum=baptism (acc.); progenies viperarum=brood of vipers (nom.); quis demonstravit=who showed (perf.); vobis=to you (dat.); fugere=to flee (inf.); a ventura ira=from the coming wrath (abl.)
+     → But seeing many of the Pharisees and Sadducees coming to his baptism, he said to them: "Brood of vipers! Who has shown you how to flee from the coming wrath?
+
+3:8  Facite ergo fructum dignum pœnitentiæ.
+     Facite ergo fructum dignum pœnitentiæ
+     facite=make ye/produce ye (imp.); fructum=fruit (m. acc.); dignum pœnitentiæ=worthy of repentance (acc.)
+     → Bring forth therefore fruit worthy of repentance."
+
+3:9  Et ne velitis dicere intra vos: Patrem habemus Abraham. Dico enim vobis quoniam potens est Deus de lapidibus istis suscitare filios Abrahæ.
+     Et ne velitis dicere intra vos | Patrem habemus Abraham | Dico enim vobis | quoniam potens est Deus de lapidibus istis suscitare filios Abrahæ
+     ne velitis=do not wish (imp.); dicere=to say (inf.); intra vos=within yourselves (acc.); patrem habemus=we have a father (acc.); dico enim=for I say; potens est=is able (nom.); de lapidibus istis=from these stones (abl.); suscitare=to raise up (inf.); filios Abrahæ=sons of Abraham (acc.)
+     → And do not wish to say within yourselves: 'We have Abraham as a father.' For I say to you that God is able from these stones to raise up sons for Abraham."
+
+3:10 Jam enim securis ad radicem arborum posita est. Omnis ergo arbor, quæ non facit fructum bonum, excidetur, et in ignem mittetur.
+     Jam enim securis ad radicem arborum posita est | Omnis ergo arbor, quæ non facit fructum bonum | excidetur, et in ignem mittetur
+     jam enim=even now; securis=the axe (nom.); ad radicem=at the root (acc.); arborum=of trees (gen.); posita est=is placed (perf. pass.); omnis arbor=every tree (nom.); quæ non facit=which does not bear; fructum bonum=good fruit (acc.); excidetur=shall be cut down (fut. pass.); in ignem=into fire (acc.)
+     → For even now the axe is laid to the root of the trees; every tree therefore that does not bear good fruit shall be cut down and cast into the fire."
+
+3:11 Ego quidem baptizo vos in aqua in pœnitentiam: qui autem post me venturus est, fortior me est, cujus non sum dignus calceamenta portare: ipse vos baptizabit in Spiritu Sancto, et igni.
+     Ego quidem baptizo vos in aqua in pœnitentiam | qui autem post me venturus est | fortior me est | cujus non sum dignus calceamenta portare | ipse vos baptizabit in Spiritu Sancto, et igni
+     ego quidem=I indeed; baptizo=I baptize; vos=you (acc.); aqua=water (abl.); pœnitentiam=repentance (acc.); post me=after me; venturus est=who is about to come (fut. ptc.); fortior=stronger (nom.); dignus=worthy (nom.); calceamenta=sandals (acc.); portare=to carry (inf.); ipse=he himself; baptizabit=shall baptize (fut.); spiritu sancto et igni=in the Holy Spirit and fire (abl.)
+     → I indeed baptize you in water unto repentance; but he who comes after me is stronger than I am, whose sandals I am not worthy to carry; he shall baptize you in the Holy Spirit and fire.
+
+3:12 Cujus ventilabrum in manu sua: et permundabit aream suam: et congregabit triticum suum in horreum, paleas autem comburet igni inextinguibili.
+     Cujus ventilabrum in manu sua | et permundabit aream suam | et congregabit triticum suum in horreum | paleas autem comburet igni inextinguibili
+     cujus=whose (gen.); ventilabrum=the winnowing fork (nom.); in manu=in the hand (abl.); permundabit=he shall clean thoroughly (fut.); aream=the threshing floor (acc.); triticum=the wheat (m. acc.); horreum=the barn (acc.); paleas=the chaff (f. acc.); comburet=shall burn (fut.); igni inextinguibili=in unquenchable fire (abl.)
+     → His winnowing fan is in his hand, and he shall thoroughly clean his threshing floor; and he shall gather his wheat into the barn, but the chaff he shall burn in unquenchable fire."
+
+3:13 Tunc venit Jesus a Galilæa in Jordanem ad Joannem, ut baptizaretur ab eo.
+     Tunc venit Jesus a Galilæa | in Jordanem ad Joannem | ut baptizaretur ab eo
+     venit=came (perf.); a Galilæa=from Galilee (abl.); in Jordanem=to the Jordan (acc.); ad Joannem=to John (acc.); ut baptizaretur=that he might be baptized (imp. subj. pass.); ab eo=by him (abl.)
+     → Then came Jesus from Galilee to the Jordan to John, that he might be baptized by him.
+
+3:14 Joannes autem prohibebat eum, dicens: Ego a te debeo baptizari, et tu venis ad me?
+     Joannes autem prohibebat eum | dicens | Ego a te debeo baptizari | et tu venis ad me
+     prohibebat=was preventing (imperf.); eum=him (acc.); dicens=saying; ego a te=I by you (abl.); debeo baptizari=ought to be baptized (imperf. inf. pass.); tu venis=you come (pres.); ad me=to me (acc.)
+     → But John was preventing him, saying: "I ought to be baptized by you, and do you come to me?"
+
+3:15 Respondens autem Jesus, dixit ei: Sine modo: sic enim decet nos implere omnem justitiam. Tunc dimisit eum.
+     Respondens autem Jesus | dixit ei | Sine modo | sic enim decet nos implere omnem justitiam | Tunc dimisit eum
+     respondens=answering (pres. ptc.); dixit=said; ei=to him; sine modo=allow now/permit now (imp.); sic decet=thus it is fitting; nos=us (acc.); implere=to fulfill (inf.); omnem justitiam=all righteousness (acc.); dimisit=he permitted (perf.)
+     → But Jesus, answering, said to him: "Allow now; for thus it is fitting for us to fulfill all righteousness." Then he permitted him.
+
+3:16 Baptizatus autem Jesus, confestim ascendit de aqua, et ecce aperti sunt ei cæli: et vidit Spiritum Dei descendentem sicut columbam, et venientem super se.
+     Baptizatus autem Jesus | confestim ascendit de aqua | et ecce aperti sunt ei cæli | et vidit Spiritum Dei descendentem sicut columbam | et venientem super se
+     baptizatus=baptized (perf. ptc. pass.); confestim=immediately (adv.); ascendit=he went up (perf.); de aqua=from the water (abl.); aperti sunt=were opened (perf. pass.); cæli=the heavens (nom.); vidit=he saw (perf.); spiritum Dei=the Spirit of God (acc.); descendentem=descending (pres. ptc. m. acc.); sicut columbam=like a dove (acc.); venientem super se=coming upon him (pres. ptc. m. acc.)
+     → And when Jesus had been baptized, immediately he went up from the water, and behold, the heavens were opened to him; and he saw the Spirit of God descending like a dove, and coming upon him.
+
+3:17 Et ecce vox de cælis dicens: Hic est Filius meus dilectus, in quo mihi complacui.
+     Et ecce vox de cælis | dicens | Hic est Filius meus dilectus | in quo mihi complacui
+     ecce=behold; vox=a voice (nom.); de cælis=from the heavens (abl.); dicens=saying (pres. ptc.); hic est=this is; filius=son (nom.); dilectus=beloved (nom.); in quo=in whom (abl.); mihi complacui=I am well pleased (perf.)
+     → And behold, a voice from the heavens, saying: "This is my beloved Son, in whom I am well pleased."

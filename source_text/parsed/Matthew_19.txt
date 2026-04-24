@@ -1,0 +1,159 @@
+Evangelium secundum Matthæum — Capitulum 19 (parsed)
+
+Format per verse:
+  [ref] Latin original
+        phrase | phrase | phrase       (how the sentence breaks up)
+        word=meaning; ...              (gloss of non-obvious words)
+        → English translation
+-----------------------------------------------------------------
+
+19:1 Et factum est, cum consummasset Jesus sermones istos, migravit a Galilæa, et venit in fines Judææ trans Jordanem,
+     Et factum est | cum consummasset Jesus sermones istos | migravit a Galilæa, et venit in fines Judææ trans Jordanem
+     factum est=it came to pass; consummasset=he had finished (subj.); sermones istos=these words; migravit=he departed (perf.); a Galilæa=from Galilee; fines=regions/borders; Judææ=of Judea; trans Jordanem=beyond the Jordan
+     → And it came to pass, when Jesus had finished these words, he departed from Galilee, and came into the borders of Judea beyond the Jordan.
+
+19:2 et secutæ sunt eum turbæ multæ, et curavit eos ibi.
+     et secutæ sunt eum turbæ multæ | et curavit eos ibi
+     secutæ sunt=followed (perf.); turbæ multæ=great multitudes; curavit=he healed; ibi=there
+     → And great multitudes followed him, and he healed them there.
+
+19:3 Et accesserunt ad eum pharisæi tentantes eum, et dicentes: Si licet homini dimittere uxorem suam, quacumque ex causa?
+     Et accesserunt ad eum pharisæi tentantes eum | et dicentes | Si licet homini dimittere uxorem suam, quacumque ex causa?
+     accesserunt=approached (perf.); pharisæi=Pharisees; tentantes=testing (ptc.); licet=it is lawful; dimittere=to put away; uxorem suam=his wife; quacumque ex causa=for any cause
+     → And the Pharisees came to him, tempting him, and saying: Is it lawful for a man to put away his wife, for any cause?
+
+19:4 Qui respondens, ait eis: Non legistis, quia qui fecit hominem ab initio, masculum et feminam fecit eos? Et dixit:
+     Qui respondens | ait eis | Non legistis, quia qui fecit hominem ab initio, masculum et feminam fecit eos? | Et dixit
+     respondens=answering (ptc.); legistis=you have read (perf.); fecit=made; hominem=man; ab initio=from the beginning; masculum et feminam=male and female; fecit eos=made them
+     → He answering, said to them: Have you not read, that he who made man from the beginning, made them male and female? And he said:
+
+19:5 Propter hoc dimittet homo patrem, et matrem, et adhærebit uxori suæ, et erunt duo in carne una.
+     Propter hoc dimittet homo patrem, et matrem | et adhærebit uxori suæ | et erunt duo in carne una
+     propter hoc=for this reason; dimittet=shall leave (fut.); patrem et matrem=father and mother; adhærebit=shall cleave (fut.); uxori suæ=to his wife; carne una=one flesh
+     → For this reason shall a man leave father and mother, and shall cleave to his wife, and they two shall be in one flesh.
+
+19:6 Itaque jam non sunt duo, sed una caro. Quod ergo Deus conjunxit, homo non separet.
+     Itaque jam non sunt duo, sed una caro | Quod ergo Deus conjunxit | homo non separet
+     itaque=therefore; jam=now; non sunt duo=they are not two; una caro=one flesh; quod=what; conjunxit=hath joined (perf.); separet=let him separate (subj.)
+     → Therefore now they are not two, but one flesh. What therefore God hath joined together, let no man separate.
+
+19:7 Dicunt illi: Quid ergo Moyses mandavit dare libellum repudii, et dimittere?
+     Dicunt illi | Quid ergo Moyses mandavit dare libellum repudii, et dimittere?
+     dicunt=they say; Moyses=Moses; mandavit=commanded (perf.); libellum repudii=a bill of divorce; dimittere=to put away
+     → They say to him: Why then did Moses command to give a bill of divorce, and to put her away?
+
+19:8 Ait illis: Quoniam Moyses ad duritiam cordis vestri permisit vobis dimittere uxores vestras: ab initio autem non fuit sic.
+     Ait illis | Quoniam Moyses ad duritiam cordis vestri permisit vobis dimittere uxores vestras | ab initio autem non fuit sic
+     ait=he said; quoniam=because; ad duritiam cordis=on account of the hardness of heart; permisit=he permitted (perf.); dimittere=to put away; ab initio=from the beginning; non fuit sic=it was not so
+     → He said to them: Because Moses, by reason of the hardness of your heart, permitted you to put away your wives: but from the beginning it was not so.
+
+19:9 Dico autem vobis, quia quicumque dimiserit uxorem suam, nisi ob fornicationem, et aliam duxerit, mœchatur: et qui dimissam duxerit, mœchatur.
+     Dico autem vobis | quia quicumque dimiserit uxorem suam, nisi ob fornicationem, et aliam duxerit | mœchatur | et qui dimissam duxerit | mœchatur
+     dico=I say; quicumque=whosoever; dimiserit=he shall put away (perf. subj.); nisi ob fornicationem=except for fornication; aliam duxerit=he shall marry another (perf. subj.); mœchatur=committeth adultery
+     → And I say to you, that whosoever shall put away his wife, except it be for fornication, and shall marry another, committeth adultery: and he that shall marry her that is put away, committeth adultery.
+
+19:10 Dicunt ei discipuli ejus: Si ita est causa hominis cum uxore, non expedit nubere.
+     Dicunt ei discipuli ejus | Si ita est causa hominis cum uxore | non expedit nubere
+     dicunt=say; discipuli=disciples; si ita est causa=if such is the case/condition; cum uxore=with wife; expedit=it is expedient; nubere=to marry
+     → His disciples say to him: If the case of a man with his wife be so, it is not expedient to marry.
+
+19:11 Qui dixit illis: Non omnes capiunt verbum istud, sed quibus datum est.
+     Qui dixit illis | Non omnes capiunt verbum istud | sed quibus datum est
+     qui=who; dixit=said; omnes=all; capiunt=can receive/comprehend; verbum istud=this word; quibus=to whom; datum est=it has been given
+     → Who said to them: All do not receive this word, but those to whom it is given.
+
+19:12 Sunt enim eunuchi, qui de matris utero sic nati sunt: et sunt eunuchi, qui facti sunt ab hominibus: et sunt eunuchi, qui seipsos castraverunt propter regnum cælorum. Qui potest capere capiat.
+     Sunt enim eunuchi, qui de matris utero sic nati sunt | et sunt eunuchi, qui facti sunt ab hominibus | et sunt eunuchi, qui seipsos castraverunt propter regnum cælorum | Qui potest capere capiat
+     sunt eunuchi=there are eunuchs; de matris utero=from the mother's womb; nati sunt=they were born; facti sunt=they were made; seipsos castraverunt=they have made themselves eunuchs; propter regnum cælorum=for the sake of the kingdom of heaven; qui potest=he who is able; capere capiat=let him receive
+     → For there are eunuchs, who were so born from their mother's womb: and there are eunuchs, who were made so by men: and there are eunuchs, who have made themselves eunuchs for the kingdom of heaven. He that can receive it, let him receive it.
+
+19:13 Tunc oblati sunt ei parvuli, ut manus eis imponeret, et oraret. Discipuli autem increpabant eos.
+     Tunc oblati sunt ei parvuli | ut manus eis imponeret, et oraret | Discipuli autem increpabant eos
+     oblati sunt=were brought (perf.); parvuli=little children; ut manus eis imponeret=that he might lay hands on them; oraret=he might pray; increpabant=rebuked (imperf.)
+     → Then were brought unto him little children, that he might impose hands upon them and pray. And the disciples rebuked them.
+
+19:14 Jesus vero ait eis: Sinite parvulos, et nolite eos prohibere ad me venire: talium est enim regnum cælorum.
+     Jesus vero ait eis | Sinite parvulos, et nolite eos prohibere ad me venire | talium est enim regnum cælorum
+     sinite=suffer/allow (imperative); parvulos=little children; nolite prohibere=do not forbid; ad me venire=to come to me; talium=of such; regnum cælorum=the kingdom of heaven
+     → But Jesus said: Suffer the little children, and forbid them not to come to me: for the kingdom of heaven is for such as these.
+
+19:15 Et cum imposuisset eis manus, abiit inde.
+     Et cum imposuisset eis manus | abiit inde
+     cum imposuisset=when he had laid (subj.); manus=hands; abiit=he departed; inde=from there
+     → And when he had imposed hands upon them, he departed from thence.
+
+19:16 Et ecce unus accedens, ait illi: Magister bone, quid boni faciam ut habeam vitam æternam?
+     Et ecce unus accedens | ait illi | Magister bone, quid boni faciam ut habeam vitam æternam?
+     ecce=behold; unus accedens=one coming; magister bone=good master; quid boni faciam=what good shall I do; ut habeam=that I may have; vitam æternam=eternal life
+     → And behold one came and said to him: Good master, what good thing shall I do that I may have eternal life?
+
+19:17 Qui dixit ei: Quid me interrogas de bono? Unus est bonus, Deus. Si autem vis ad vitam ingredi, serva mandata.
+     Qui dixit ei | Quid me interrogas de bono? | Unus est bonus, Deus | Si autem vis ad vitam ingredi | serva mandata
+     quid me interrogas=why askest thou me; de bono=concerning good; unus est bonus=one is good; si vis=if thou wilt; ad vitam ingredi=to enter into life; serva=keep (imperative); mandata=the commandments
+     → Who said to him: Why askest thou me concerning good? One is good, God. But if thou wilt enter into life, keep the commandments.
+
+19:18 Dicit illi: Quæ? Jesus autem dixit: Non homicidium facies; non adulterabis; non facies furtum; non falsum testimonium dices;
+     Dicit illi | Quæ? | Jesus autem dixit | Non homicidium facies; non adulterabis; non facies furtum; non falsum testimonium dices
+     dicit=he said; quæ=which?; jesus autem dixit=Jesus said; non homicidium facies=thou shalt not kill; non adulterabis=thou shalt not commit adultery; non facies furtum=thou shalt not steal; non falsum testimonium dices=thou shalt not bear false witness
+     → He said to him: Which? Jesus said: Thou shalt not kill. Thou shalt not commit adultery. Thou shalt not steal. Thou shalt not bear false witness.
+
+19:19 honora patrem tuum, et matrem tuam, et diliges proximum tuum sicut teipsum.
+     honora patrem tuum, et matrem tuam | et diliges proximum tuum sicut teipsum
+     honora=honor (imperative); patrem et matrem=father and mother; diliges=thou shalt love (fut.); proximum=thy neighbor; sicut teipsum=as thyself
+     → Honor thy father and thy mother. And thou shalt love thy neighbor as thyself.
+
+19:20 Dicit illi adolescens: Omnia hæc custodivi a juventute mea: quid adhuc mihi deest?
+     Dicit illi adolescens | Omnia hæc custodivi a juventute mea | quid adhuc mihi deest?
+     adolescens=young man; custodivi=I have observed (perf.); a juventute mea=from my youth; quid adhuc=what yet; deest=is wanting
+     → The young man said to him: All these I have kept from my youth, what is yet wanting to me?
+
+19:21 Ait illi Jesus: Si vis perfectus esse, vade, vende quæ habes, et da pauperibus, et habebis thesaurum in cælo: et veni, sequere me.
+     Ait illi Jesus | Si vis perfectus esse | vade, vende quæ habes, et da pauperibus | et habebis thesaurum in cælo | et veni, sequere me
+     si vis=if thou wilt; perfectus esse=to be perfect; vade=go (imperative); vende=sell (imperative); quæ habes=what thou hast; da pauperibus=give to the poor (imperative); thesaurum=treasure; sequere=follow (imperative)
+     → Jesus said to him: If thou wilt be perfect, go sell what thou hast, and give to the poor, and thou shalt have treasure in heaven: and come follow me.
+
+19:22 Cum audisset autem adolescens verbum, abiit tristis: erat enim habens multas possessiones.
+     Cum audisset autem adolescens verbum | abiit tristis | erat enim habens multas possessiones
+     cum audisset=when he had heard (subj.); adolescens=the young man; verbum=the word; abiit tristis=he went away sad; habens multas possessiones=having great possessions
+     → And when the young man had heard this word, he went away sad: for he had great possessions.
+
+19:23 Jesus autem dixit discipulis suis: Amen dico vobis, quia dives difficile intrabit in regnum cælorum.
+     Jesus autem dixit discipulis suis | Amen dico vobis | quia dives difficile intrabit in regnum cælorum
+     dixit=said; discipulis suis=to his disciples; dives=a rich man; difficile intrabit=shall hardly enter; regnum cælorum=the kingdom of heaven
+     → Then Jesus said to his disciples: Amen I say to you, that a rich man shall hardly enter into the kingdom of heaven.
+
+19:24 Et iterum dico vobis: Facilius est camelum per foramen acus transire, quam divitem intrare in regnum cælorum.
+     Et iterum dico vobis | Facilius est camelum per foramen acus transire | quam divitem intrare in regnum cælorum
+     iterum=again; facilius est=it is easier; camelum=a camel; foramen acus=the eye of a needle; transire=to pass through; divitem=a rich man; intrare=to enter
+     → And again I say to you, it is easier for a camel to pass through the eye of a needle, than for a rich man to enter into the kingdom of heaven.
+
+19:25 Auditis autem his, discipuli mirabantur valde, dicentes: Quis ergo poterit salvus esse?
+     Auditis autem his | discipuli mirabantur valde | dicentes | Quis ergo poterit salvus esse?
+     auditis=having heard; discipuli=the disciples; mirabantur=were wondering/marveling (imperf.); valde=greatly; quis ergo poterit=who then shall be able; salvus esse=to be saved
+     → Now when the disciples had heard this, they wondered exceedingly, saying: Who then can be saved?
+
+19:26 Aspiciens autem Jesus, dixit illis: Apud homines hoc impossibile est: apud Deum autem omnia possibilia sunt.
+     Aspiciens autem Jesus | dixit illis | Apud homines hoc impossibile est | apud Deum autem omnia possibilia sunt
+     aspiciens=looking upon (ptc.); apud homines=with men; impossibile=impossible; apud Deum=with God; omnia possibilia=all things possible
+     → But Jesus beheld them and said to them: With men this is impossible: but with God all things are possible.
+
+19:27 Tunc respondens Petrus, dixit ei: Ecce nos reliquimus omnia, et secuti sumus te: quid ergo erit nobis?
+     Tunc respondens Petrus | dixit ei | Ecce nos reliquimus omnia, et secuti sumus te | quid ergo erit nobis?
+     respondens=answering (ptc.); ecce=behold; reliquimus=we have left (perf.); omnia=all things; secuti sumus=we have followed (perf.); quid ergo erit=what therefore shall be
+     → Then Peter answering, said to him: Behold we have left all things, and have followed thee: what therefore shall we have?
+
+19:28 Jesus autem dixit illis: Amen dico vobis, quod vos, qui secuti estis me, in regeneratione cum sederit Filius hominis in sede majestatis suæ, sedebitis et vos super sedes duodecim, judicantes duodecim tribus Israël.
+     Jesus autem dixit illis | Amen dico vobis | quod vos, qui secuti estis me | in regeneratione cum sederit Filius hominis in sede majestatis suæ | sedebitis et vos super sedes duodecim | judicantes duodecim tribus Israël
+     amen dico vobis=amen I say to you; secuti estis=you have followed (perf.); in regeneratione=in the regeneration; cum sederit=when shall sit (perf. subj.); filius hominis=the son of man; sede majestatis=seat of majesty; sedebitis=you shall sit (fut.); sedes duodecim=twelve thrones; judicantes=judging (ptc.); tribus Israël=the tribes of Israel
+     → Jesus said to them: Amen I say to you, that you, who have followed me, in the regeneration when the Son of Man shall sit on the seat of his majesty, you also shall sit upon twelve thrones, judging the twelve tribes of Israel.
+
+19:29 Et omnis qui reliquerit domum, vel fratres, aut sorores, aut patrem, aut matrem, aut uxorem, aut filios, aut agros propter nomen meum, centuplum accipiet, et vitam æternam possidebit.
+     Et omnis qui reliquerit domum, vel fratres, aut sorores, aut patrem, aut matrem, aut uxorem, aut filios, aut agros propter nomen meum | centuplum accipiet | et vitam æternam possidebit
+     omnis qui=every one who; reliquerit=shall have left (perf. subj.); propter nomen meum=for my name's sake; centuplum=a hundredfold; accipiet=shall receive (fut.); vitam æternam possidebit=shall possess eternal life
+     → And every one that hath left house, or brethren, or sisters, or father, or mother, or wife, or children, or lands, for my name's sake, shall receive a hundredfold, and shall possess life eternal.
+
+19:30 Multi autem erunt primi novissimi, et novissimi primi.
+     Multi autem erunt primi novissimi | et novissimi primi
+     multi=many; erunt=shall be; primi novissimi=first last; novissimi primi=last first
+     → But many that are first, shall be last: and the last shall be first.
+

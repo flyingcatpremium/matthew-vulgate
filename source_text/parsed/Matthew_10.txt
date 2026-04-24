@@ -1,0 +1,218 @@
+Evangelium secundum Matthæum — Capitulum 10 (parsed)
+
+Format per verse:
+  [ref] Latin original
+        phrase | phrase | phrase       (how the sentence breaks up)
+        word=meaning; ...              (gloss of non-obvious words)
+        → English translation
+-----------------------------------------------------------------
+
+10:1 Et convocatis duodecim discipulis suis, dedit illis potestatem spirituum immundorum, ut ejicerent eos, et curarent omnem languorem, et omnem infirmitatem.
+     Et convocatis duodecim discipulis suis | dedit illis potestatem spirituum immundorum | ut ejicerent eos, et curarent omnem languorem, et omnem infirmitatem
+     convocatis=having called together (perf. ptc. m. abl.); duodecim=twelve (num.); discipulis=disciples (m. abl.); suis=his (m. abl.); dedit=he gave (perf. 3rd sing.); illis=to them (dat.); potestatem=authority (f. acc.); spirituum immundorum=of unclean spirits (gen.); ut=so that; ejicerent=they might cast out (imperf. subj. 3rd pl.); eos=them (m. acc.); curarent=they might heal (imperf. subj. 3rd pl.); languorem=every disease (m. acc.); infirmitatem=every infirmity (f. acc.)
+     → And having called together his twelve disciples, he gave them authority over unclean spirits, so that they might cast them out and heal every disease and every infirmity.
+
+10:2 Duodecim autem Apostolorum nomina sunt hæc. Primus, Simon, qui dicitur Petrus: et Andreas frater ejus,
+     Duodecim autem Apostolorum nomina sunt hæc | Primus, Simon, qui dicitur Petrus | et Andreas frater ejus
+     Duodecim=the twelve (nom.); autem=and; Apostolorum=of the Apostles (gen.); nomina=names (n. nom.); sunt=are (pres. ind. 3rd pl.); hæc=these (n. nom.); Primus=first (m. nom.); Simon=Simon (nom.); qui=who (nom.); dicitur=is called (pres. pass. 3rd sing.); Petrus=Peter (nom.); Andreas=Andrew (nom.); frater=brother (nom.); ejus=his (gen.)
+     → And now the names of the twelve Apostles are these: First, Simon, who is called Peter, and Andrew his brother.
+
+10:3 Jacobus Zebedæi, et Joannes frater ejus, Philippus, et Bartholomæus, Thomas, et Matthæus publicanus, Jacobus Alphæi, et Thaddæus,
+     Jacobus Zebedæi | et Joannes frater ejus | Philippus, et Bartholomæus | Thomas, et Matthæus publicanus | Jacobus Alphæi | et Thaddæus
+     Jacobus=James (nom.); Zebedæi=of Zebedee (gen.); Joannes=John (nom.); frater ejus=his brother (nom.); Philippus=Philip (nom.); Bartholomæus=Bartholomew (nom.); Thomas=Thomas (nom.); Matthæus=Matthew (nom.); publicanus=a tax collector (m. nom.); Alphæi=of Alphaeus (gen.); Thaddæus=Thaddaeus (nom.)
+     → James of Zebedee, and John his brother, Philip, and Bartholomew, Thomas, and Matthew the tax collector, James of Alphaeus, and Thaddaeus.
+
+10:4 Simon Chananæus, et Judas Iscariotes, qui et tradidit eum.
+     Simon Chananæus | et Judas Iscariotes | qui et tradidit eum
+     Simon=Simon (nom.); Chananæus=the Canaanite (m. nom.); Judas=Judas (nom.); Iscariotes=Iscariot (m. nom.); qui=who (nom.); tradidit=betrayed (perf. 3rd sing.); eum=him (m. acc.)
+     → Simon the Canaanite, and Judas Iscariot, who also betrayed him.
+
+10:5 Hos duodecim misit Jesus, præcipiens eis, dicens: In viam gentium ne abieritis, et in civitates Samaritanorum ne intraveritis:
+     Hos duodecim misit Jesus | præcipiens eis, dicens | In viam gentium ne abieritis | et in civitates Samaritanorum ne intraveritis
+     Hos duodecim=these twelve (m. acc.); misit=he sent (perf. 3rd sing.); Jesus=Jesus (nom.); præcipiens=commanding (pres. ptc. m. nom.); eis=to them (dat.); dicens=saying (pres. ptc. m. nom.); In viam=on the way (acc.); gentium=of the Gentiles (gen.); ne abieritis=do not go (pres. subj. 2nd pl. neg.); civitates=to the cities (f. acc.); Samaritanorum=of the Samaritans (gen.); ne intraveritis=do not enter (pres. subj. 2nd pl. neg.)
+     → These twelve Jesus sent out, commanding them, saying: "Do not go on the way of the Gentiles, and do not enter the cities of the Samaritans."
+
+10:6 sed potius ite ad oves quæ perierunt domus Israël.
+     sed potius ite ad oves quæ perierunt domus Israël
+     sed=but; potius=rather (adv.); ite=go (imp. 2nd pl.); ad oves=to the sheep (f. acc.); quæ perierunt=which have perished (perf. 3rd pl.); domus=of the house (gen.); Israël=of Israel (gen.)
+     → But rather go to the lost sheep of the house of Israel.
+
+10:7 Euntes autem prædicate, dicentes: Quia appropinquavit regnum cælorum.
+     Euntes autem prædicate, dicentes | Quia appropinquavit regnum cælorum
+     Euntes=going (pres. ptc. m. nom. pl.); autem=and; prædicate=preach (imp. 2nd pl.); dicentes=saying (pres. ptc. m. nom.); Quia=that (conj.); appropinquavit=has drawn near (perf. 3rd sing.); regnum cælorum=the kingdom of heaven (n. nom.)
+     → And going, preach, saying: "The kingdom of heaven has drawn near."
+
+10:8 Infirmos curate, mortuos suscitate, leprosos mundate, dæmones ejicite: gratis accepistis, gratis date.
+     Infirmos curate | mortuos suscitate | leprosos mundate | dæmones ejicite | gratis accepistis, gratis date
+     Infirmos=the sick (m. acc.); curate=heal (imp. 2nd pl.); mortuos=the dead (m. acc.); suscitate=raise up (imp. 2nd pl.); leprosos=lepers (m. acc.); mundate=cleanse (imp. 2nd pl.); dæmones=demons (m. acc.); ejicite=cast out (imp. 2nd pl.); gratis=freely (adv.); accepistis=you have received (perf. 2nd pl.); date=give (imp. 2nd pl.)
+     → Heal the sick, raise the dead, cleanse lepers, cast out demons; freely you have received, freely give.
+
+10:9 Nolite possidere aurum, neque argentum, neque pecuniam in zonis vestris:
+     Nolite possidere aurum, neque argentum, neque pecuniam | in zonis vestris
+     Nolite possidere=do not acquire/possess (pres. imp. 2nd pl.); aurum=gold (n. acc.); neque=nor; argentum=silver (n. acc.); pecuniam=money (f. acc.); zonis vestris=in your girdles (f. abl.)
+     → Do not acquire gold, nor silver, nor money in your girdles.
+
+10:10 non peram in via, neque duas tunicas, neque calceamenta, neque virgam: dignus enim est operarius cibo suo.
+     non peram in via | neque duas tunicas | neque calceamenta | neque virgam | dignus enim est operarius cibo suo
+     non=not (adv.); peram=a traveling bag (f. acc.); via=on the way (abl.); neque=nor; duas=two (f. acc.); tunicas=tunics (f. acc.); calceamenta=sandals (n. acc.); virgam=a staff (f. acc.); dignus=worthy (m. nom.); enim=for; est operarius=a worker is (pres. ind. 3rd sing.); cibo=of food (m. abl.); suo=his (m. abl.)
+     → Not a traveling bag on the way, nor two tunics, nor sandals, nor a staff; for a worker is worthy of his food.
+
+10:11 In quamcumque autem civitatem aut castellum intraveritis, interrogate, quis in ea dignus sit: et ibi manete donec exeatis.
+     In quamcumque autem civitatem aut castellum intraveritis | interrogate, quis in ea dignus sit | et ibi manete donec exeatis
+     In quamcumque=into whatever (f. acc.); civitatem aut castellum=city or village (n. acc.); intraveritis=you enter (fut. perf. 2nd pl.); interrogate=inquire (imp. 2nd pl.); quis=who (nom.); ea=it (f. abl.); dignus sit=is worthy (pres. subj. 3rd sing.); ibi=there (adv.); manete=remain (imp. 2nd pl.); donec=until; exeatis=you depart (pres. subj. 2nd pl.)
+     → And into whatever city or village you enter, inquire who in it is worthy, and there remain until you depart.
+
+10:12 Intrantes autem in domum, salutate eam, dicentes: Pax huic domui.
+     Intrantes autem in domum | salutate eam, dicentes | Pax huic domui
+     Intrantes=entering (pres. ptc. m. nom. pl.); autem=and; domum=the house (f. acc.); salutate=greet (imp. 2nd pl.); eam=it (f. acc.); dicentes=saying (pres. ptc. m. nom. pl.); Pax=peace (f. nom.); huic domui=to this house (f. dat.)
+     → And entering the house, greet it, saying: "Peace to this house."
+
+10:13 Et siquidem fuerit domus illa digna, veniet pax vestra super eam: si autem non fuerit digna, pax vestra revertetur ad vos.
+     Et siquidem fuerit domus illa digna | veniet pax vestra super eam | si autem non fuerit digna | pax vestra revertetur ad vos
+     siquidem fuerit=if it is (fut. perf. 3rd sing.); domus illa=that house (f. nom.); digna=worthy (f. nom.); veniet=will come (fut. 3rd sing.); pax vestra=your peace (f. nom.); super eam=upon it (f. acc.); si autem non fuerit=but if it is not (fut. perf. 3rd sing.); revertetur=will return (fut. 3rd sing.); ad vos=to you (acc.)
+     → And if that house is worthy, your peace will come upon it; but if it is not worthy, your peace will return to you.
+
+10:14 Et quicumque non receperit vos, neque audierit sermones vestros: exeuntes foras de domo, vel civitate, excutite pulverem de pedibus vestris.
+     Et quicumque non receperit vos | neque audierit sermones vestros | exeuntes foras de domo, vel civitate | excutite pulverem de pedibus vestris
+     quicumque=whoever (nom.); non receperit=does not receive (fut. perf. 3rd sing.); vos=you (m. acc.); neque audierit=nor hears (fut. perf. 3rd sing.); sermones vestros=your words (m. acc.); exeuntes=going out (pres. ptc. m. nom. pl.); foras=outside (adv.); domo=from the house (f. abl.); vel civitate=or from the city (f. abl.); excutite=shake off (imp. 2nd pl.); pulverem=the dust (m. acc.); pedibus vestris=from your feet (m. abl.)
+     → And whoever does not receive you, nor hears your words, going out from that house or city, shake off the dust from your feet.
+
+10:15 Amen dico vobis: Tolerabilius erit terræ Sodomorum et Gomorrhæorum in die judicii, quam illi civitati.
+     Amen dico vobis | Tolerabilius erit terræ Sodomorum et Gomorrhæorum | in die judicii | quam illi civitati
+     Amen=truly (adv.); dico=I say (pres. ind. 1st sing.); vobis=to you (dat.); Tolerabilius erit=it will be more tolerable (fut. 3rd sing. comp.); terræ=for the land (f. dat.); Sodomorum et Gomorrhæorum=of Sodom and Gomorrah (gen.); die=on the day (m. abl.); judicii=of judgment (gen.); quam=than; civitati=for that city (f. dat.)
+     → Truly I say to you, it will be more tolerable for the land of Sodom and Gomorrah on the day of judgment than for that city.
+
+10:16 Ecce ego mitto vos sicut oves in medio luporum. Estote ergo prudentes sicut serpentes, et simplices sicut columbæ.
+     Ecce ego mitto vos sicut oves | in medio luporum | Estote ergo prudentes sicut serpentes | et simplices sicut columbæ
+     Ecce=behold; ego=I (nom.); mitto=I send (pres. ind. 1st sing.); vos=you (m. acc.); sicut oves=like sheep (f. nom.); in medio=in the midst (abl.); luporum=of wolves (gen.); Estote=be (imp. 2nd pl.); ergo=therefore (adv.); prudentes=prudent/wise (m. nom.); serpentes=serpents (m. nom.); simplices=innocent (m. nom.); columbæ=doves (f. nom.)
+     → Behold, I send you like sheep in the midst of wolves. Be therefore prudent as serpents, and innocent as doves.
+
+10:17 Cavete autem ab hominibus. Tradent enim vos in conciliis, et in synagogis suis flagellabunt vos:
+     Cavete autem ab hominibus | Tradent enim vos in conciliis | et in synagogis suis flagellabunt vos
+     Cavete=beware (imp. 2nd pl.); autem=and; ab=from (abl.); hominibus=men (m. abl.); Tradent=will deliver (fut. 3rd pl.); enim=for; vos=you (m. acc.); conciliis=before the councils (m. abl.); synagogis suis=their synagogues (f. abl.); flagellabunt=they will scourge (fut. 3rd pl.); vos=you (m. acc.)
+     → And beware of men. For they will deliver you up before councils, and in their synagogues they will scourge you.
+
+10:18 et ad præsides, et ad reges ducemini propter me in testimonium illis, et gentibus.
+     et ad præsides, et ad reges | ducemini propter me | in testimonium illis, et gentibus
+     ad præsides=before governors (m. acc.); reges=and kings (m. acc.); ducemini=you will be led (fut. pass. 2nd pl.); propter=on account of (acc.); me=me (acc.); testimonium=as a testimony (n. acc.); illis=to them (dat.); gentibus=and to the Gentiles (dat.)
+     → And before governors and kings will you be led on account of me, as a testimony to them and to the Gentiles.
+
+10:19 Cum autem tradent vos, nolite cogitare quomodo, aut quid loquamini: dabitur enim vobis in illa hora, quid loquamini:
+     Cum autem tradent vos | nolite cogitare quomodo, aut quid loquamini | dabitur enim vobis | in illa hora | quid loquamini
+     Cum tradent=when they deliver (fut. 3rd pl.); vos=you (m. acc.); nolite cogitare=do not be anxious (pres. imp. 2nd pl.); quomodo=how (adv.); aut=or; quid=what (n. acc.); loquamini=you may speak (pres. subj. 2nd pl.); dabitur=it will be given (fut. pass. 3rd sing.); vobis=to you (dat.); illa hora=in that hour (f. abl.); loquamini=you should speak (pres. subj. 2nd pl.)
+     → And when they deliver you up, do not be anxious how or what you may speak; for it will be given to you in that hour what you should speak.
+
+10:20 non enim vos estis qui loquimini, sed Spiritus Patris vestri, qui loquitur in vobis.
+     non enim vos estis qui loquimini | sed Spiritus Patris vestri, qui loquitur in vobis
+     non enim=for it is not; vos estis=you (m. nom.); qui loquimini=who speak (pres. ind. 2nd pl.); sed=but; Spiritus Patris vestri=the Spirit of your Father (nom.); qui=who (nom.); loquitur=speaks (pres. ind. 3rd sing.); vobis=in you (abl.)
+     → For it is not you who speak, but the Spirit of your Father, who speaks in you.
+
+10:21 Tradet autem frater fratrem in mortem, et pater filium: et insurgent filii in parentes, et morte eos afficient:
+     Tradet autem frater fratrem in mortem | et pater filium | et insurgent filii in parentes | et morte eos afficient
+     Tradet=will deliver (fut. 3rd sing.); autem=and; frater=brother (nom.); fratrem=brother (m. acc.); mortem=to death (f. acc.); pater=father (nom.); filium=son (m. acc.); insurgent=will rise up (fut. 3rd pl.); filii=children (m. nom.); parentes=parents (m. acc.); morte=with death (f. abl.); eos=them (m. acc.); afficient=they will put to death (fut. 3rd pl.)
+     → And brother will deliver brother to death, and the father the son; and children will rise up against parents and put them to death.
+
+10:22 et eritis odio omnibus propter nomen meum: qui autem perseveraverit usque in finem, hic salvus erit.
+     et eritis odio omnibus propter nomen meum | qui autem perseveraverit usque in finem | hic salvus erit
+     eritis=you will be (fut. 2nd pl.); odio=hated (m. nom.); omnibus=by all (m. abl.); propter=on account of; nomen meum=my name (n. acc.); qui autem perseveraverit=whoever shall persevere (fut. perf. 3rd sing.); usque in=until; finem=the end (m. acc.); hic=this one (m. nom.); salvus erit=will be saved (fut. 3rd sing. m.)
+     → And you will be hated by all on account of my name; but whoever shall persevere until the end, he will be saved.
+
+10:23 Cum autem persequentur vos in civitate ista, fugite in aliam. Amen dico vobis, non consummabitis civitates Israël, donec veniat Filius hominis.
+     Cum autem persequentur vos in civitate ista | fugite in aliam | Amen dico vobis | non consummabitis civitates Israël | donec veniat Filius hominis
+     Cum persequentur=when they persecute (fut. 3rd pl.); vos=you (m. acc.); civitate=in the city (f. abl.); ista=this (f. abl.); fugite=flee (imp. 2nd pl.); aliam=to another (f. acc.); Amen dico vobis=truly I say to you (pres. ind. 1st sing.); non consummabitis=you will not finish (fut. 2nd pl. neg.); civitates=the cities (f. acc.); Israël=of Israel (gen.); donec=until; veniat=comes (pres. subj. 3rd sing.); Filius hominis=the Son of Man (nom.)
+     → And when they persecute you in this city, flee to another. Truly I say to you, you will not finish the cities of Israel until the Son of Man comes.
+
+10:24 Non est discipulus super magistrum, nec servus super dominum suum:
+     Non est discipulus super magistrum | nec servus super dominum suum
+     Non est=is not (pres. ind. 3rd sing.); discipulus=a disciple (m. nom.); super=above (acc.); magistrum=the master (m. acc.); nec=nor; servus=a servant (m. nom.); dominum=the master (m. acc.); suum=his (m. acc.)
+     → A disciple is not above the master, nor a servant above his master.
+
+10:25 sufficit discipulo ut sit sicut magister ejus, et servo, sicut dominus ejus. Si patremfamilias Beelzebub vocaverunt, quanto magis domesticos ejus?
+     sufficit discipulo ut sit sicut magister ejus | et servo, sicut dominus ejus | Si patremfamilias Beelzebub vocaverunt | quanto magis domesticos ejus
+     sufficit=it is sufficient (pres. ind. 3rd sing.); discipulo=for the disciple (m. dat.); ut sit=that he be (pres. subj. 3rd sing.); sicut=as; magister=the master (m. nom.); ejus=his (gen.); servo=for the servant (m. dat.); dominus=the master (m. nom.); Si=if; patremfamilias=the master of the house (m. acc.); Beelzebub=Beelzebub (m. acc.); vocaverunt=they called (perf. 3rd pl.); quanto magis=how much more; domesticos=household members (m. acc.); ejus=his (gen.)
+     → It is sufficient for the disciple to be as his master, and for the servant as his master. If they called the master of the house Beelzebub, how much more will they call his household members that!
+
+10:26 Ne ergo timueritis eos. Nihil enim est opertum, quod non revelabitur: et occultum, quod non scietur.
+     Ne ergo timueritis eos | Nihil enim est opertum, quod non revelabitur | et occultum, quod non scietur
+     Ne timueritis=do not fear (pres. subj. 2nd pl. neg.); ergo=therefore (adv.); eos=them (m. acc.); Nihil=nothing (n. nom.); enim=for; est opertum=is hidden (pres. ind. 3rd sing.); quod=that (n. nom.); non revelabitur=will not be revealed (fut. pass. 3rd sing. neg.); occultum=hidden (n. nom.); quod=that (n. nom.); non scietur=will not be known (fut. pass. 3rd sing. neg.)
+     → Do not fear them therefore. For nothing is hidden which will not be revealed, and nothing concealed which will not be known.
+
+10:27 Quod dico vobis in tenebris, dicite in lumine: et quod in aure auditis, prædicate super tecta.
+     Quod dico vobis in tenebris | dicite in lumine | et quod in aure auditis | prædicate super tecta
+     Quod=what (n. acc.); dico=I say (pres. ind. 1st sing.); vobis=to you (dat.); tenebris=in darkness (f. abl.); dicite=say (imp. 2nd pl.); lumine=in light (n. abl.); aure=in the ear (f. abl.); auditis=you hear (pres. ind. 2nd pl.); prædicate=proclaim (imp. 2nd pl.); super=upon; tecta=the rooftops (n. acc.)
+     → What I say to you in darkness, say in light; and what you hear in the ear, proclaim upon the rooftops.
+
+10:28 Et nolite timere eos qui occidunt corpus, animam autem non possunt occidere: sed potius timete eum, qui potest et animam et corpus perdere in gehennam.
+     Et nolite timere eos qui occidunt corpus | animam autem non possunt occidere | sed potius timete eum | qui potest et animam et corpus perdere in gehennam
+     nolite timere=do not fear (pres. imp. 2nd pl.); eos=those (m. acc.); qui occidunt=who kill (pres. ind. 3rd pl.); corpus=the body (n. acc.); animam=the soul (f. acc.); autem=but; non possunt=are not able (pres. ind. 3rd pl. neg.); occidere=to kill (inf.); sed=but; potius=rather (adv.); timete=fear (imp. 2nd pl.); eum=him (m. acc.); potest=is able (pres. ind. 3rd sing.); perdere=to destroy (inf.); gehennam=in hell (f. acc.)
+     → And do not fear those who kill the body but cannot kill the soul; but rather fear him who is able to destroy both soul and body in hell.
+
+10:29 Nonne duo passeres asse veneunt? et unus ex illis non cadet super terram sine Patre vestro.
+     Nonne duo passeres asse veneunt | et unus ex illis non cadet super terram | sine Patre vestro
+     Nonne=are not (interrogative); duo=two (m. nom.); passeres=sparrows (m. nom.); asse=for a penny (abl.); veneunt=they are sold (pres. ind. 3rd pl.); unus=one (m. nom.); ex illis=of them (gen.); non cadet=will not fall (fut. 3rd sing. neg.); super terram=to the ground (f. acc.); sine=without (abl.); Patre=the Father (m. abl.); vestro=your (m. abl.)
+     → Are not two sparrows sold for a penny? Yet not one of them will fall to the ground without your Father.
+
+10:30 Vestri autem capilli capitis omnes numerati sunt.
+     Vestri autem capilli capitis omnes numerati sunt
+     Vestri=your (m. nom.); autem=and; capilli=hairs (m. nom.); capitis=of the head (gen.); omnes=all (m. nom.); numerati sunt=have been numbered (perf. pass. 3rd pl. m.)
+     → And all the hairs of your head have been numbered.
+
+10:31 Nolite ergo timere: multis passeribus meliores estis vos.
+     Nolite ergo timere | multis passeribus meliores estis vos
+     Nolite timere=do not fear (pres. imp. 2nd pl.); ergo=therefore (adv.); multis=many (m. abl.); passeribus=than sparrows (m. abl.); meliores estis=you are worth more (pres. ind. 2nd pl. m.); vos=you (m. nom.)
+     → Do not fear therefore; you are worth more than many sparrows.
+
+10:32 Omnis ergo qui confitebitur me coram hominibus, confitebor et ego eum coram Patre meo, qui in cælis est.
+     Omnis ergo qui confitebitur me coram hominibus | confitebor et ego eum | coram Patre meo, qui in cælis est
+     Omnis=everyone (m. nom.); ergo=therefore; qui=who (nom.); confitebitur=will confess (fut. dep. 3rd sing.); me=me (acc.); coram hominibus=before men (m. abl.); confitebor=I will confess (fut. dep. 1st sing.); ego=I (nom.); eum=him (m. acc.); coram=before (abl.); Patre meo=my Father (m. abl.); qui in cælis est=who in the heavens is (nom.)
+     → Everyone therefore who will confess me before men, I will confess him before my Father who is in heaven.
+
+10:33 Qui autem negaverit me coram hominibus, negabo et ego eum coram Patre meo, qui in cælis est.
+     Qui autem negaverit me coram hominibus | negabo et ego eum | coram Patre meo, qui in cælis est
+     Qui autem=but whoever (m. nom.); negaverit=denies (fut. perf. 3rd sing.); me=me (acc.); coram hominibus=before men (m. abl.); negabo=I will deny (fut. 1st sing.); ego=I (nom.); eum=him (m. acc.); coram=before (abl.); Patre meo=my Father (m. abl.); qui in cælis est=who in the heavens is (nom.)
+     → But whoever denies me before men, I will deny him before my Father who is in heaven.
+
+10:34 Nolite arbitrari quia pacem venerim mittere in terram: non veni pacem mittere, sed gladium:
+     Nolite arbitrari quia pacem venerim mittere in terram | non veni pacem mittere | sed gladium
+     Nolite arbitrari=do not think (pres. imp. 2nd pl.); quia=that; pacem=peace (f. acc.); venerim=I have come (perf. subj. 1st sing.); mittere=to bring (inf.); terram=to the earth (f. acc.); non veni mittere=I did not come to bring (perf. 1st sing. + inf.); sed=but; gladium=a sword (m. acc.)
+     → Do not think that I have come to bring peace to the earth; I did not come to bring peace, but a sword.
+
+10:35 veni enim separare hominem adversus patrem suum, et filiam adversus matrem suam, et nurum adversus socrum suam:
+     veni enim separare hominem | adversus patrem suum | et filiam adversus matrem suam | et nurum adversus socrum suam
+     veni separare=I have come to separate (perf. 1st sing. + inf.); enim=for; hominem=a man (m. acc.); adversus=against (acc.); patrem=his father (m. acc.); suum=his (m. acc.); filiam=a daughter (f. acc.); matrem=her mother (f. acc.); suam=her (f. acc.); nurum=a daughter-in-law (f. acc.); socrum=her mother-in-law (f. acc.); suam=her (f. acc.)
+     → For I have come to separate a man against his father, and a daughter against her mother, and a daughter-in-law against her mother-in-law.
+
+10:36 et inimici hominis, domestici ejus.
+     et inimici hominis, domestici ejus
+     inimici=enemies (m. nom.); hominis=of a man (gen.); domestici=household members (m. nom.); ejus=his (gen.)
+     → And the enemies of a man will be those of his own household.
+
+10:37 Qui amat patrem aut matrem plus quam me, non est me dignus: et qui amat filium aut filiam super me, non est me dignus.
+     Qui amat patrem aut matrem plus quam me | non est me dignus | et qui amat filium aut filiam super me | non est me dignus
+     Qui amat=whoever loves (pres. ind. 3rd sing.); patrem=father (m. acc.); aut matrem=or mother (f. acc.); plus=more (adv.); quam=than; me=me (acc.); non est=is not (pres. ind. 3rd sing.); dignus=worthy (m. nom.); filium=son (m. acc.); filiam=daughter (f. acc.); super=above/more than (acc.)
+     → Whoever loves father or mother more than me is not worthy of me, and whoever loves son or daughter above me is not worthy of me.
+
+10:38 Et qui non accipit crucem suam, et sequitur me, non est me dignus.
+     Et qui non accipit crucem suam | et sequitur me | non est me dignus
+     qui=who (nom.); non accipit=does not take up (pres. ind. 3rd sing. neg.); crucem suam=his cross (f. acc.); sequitur=follows (pres. ind. 3rd sing.); me=me (acc.); non est me dignus=is not worthy of me (pres. ind. 3rd sing. neg.)
+     → And whoever does not take up his cross and follow me is not worthy of me.
+
+10:39 Qui invenit animam suam, perdet illam: et qui perdiderit animam suam propter me, inveniet eam.
+     Qui invenit animam suam | perdet illam | et qui perdiderit animam suam propter me | inveniet eam
+     Qui invenit=whoever finds (pres. ind. 3rd sing.); animam suam=his life (f. acc.); perdet=will lose (fut. 3rd sing.); illam=it (f. acc.); qui perdiderit=whoever loses (fut. perf. 3rd sing.); propter=for (acc.); me=my sake (acc.); inveniet=will find (fut. 3rd sing.); eam=it (f. acc.)
+     → Whoever finds his life will lose it, and whoever loses his life for my sake will find it.
+
+10:40 Qui recipit vos, me recipit: et qui me recipit, recipit eum qui me misit.
+     Qui recipit vos | me recipit | et qui me recipit | recipit eum qui me misit
+     Qui recipit=whoever receives (pres. ind. 3rd sing.); vos=you (m. acc.); me=me (acc.); eum=him (m. acc.); qui=who (nom.); me misit=sent me (perf. 3rd sing.); misit=sent (perf. 3rd sing.)
+     → Whoever receives you receives me; and whoever receives me receives him who sent me.
+
+10:41 Qui recipit prophetam in nomine prophetæ, mercedem prophetæ accipiet: et qui recipit justum in nomine justi, mercedem justi accipiet.
+     Qui recipit prophetam in nomine prophetæ | mercedem prophetæ accipiet | et qui recipit justum in nomine justi | mercedem justi accipiet
+     Qui recipit=whoever receives (pres. ind. 3rd sing.); prophetam=a prophet (m. acc.); nomine=in the name (abl.); prophetæ=of the prophet (gen.); mercedem=the reward (f. acc.); accipiet=will receive (fut. 3rd sing.); justum=a just man (m. acc.); justi=of the just (gen.)
+     → Whoever receives a prophet in the name of a prophet will receive the reward of a prophet; and whoever receives a just man in the name of a just man will receive the reward of a just man.
+
+10:42 Et quicumque potum dederit uni ex minimis istis calicem aquæ frigidæ tantum in nomine discipuli: amen dico vobis, non perdet mercedem suam.
+     Et quicumque potum dederit uni ex minimis istis | calicem aquæ frigidæ tantum | in nomine discipuli | amen dico vobis | non perdet mercedem suam
+     quicumque=whoever (nom.); potum dederit=gives a drink (fut. perf. 3rd sing.); uni=to one (m. dat.); ex minimis istis=of these least (m. gen.); calicem aquæ=a cup of water (m. acc.); frigidæ=cold (f. gen.); tantum=only (adv.); nomine=in the name (abl.); discipuli=of a disciple (gen.); amen dico vobis=truly I say to you (pres. ind. 1st sing.); non perdet=will not lose (fut. 3rd sing. neg.); mercedem suam=his reward (f. acc.)
+     → And whoever gives a drink to one of these least in the name of a disciple, truly I say to you, will not lose his reward.

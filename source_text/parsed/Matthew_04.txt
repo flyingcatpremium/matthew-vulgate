@@ -1,0 +1,133 @@
+Evangelium secundum Matthæum — Capitulum 4 (parsed)
+
+Format per verse:
+  [ref] Latin original
+        phrase | phrase | phrase       (how the sentence breaks up)
+        word=meaning; ...              (gloss of non-obvious words)
+        → English translation
+-----------------------------------------------------------------
+
+4:1  Tunc Jesus ductus est in desertum a Spiritu, ut tentaretur a diabolo.
+     Tunc Jesus ductus est in desertum | a Spiritu | ut tentaretur a diabolo
+     ductus est=was led (perf. pass.); desertum=the desert (acc.); a spiritu=by the Spirit (abl.); ut tentaretur=that he might be tempted (imp. subj. pass.); a diabolo=by the devil (abl.)
+     → Then Jesus was led into the desert by the Spirit, that he might be tempted by the devil.
+
+4:2  Et cum jejunasset quadraginta diebus, et quadraginta noctibus, postea esuriit.
+     Et cum jejunasset quadraginta diebus, et quadraginta noctibus | postea esuriit
+     cum jejunasset=when he had fasted (plup. subj.); quadraginta diebus et noctibus=forty days and nights (abl.); postea=afterwards (adv.); esuriit=he hungered (perf.)
+     → And when he had fasted forty days and forty nights, afterwards he was hungry.
+
+4:3  Et accedens tentator dixit ei: Si Filius Dei es, dic ut lapides isti panes fiant.
+     Et accedens tentator dixit ei | Si Filius Dei es | dic ut lapides isti panes fiant
+     accedens=coming near (pres. ptc.); tentator=the tempter (nom.); si filius Dei es=if you are the Son of God (pres. subj.); dic=say (imp.); ut lapides isti=that these stones (nom.); panes fiant=might become loaves (pres. subj.)
+     → And the tempter, coming near, said to him: "If you are the Son of God, say that these stones become loaves."
+
+4:4  Qui respondens dixit: Scriptum est: Non in solo pane vivit homo, sed in omni verbo, quod procedit de ore Dei.
+     Qui respondens dixit | Scriptum est | Non in solo pane vivit homo | sed in omni verbo, quod procedit de ore Dei
+     respondens=answering (pres. ptc.); scriptum est=it is written; in solo pane=by bread alone (abl.); vivit=lives (pres.); homo=man (nom.); sed in omni verbo=but by every word (abl.); quod procedit=which proceeds (pres.); de ore Dei=from the mouth of God (abl.)
+     → But he, answering, said: "It is written: 'Man shall not live by bread alone, but by every word that proceeds from the mouth of God.'"
+
+4:5  Tunc assumpsit eum diabolus in sanctam civitatem, et statuit eum super pinnaculum templi,
+     Tunc assumpsit eum diabolus | in sanctam civitatem | et statuit eum super pinnaculum templi
+     assumpsit=took (perf.); eum=him (acc.); sanctam civitatem=the holy city (acc.); statuit=he placed (perf.); super pinnaculum=on the pinnacle/wing (acc.); templi=of the temple (gen.)
+     → Then the devil took him into the holy city, and placed him on the pinnacle of the temple.
+
+4:6  et dixit ei: Si Filius Dei es, mitte te deorsum. Scriptum est enim: Quia angelis suis mandavit de te, et in manibus tollent te, ne forte offendas ad lapidem pedem tuum.
+     et dixit ei | Si Filius Dei es | mitte te deorsum | Scriptum est enim | Quia angelis suis mandavit de te | et in manibus tollent te | ne forte offendas ad lapidem pedem tuum
+     dixit=said; si filius Dei es=if you are the Son of God; mitte te deorsum=cast yourself down (imp.); scriptum est=it is written; quia=that (conj.); angelis suis=to his angels (dat.); mandavit=he commanded (perf.); de te=concerning you (abl.); in manibus tollent=they will bear in their hands (fut.); ne forte offendas=lest you strike (neg. subj.); ad lapidem=against a stone (acc.); pedem tuum=your foot (acc.)
+     → And said to him: "If you are the Son of God, cast yourself down; for it is written that 'He has commanded his angels concerning you, and they shall bear you up in their hands, lest you strike your foot against a stone.'"
+
+4:7  Ait illi Jesus: Rursum scriptum est: Non tentabis Dominum Deum tuum.
+     Ait illi Jesus | Rursum scriptum est | Non tentabis Dominum Deum tuum
+     ait=said (perf.); illi=to him; rursum=again (adv.); scriptum est=it is written; non tentabis=you shall not tempt (fut. 2nd p.); dominum Deum=the Lord God (acc.)
+     → Jesus said to him: "Again it is written: 'You shall not tempt the Lord your God.'"
+
+4:8  Iterum assumpsit eum diabolus in montem excelsum valde: et ostendit ei omnia regna mundi, et gloriam eorum,
+     Iterum assumpsit eum diabolus | in montem excelsum valde | et ostendit ei | omnia regna mundi, et gloriam eorum
+     iterum=again (adv.); assumpsit=took (perf.); montem excelsum valde=a very high mountain (acc.); ostendit=he showed (perf.); ei=to him; omnia regna=all the kingdoms (acc.); mundi=of the world (gen.); gloriam eorum=their glory (acc.)
+     → Again the devil took him on a very high mountain, and showed him all the kingdoms of the world and their glory.
+
+4:9  et dixit ei: Hæc omnia tibi dabo, si cadens adoraveris me.
+     et dixit ei | Hæc omnia tibi dabo | si cadens adoraveris me
+     dixit=said; hæc omnia=all these things (acc.); tibi dabo=I will give you; si cadens adoraveris=if falling down you will have adored (fut. perf. subj.); me=me (acc.)
+     → And said to him: "All these things will I give you, if falling down you will adore me."
+
+4:10 Tunc dicit ei Jesus: Vade Satana: Scriptum est enim: Dominum Deum tuum adorabis, et illi soli servies.
+     Tunc dicit ei Jesus | Vade Satana | Scriptum est enim | Dominum Deum tuum adorabis, et illi soli servies
+     dicit=says (pres.); vade=go/away (imp.); Satana=Satan (voc.); scriptum est enim=for it is written; dominum Deum=the Lord God (acc.); adorabis=you shall adore (fut.); illi soli=to him alone (dat.); servies=you shall serve (fut.)
+     → Then Jesus said to him: "Go, Satan! For it is written: 'The Lord your God you shall adore, and him alone you shall serve.'"
+
+4:11 Tunc reliquit eum diabolus: et ecce angeli accesserunt, et ministrabant ei.
+     Tunc reliquit eum diabolus | et ecce angeli accesserunt | et ministrabant ei
+     reliquit=left (perf.); eum=him (acc.); angeli=angels (nom.); accesserunt=came to him (perf.); ministrabant=were serving (imperf.); ei=to him (dat.)
+     → Then the devil left him, and behold, angels came and ministered to him.
+
+4:12 Cum autem audisset Jesus quod Joannes traditus esset, secessit in Galilæam:
+     Cum autem audisset Jesus | quod Joannes traditus esset | secessit in Galilæam
+     cum audisset=when he had heard (plup. subj.); traditus esset=had been betrayed (plup. subj. pass.); secessit=he departed (perf.); galilæam=Galilee (acc.)
+     → But when Jesus had heard that John had been betrayed, he departed into Galilee.
+
+4:13 et, relicta civitate Nazareth, venit, et habitavit in Capharnaum maritima, in finibus Zabulon et Nephthalim:
+     et, relicta civitate Nazareth | venit | et habitavit in Capharnaum maritima | in finibus Zabulon et Nephthalim
+     relicta civitate=having left the city (abl. absolute); Nazareth=Nazareth (abl.); venit=he came (perf.); habitavit=he dwelt (perf.); Capharnaum maritima=Capernaum by the sea (acc.); finibus=the regions (abl.); Zabulon et Nephthalim=of Zebulun and Naphtali (gen.)
+     → And leaving the city of Nazareth, he came and dwelt in Capernaum by the sea, in the regions of Zebulun and Naphtali.
+
+4:14 ut adimpleretur quod dictum est per Isaiam prophetam:
+     ut adimpleretur | quod dictum est per Isaiam prophetam
+     ut adimpleretur=that it might be fulfilled (imp. subj. pass.); quod dictum est=what was spoken; per Isaiam prophetam=through the prophet Isaiah (acc.)
+     → That it might be fulfilled what was spoken by the prophet Isaiah:
+
+4:15 Terra Zabulon, et terra Nephthalim, via maris trans Jordanem, Galilæa gentium:
+     Terra Zabulon, et terra Nephthalim | via maris trans Jordanem | Galilæa gentium
+     terra=the land (nom.); via maris=the way of the sea (nom.); trans Jordanem=beyond the Jordan (acc.); Galilæa=Galilee (nom.); gentium=of the Gentiles (gen.)
+     → "The land of Zebulun and the land of Naphtali, the way of the sea beyond the Jordan, Galilee of the Gentiles:
+
+4:16 populus, qui sedebat in tenebris, vidit lucem magnam: et sedentibus in regione umbræ mortis, lux orta est eis.
+     populus, qui sedebat in tenebris | vidit lucem magnam | et sedentibus in regione umbræ mortis | lux orta est eis
+     populus=the people (nom.); qui sedebat=who were sitting (imperf.); tenebris=in darkness (abl.); vidit=saw (perf.); lucem magnam=a great light (acc.); sedentibus=sitting (pres. ptc. abl.); regione umbræ mortis=the region of the shadow of death (abl.); lux orta est=light has arisen (perf. pass.); eis=for them (dat.)
+     → The people sitting in darkness saw a great light; and for those sitting in the region of the shadow of death, light has arisen."
+
+4:17 Exinde cœpit Jesus prædicare, et dicere: Pœnitentiam agite: appropinquavit enim regnum cælorum.
+     Exinde cœpit Jesus | prædicare, et dicere | Pœnitentiam agite | appropinquavit enim regnum cælorum
+     exinde=from then on (adv.); cœpit=began (perf.); prædicare=to preach (inf.); dicere=to say (inf.); pœnitentiam agite=do penance (imp.); appropinquavit=has drawn near (perf.); regnum cælorum=the kingdom of heaven (nom.)
+     → From then on Jesus began to preach and to say: "Do penance, for the kingdom of heaven is at hand."
+
+4:18 Ambulans autem Jesus juxta mare Galilææ, vidit duos fratres, Simonem, qui vocatur Petrus, et Andream fratrem ejus, mittentes rete in mare (erant enim piscatores),
+     Ambulans autem Jesus juxta mare Galilææ | vidit duos fratres, Simonem, qui vocatur Petrus, et Andream fratrem ejus | mittentes rete in mare | (erant enim piscatores)
+     ambulans=walking (pres. ptc.); juxta mare=beside the sea (acc.); vidit=he saw; duos fratres=two brothers (m. acc.); simonem=Simon (acc.); qui vocatur=who is called; petrus=Peter; andream=Andrew (acc.); fratrem ejus=his brother (acc.); mittentes=casting (pres. ptc.); rete=a net (acc.); erant enim=for they were; piscatores=fishermen (nom.)
+     → Now as Jesus was walking beside the Sea of Galilee, he saw two brothers: Simon, who is called Peter, and Andrew his brother, casting their net into the sea (for they were fishermen).
+
+4:19 et ait illis: Venite post me, et faciam vos fieri piscatores hominum.
+     et ait illis | Venite post me | et faciam vos fieri piscatores hominum
+     ait=said (perf.); illis=to them; venite=come (imp.); post me=after me; faciam vos fieri=I will make you become (fut. + inf. dep.); piscatores hominum=fishers of men (acc.)
+     → And he said to them: "Come after me, and I will make you become fishers of men."
+
+4:20 At illi continuo relictis retibus secuti sunt eum.
+     At illi continuo | relictis retibus | secuti sunt eum
+     at=but/and; illi=they (nom.); continuo=immediately (adv.); relictis retibus=having left the nets (abl. absolute); secuti sunt=they followed (perf. dep.); eum=him (acc.)
+     → And they at once, leaving their nets, followed him.
+
+4:21 Et procedens inde, vidit alios duos fratres, Jacobum Zebedæi, et Joannem fratrem ejus, in navi cum Zebedæo patre eorum, reficientes retia sua: et vocavit eos.
+     Et procedens inde | vidit alios duos fratres, Jacobum Zebedæi, et Joannem fratrem ejus | in navi cum Zebedæo patre eorum | reficientes retia sua | et vocavit eos
+     procedens=going forth (pres. ptc.); inde=from there; vidit=he saw; alios duos fratres=two other brothers (m. acc.); jacobum Zebedæi=James of Zebedee (acc.); joannem=John (acc.); fratrem ejus=his brother (acc.); navi=in a boat (abl.); cum Zebedæo patre=with Zebedee the father (abl.); reficientes=repairing (pres. ptc.); retia=nets (acc.); vocavit=he called (perf.)
+     → And going forth from there, he saw two other brothers, James of Zebedee and John his brother, in a boat with Zebedee their father, mending their nets, and he called them.
+
+4:22 Illi autem statim relictis retibus et patre, secuti sunt eum.
+     Illi autem statim | relictis retibus et patre | secuti sunt eum
+     illi=they (nom.); statim=immediately (adv.); relictis retibus et patre=having left the nets and father (abl. absolute); secuti sunt=they followed (perf. dep.); eum=him (acc.)
+     → And they at once, leaving the nets and their father, followed him.
+
+4:23 Et circuibat Jesus totam Galilæam, docens in synagogis eorum, et prædicans Evangelium regni: et sanans omnem languorem, et omnem infirmitatem in populo.
+     Et circuibat Jesus totam Galilæam | docens in synagogis eorum | et prædicans Evangelium regni | et sanans omnem languorem, et omnem infirmitatem in populo
+     circuibat=he went about (imperf.); totam Galilæam=all of Galilee (acc.); docens=teaching (pres. ptc.); synagogis eorum=in their synagogues (abl.); prædicans=preaching (pres. ptc.); evangelium=the gospel (acc.); regni=of the kingdom (gen.); sanans=healing (pres. ptc.); omnem languorem=all sickness (m. acc.); infirmitatem=infirmity (f. acc.); in populo=in the people (abl.)
+     → And Jesus went about all of Galilee, teaching in their synagogues, and preaching the gospel of the kingdom; and he healed every sickness and every infirmity in the people.
+
+4:24 Et abiit opinio ejus in totam Syriam, et obtulerunt ei omnes male habentes, variis languoribus, et tormentis comprehensos, et qui dæmonia habebant, et lunaticos, et paralyticos, et curavit eos:
+     Et abiit opinio ejus in totam Syriam | et obtulerunt ei omnes male habentes | variis languoribus, et tormentis comprehensos | et qui dæmonia habebant, et lunaticos, et paralyticos | et curavit eos
+     abiit opinio=the report went out (perf.); ejus=his; totam Syriam=all of Syria (acc.); obtulerunt=they brought (perf.); ei=to him; omnes male habentes=all those suffering illness (m. acc.); variis languoribus=with various sicknesses (abl.); tormentis comprehensos=afflicted with torments (m. acc.); qui dæmonia habebant=who had demons (imperf.); lunaticos=the lunatic/moon-struck (m. acc.); paralyticos=the paralyzed (m. acc.); curavit=he healed (perf.)
+     → And his report went out into all Syria; and they brought to him all those suffering from various diseases and torments, those possessed by demons, the lunatic, and the paralyzed, and he healed them.
+
+4:25 et secutæ sunt eum turbæ multæ de Galilæa, et Decapoli, et de Jerosolymis, et de Judæa, et de trans Jordanem.
+     et secutæ sunt eum turbæ multæ | de Galilæa, et Decapoli, et de Jerosolymis, et de Judæa, et de trans Jordanem
+     secutæ sunt=they followed (perf. dep. f.); turbæ multæ=great crowds (f. nom.); de Galilæa=from Galilee (abl.); decapoli=the Decapolis (abl.); jerosolymis=Jerusalem (abl.); de judæa=from Judea (abl.); de trans Jordanem=from beyond the Jordan (abl.)
+     → And great crowds followed him from Galilee, and the Decapolis, and from Jerusalem, and from Judea, and from beyond the Jordan.

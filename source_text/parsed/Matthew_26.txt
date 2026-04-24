@@ -1,0 +1,383 @@
+Evangelium secundum Matthæum — Capitulum 26 (parsed)
+
+Format per verse:
+  [ref] Latin original
+        phrase | phrase | phrase       (how the sentence breaks up)
+        word=meaning; ...              (gloss of non-obvious words)
+        → English translation
+-----------------------------------------------------------------
+
+26:1  Et factum est: cum consummasset Jesus sermones hos omnes, dixit discipulis suis:
+      Et factum est | cum consummasset Jesus sermones hos omnes | dixit discipulis suis
+      factum est=it happened; cum consummasset=when he had finished; sermones=discourses/words; dixit=he said
+      → And it came to pass, when Jesus had finished all these discourses, he said to his disciples:
+
+26:2  Scitis quia post biduum Pascha fiet, et Filius hominis tradetur ut crucifigatur.
+      Scitis quia post biduum Pascha fiet | et Filius hominis tradetur ut crucifigatur
+      scitis=you know; post biduum=after two days; Pascha=the Passover; fiet=will be; tradetur=will be handed over/betrayed; ut crucifigatur=so that he might be crucified
+      → You know that after two days the Passover will be, and the Son of Man will be betrayed to be crucified.
+
+26:3  Tunc congregati sunt principes sacerdotum, et seniores populi, in atrium principis sacerdotum, qui dicebatur Caiphas:
+      Tunc congregati sunt principes sacerdotum, et seniores populi | in atrium principis sacerdotum | qui dicebatur Caiphas
+      congregati sunt=were gathered; principes sacerdotum=chief priests; seniores=elders; atrium=courtyard; qui dicebatur=who was called
+      → Then the chief priests and elders of the people were gathered together in the courtyard of the high priest, who was called Caiaphas:
+
+26:4  et consilium fecerunt ut Jesum dolo tenerent, et occiderent.
+      et consilium fecerunt | ut Jesum dolo tenerent, et occiderent
+      consilium fecerunt=they took counsel; dolo=by deceit; tenerent=they might seize; occiderent=they might kill
+      → and they took counsel so that they might seize Jesus by deceit and kill him.
+
+26:5  Dicebant autem: Non in die festo, ne forte tumultus fieret in populo.
+      Dicebant autem | Non in die festo | ne forte tumultus fieret in populo
+      dicebant=they said; in die festo=on a feast day; ne forte=lest perhaps; tumultus fieret=a tumult might arise; populo=among the people
+      → But they said: Not on the feast day, lest there be a tumult among the people.
+
+26:6  Cum autem Jesus esset in Bethania in domo Simonis leprosi,
+      Cum autem Jesus esset in Bethania | in domo Simonis leprosi
+      cum esset=when he was; Bethania=Bethany; domo=house; leprosi=the leper (gen.)
+      → Now when Jesus was in Bethany, in the house of Simon the leper,
+
+26:7  accessit ad eum mulier habens alabastrum unguenti pretiosi, et effudit super caput ipsius recumbentis.
+      accessit ad eum mulier habens alabastrum unguenti pretiosi | et effudit super caput ipsius recumbentis
+      accessit=there came; mulier=a woman; alabastrum=alabaster jar; unguenti=of ointment; pretiosi=precious (gen.); effudit=she poured; super caput=upon the head; ipsius=his; recumbentis=reclining (gen.)
+      → there came to him a woman having an alabaster jar of precious ointment, and poured it upon his head as he reclined.
+
+26:8  Videntes autem discipuli, indignati sunt, dicentes: Ut quid perditio hæc?
+      Videntes autem discipuli | indignati sunt, dicentes | Ut quid perditio hæc
+      videntes=seeing; discipuli=disciples; indignati sunt=were indignant; dicentes=saying; ut quid=why; perditio=waste
+      → But the disciples, seeing it, were indignant, saying: Why this waste?
+
+26:9  potuit enim istud venundari multo, et dari pauperibus.
+      potuit enim istud venundari multo | et dari pauperibus
+      potuit=it could have been; venundari=sold; multo=for much; dari=given; pauperibus=to the poor
+      → For this could have been sold for much and given to the poor.
+
+26:10 Sciens autem Jesus, ait illis: Quid molesti estis huic mulieri? opus enim bonum operata est in me.
+      Sciens autem Jesus | ait illis | Quid molesti estis huic mulieri | opus enim bonum operata est in me
+      sciens=knowing; ait=said; molesti estis=are you troubling; mulieri=the woman (dat.); opus bonum=a good work; operata est=she has done
+      → But Jesus, knowing it, said to them: Why do you trouble this woman? For she has done a good work toward me.
+
+26:11 Nam semper pauperes habetis vobiscum: me autem non semper habetis.
+      Nam semper pauperes habetis vobiscum | me autem non semper habetis
+      nam=for; semper=always; pauperes=the poor; vobiscum=with you; autem=but
+      → For the poor you always have with you; but me you do not always have.
+
+26:12 Mittens enim hæc unguentum hoc in corpus meum, ad sepeliendum me fecit.
+      Mittens enim hæc unguentum hoc in corpus meum | ad sepeliendum me fecit
+      mittens=pouring; hæc=this (nom. fem.); unguentum=ointment; corpus meum=my body; ad sepeliendum=for the burying; fecit=did/has done
+      → For in pouring this ointment upon my body, she did it for my burial.
+
+26:13 Amen dico vobis, ubicumque prædicatum fuerit hoc Evangelium in toto mundo, dicetur et quod hæc fecit in memoriam ejus.
+      Amen dico vobis | ubicumque prædicatum fuerit hoc Evangelium in toto mundo | dicetur et quod hæc fecit in memoriam ejus
+      amen=verily; dico=I say; ubicumque=wherever; prædicatum fuerit=shall be preached; in toto mundo=in the whole world; dicetur=it shall be told; hæc fecit=she has done this; in memoriam ejus=in memory of him
+      → Amen I say to you, wherever this Gospel shall be preached in the whole world, that also which she hath done shall be told in memory of her.
+
+26:14 Tunc abiit unus de duodecim, qui dicebatur Judas Iscariotes, ad principes sacerdotum:
+      Tunc abiit unus de duodecim | qui dicebatur Judas Iscariotes | ad principes sacerdotum
+      abiit=went; unus de duodecim=one of the twelve; dicebatur=was called; ad=to
+      → Then one of the twelve, who was called Judas Iscariot, went to the chief priests:
+
+26:15 et ait illis: Quid vultis mihi dare, et ego vobis eum tradam? At illi constituerunt ei triginta argenteos.
+      et ait illis | Quid vultis mihi dare | et ego vobis eum tradam | At illi constituerunt ei triginta argenteos
+      ait=said; vultis=do you wish; dare=to give; tradam=I will hand over; at=and; constituerunt=they agreed/settled; triginta argenteos=thirty pieces of silver
+      → and said to them: What will you give me, and I will deliver him to you? But they appointed him thirty pieces of silver.
+
+26:16 Et exinde quærebat opportunitatem ut eum traderet.
+      Et exinde quærebat opportunitatem | ut eum traderet
+      exinde=thenceforward; quærebat=he sought; opportunitatem=an opportunity; traderet=he might hand over
+      → And from that time he sought an opportunity to betray him.
+
+26:17 Prima autem die azymorum accesserunt discipuli ad Jesum, dicentes: Ubi vis paremus tibi comedere Pascha?
+      Prima autem die azymorum | accesserunt discipuli ad Jesum | dicentes | Ubi vis paremus tibi comedere Pascha
+      prima die azymorum=on the first day of unleavened bread; accesserunt=came; dicentes=saying; ubi vis=where do you wish; paremus=shall we prepare; comedere=to eat
+      → Now on the first day of unleavened bread the disciples came to Jesus, saying: Where wilt thou that we prepare for thee to eat the Passover?
+
+26:18 At Jesus dixit: Ite in civitatem ad quemdam, et dicite ei: Magister dicit: Tempus meum prope est, apud te facio Pascha cum discipulis meis.
+      At Jesus dixit | Ite in civitatem ad quemdam | et dicite ei | Magister dicit: Tempus meum prope est | apud te facio Pascha cum discipulis meis
+      ite=go; civitatem=city; quemdam=a certain man; dicite=tell; magister=master; dicit=says; tempus=time; prope est=is near; apud te=at your house; facio=I will keep
+      → But Jesus said: Go into the city to a certain man, and say to him: The Master saith: My time is nigh; with thee I will keep the Passover with my disciples.
+
+26:19 Et fecerunt discipuli sicut constituit illis Jesus, et paraverunt Pascha.
+      Et fecerunt discipuli sicut constituit illis Jesus | et paraverunt Pascha
+      fecerunt=did; sicut constituit=as he appointed; paraverunt=they prepared; pascha=the Passover
+      → And the disciples did as Jesus appointed to them, and they prepared the Passover.
+
+26:20 Vespere autem facto, discumbebat cum duodecim discipulis suis.
+      Vespere autem facto | discumbebat cum duodecim discipulis suis
+      vespere=in the evening; facto=being made; discumbebat=he reclined; cum=with; duodecim=twelve
+      → But when evening was come, he sat down with his twelve disciples.
+
+26:21 Et edentibus illis, dixit: Amen dico vobis, quia unus vestrum me traditurus est.
+      Et edentibus illis | dixit | Amen dico vobis | quia unus vestrum me traditurus est
+      edentibus=eating; illis=them; dico=I say; unus vestrum=one of you; traditurus est=will betray
+      → And whilst they were eating, he said: Amen I say to you, that one of you is about to betray me.
+
+26:22 Et contristati valde, cœperunt singuli dicere: Numquid ego sum Domine?
+      Et contristati valde | cœperunt singuli dicere | Numquid ego sum Domine
+      contristati=grieved; valde=greatly; cœperunt=they began; singuli=each one; dicere=to say; numquid ego sum=am I (the one), Lord?
+      → And being very much troubled, each of them began to say: Is it I, Lord?
+
+26:23 At ipse respondens, ait: Qui intingit mecum manum in paropside, hic me tradet.
+      At ipse respondens | ait | Qui intingit mecum manum in paropside | hic me tradet
+      ipse=he himself; respondens=answering; ait=said; qui intingit=he who dips; mecum=with me; manum=his hand; paropside=the dish (abl.); hic=he; tradet=will betray
+      → But he answering said: He that dippeth his hand with me in the dish, he shall betray me.
+
+26:24 Filius quidem hominis vadit, sicut scriptum est de illo: væ autem homini illi, per quem Filius hominis tradetur! bonum erat ei, si natus non fuisset homo ille.
+      Filius quidem hominis vadit | sicut scriptum est de illo | væ autem homini illi | per quem Filius hominis tradetur | bonum erat ei | si natus non fuisset homo ille
+      filius hominis=the Son of Man; quidem=indeed; vadit=goes; sicut scriptum est=as it is written; de illo=concerning him; væ=woe; per quem=through whom; tradetur=will be betrayed; bonum erat=it would have been good; natus non fuisset=had not been born
+      → The Son of Man indeed goeth, as it is written of him; but woe to that man by whom the Son of Man shall be betrayed! It were better for him if that man had not been born.
+
+26:25 Respondens autem Judas, qui tradidit eum, dixit: Numquid ego sum Rabbi? Ait illi: Tu dixisti.
+      Respondens autem Judas | qui tradidit eum | dixit | Numquid ego sum Rabbi | Ait illi | Tu dixisti
+      respondens=answering; judas=Judas; tradidit=who betrayed; numquid ego sum=am I, Rabbi?; ait=said; tu dixisti=thou hast said it
+      → Then Judas that betrayed him answered and said: Am I he, Rabbi? He said to him: Thou hast said it.
+
+26:26 Cœnantibus autem eis, accepit Jesus panem, et benedixit, ac fregit, deditque discipulis suis, et ait: Accipite, et comedite: hoc est corpus meum.
+      Cœnantibus autem eis | accepit Jesus panem | et benedixit, ac fregit, deditque discipulis suis | et ait | Accipite, et comedite | hoc est corpus meum
+      cœnantibus=while they were eating; eis=them; accepit=he took; panem=bread; benedixit=he blessed; fregit=he broke; deditque=and gave; ait=said; accipite=take; comedite=eat; corpus meum=my body
+      → And whilst they were eating, Jesus took bread, and blessed, and broke, and gave to his disciples, and said: Take ye and eat; this is my body.
+
+26:27 Et accipiens calicem, gratias egit: et dedit illis, dicens: Bibite ex hoc omnes.
+      Et accipiens calicem | gratias egit | et dedit illis | dicens | Bibite ex hoc omnes
+      accipiens=taking; calicem=the cup; gratias egit=he gave thanks; dedit=he gave; bibite=drink; ex hoc=of this; omnes=all
+      → And taking the cup, he gave thanks, and gave it to them, saying: Drink ye all of this.
+
+26:28 Hic est enim sanguis meus novi testamenti, qui pro multis effundetur in remissionem peccatorum.
+      Hic est enim sanguis meus | novi testamenti | qui pro multis effundetur | in remissionem peccatorum
+      hic est=this is; sanguis=blood; meus=my; novi testamenti=of the new covenant (gen.); qui=which; pro multis=for many; effundetur=shall be shed; in remissionem=for the remission; peccatorum=of sins
+      → For this is my blood of the new testament, which shall be shed for many unto remission of sins.
+
+26:29 Dico autem vobis: non bibam amodo de hoc genimine vitis usque in diem illum, cum illud bibam vobiscum novum in regno Patris mei.
+      Dico autem vobis | non bibam amodo de hoc genimine vitis | usque in diem illum | cum illud bibam vobiscum novum in regno Patris mei
+      dico=I say; autem=but; amodo=henceforth; genimine vitis=fruit of the vine (abl.); usque in=until; illum diem=that day; bibam=I shall drink; vobiscum=with you; novum=new; regno=kingdom (abl.); patris mei=my Father (gen.)
+      → But I say to you, I will not drink of this fruit of the vine until that day when I shall drink it with you new in the kingdom of my Father.
+
+26:30 Et hymno dicto, exierunt in montem Oliveti.
+      Et hymno dicto | exierunt in montem Oliveti
+      hymno dicto=a hymn having been sung; exierunt=they went out; in montem Oliveti=to the Mount of Olives
+      → And a hymn being sung, they went out to the Mount of Olives.
+
+26:31 Tunc dicit illis Jesus: Omnes vos scandalum patiemini in me in ista nocte. Scriptum est enim: Percutiam pastorem, et dispergentur oves gregis.
+      Tunc dicit illis Jesus | Omnes vos scandalum patiemini in me in ista nocte | Scriptum est enim | Percutiam pastorem, et dispergentur oves gregis
+      dicit=said; scandalum patiemini=shall be scandalized/fall away; in me=in me; ista nocte=this night; scriptum est=it is written; percutiam=I will strike; pastorem=the shepherd; dispergentur=shall be scattered; oves gregis=the sheep of the flock
+      → Then Jesus said to them: All of you shall be scandalized in me this night. For it is written: I will strike the shepherd, and the sheep of the flock shall be scattered.
+
+26:32 Postquam autem resurrexero, præcedam vos in Galilæam.
+      Postquam autem resurrexero | præcedam vos in Galilæam
+      postquam=after; resurrexero=I am risen; præcedam=I will go before; vos=you; galilæam=Galilee (acc.)
+      → But after I shall be risen again, I will go before you into Galilee.
+
+26:33 Respondens autem Petrus, ait illi: Et si omnes scandalizati fuerint in te, ego numquam scandalizabor.
+      Respondens autem Petrus | ait illi | Et si omnes scandalizati fuerint in te | ego numquam scandalizabor
+      respondens=answering; petrus=Peter; ait=said; si omnes=if all; scandalizati fuerint=shall be scandalized; numquam=never; scandalizabor=shall I be scandalized
+      → But Peter answering said to him: Although all shall be scandalized in thee, I will never be scandalized.
+
+26:34 Ait illi Jesus: Amen dico tibi, quia in hac nocte, antequam gallus cantet, ter me negabis.
+      Ait illi Jesus | Amen dico tibi | quia in hac nocte | antequam gallus cantet | ter me negabis
+      ait=said; amen dico tibi=verily I say to thee; hac nocte=this night; antequam=before; gallus cantet=the cock crow; ter=three times; negabis=thou shalt deny
+      → Jesus said to him: Amen I say to thee, that in this night before the cock crow, thou shalt deny me thrice.
+
+26:35 Ait illi Petrus: Etiamsi oportuerit me mori tecum, non te negabo. Similiter et omnes discipuli dixerunt.
+      Ait illi Petrus | Etiamsi oportuerit me mori tecum | non te negabo | Similiter et omnes discipuli dixerunt
+      ait=said; petrus=Peter; etiamsi=even if; oportuerit=it shall be necessary; mori=to die; tecum=with thee; negabo=I will deny; similiter=likewise; omnes discipuli=all the disciples
+      → Peter said to him: Even though I should have to die with thee, I will not deny thee. And in like manner all the disciples said the same.
+
+26:36 Tunc venit Jesus cum illis in villam, quæ dicitur Gethsemani, et dixit discipulis suis: Sedete hic donec vadam illuc, et orem.
+      Tunc venit Jesus cum illis | in villam, quæ dicitur Gethsemani | et dixit discipulis suis | Sedete hic donec vadam illuc, et orem
+      venit=came; cum illis=with them; villam=a place/village; quæ dicitur=which is called; gethsemani=Gethsemane; sedete=sit; hic=here; donec vadam=until I go; illuc=there; orem=I may pray
+      → Then Jesus came with them into a village called Gethsemane, and he said to his disciples: Sit you here, till I go yonder and pray.
+
+26:37 Et assumpto Petro, et duobus filiis Zebedæi, cœpit contristari et mœstus esse.
+      Et assumpto Petro | et duobus filiis Zebedæi | cœpit contristari et mœstus esse
+      assumpto=taking along; petro=Peter (abl.); duobus filiis=two sons (abl.); zebedæi=of Zebedee (gen.); cœpit=he began; contristari=to be sad; mœstus esse=to be sorrowful
+      → And taking with him Peter and the two sons of Zebedee, he began to grow sorrowful and to be sad.
+
+26:38 Tunc ait illis: Tristis est anima mea usque ad mortem: sustinete hic, et vigilate mecum.
+      Tunc ait illis | Tristis est anima mea usque ad mortem | sustinete hic, et vigilate mecum
+      ait=said; tristis est=is sorrowful; anima mea=my soul; usque ad mortem=unto death; sustinete=wait; vigilate=watch; mecum=with me
+      → Then he said to them: My soul is sorrowful even unto death; stay you here, and watch with me.
+
+26:39 Et progressus pusillum, procidit in faciem suam, orans, et dicens: Pater mi, si possibile est, transeat a me calix iste: verumtamen non sicut ego volo, sed sicut tu.
+      Et progressus pusillum | procidit in faciem suam | orans, et dicens | Pater mi | si possibile est, transeat a me calix iste | verumtamen non sicut ego volo, sed sicut tu
+      progressus=going forward; pusillum=a little; procidit=he fell; in faciem suam=on his face; orans=praying; pater mi=my Father; si possibile est=if it be possible; transeat=let pass; calix iste=this cup; verumtamen=nevertheless; volo=I will; tu=thou
+      → And going forward a little, he fell upon his face, praying, and saying: My Father, if it be possible, let this cup pass from me; nevertheless, not as I will, but as thou wilt.
+
+26:40 Et venit ad discipulos suos, et invenit eos dormientes, et dicit Petro: Sic non potuistis una hora vigilare mecum?
+      Et venit ad discipulos suos | et invenit eos dormientes | et dicit Petro | Sic non potuistis una hora vigilare mecum
+      venit=came; invenit=he found; dormientes=sleeping; dicit=said; sic=thus; non potuistis=were ye not able; una hora=one hour; vigilare=to watch; mecum=with me
+      → And he came to his disciples and found them sleeping, and he said to Peter: So could you not watch one hour with me?
+
+26:41 Vigilate, et orate ut non intretis in tentationem. Spiritus quidem promptus est, caro autem infirma.
+      Vigilate, et orate | ut non intretis in tentationem | Spiritus quidem promptus est | caro autem infirma
+      vigilate=watch; orate=pray; ut non intretis=that ye enter not; tentationem=temptation; spiritus=the spirit; promptus=willing; caro=the flesh; infirma=weak
+      → Watch ye, and pray that ye enter not into temptation. The spirit indeed is willing, but the flesh is weak.
+
+26:42 Iterum secundo abiit, et oravit, dicens: Pater mi, si non potest hic calix transire nisi bibam illum, fiat voluntas tua.
+      Iterum secundo abiit | et oravit, dicens | Pater mi | si non potest hic calix transire nisi bibam illum | fiat voluntas tua
+      iterum=again; secundo=a second time; abiit=went; oravit=he prayed; dicens=saying; pater mi=my Father; si non potest=if this cup cannot; transire=pass; nisi bibam=unless I drink; illum=it; fiat voluntas tua=thy will be done
+      → Again the second time, he went and prayed, saying: My Father, if this cup cannot pass away unless I drink it, thy will be done.
+
+26:43 Et venit iterum, et invenit eos dormientes: erant enim oculi eorum gravati.
+      Et venit iterum | et invenit eos dormientes | erant enim oculi eorum gravati
+      venit iterum=came again; invenit=he found; dormientes=sleeping; erant=were; oculi eorum=their eyes; gravati=heavy
+      → And he came again and found them sleeping; for their eyes were heavy.
+
+26:44 Et relictis illis, iterum abiit, et oravit tertio, eumdem sermonem dicens.
+      Et relictis illis | iterum abiit | et oravit tertio | eumdem sermonem dicens
+      relictis=leaving; illis=them; iterum=again; abiit=went; oravit tertio=he prayed a third time; eumdem sermonem=the same words (acc.); dicens=saying
+      → And leaving them, he went again and prayed the third time, saying the same words.
+
+26:45 Tunc venit ad discipulos suos, et dicit illis: Dormite jam, et requiescite: ecce appropinquavit hora, et Filius hominis tradetur in manus peccatorum.
+      Tunc venit ad discipulos suos | et dicit illis | Dormite jam, et requiescite | ecce appropinquavit hora | et Filius hominis tradetur in manus peccatorum
+      venit=came; dicit=said; dormite jam=sleep now; requiescite=and rest; ecce=behold; appropinquavit=has drawn nigh; hora=the hour; tradetur=shall be delivered; manus=the hands; peccatorum=of sinners
+      → Then he came to his disciples and said to them: Sleep now and rest; behold, the hour is at hand, and the Son of Man shall be betrayed into the hands of sinners.
+
+26:46 Surgite, eamus: ecce appropinquavit qui me tradet.
+      Surgite, eamus | ecce appropinquavit qui me tradet
+      surgite=rise; eamus=let us go; ecce=behold; appropinquavit=has drawn nigh; qui me tradet=he who will betray me
+      → Rise, let us go; behold, he is at hand that will betray me.
+
+26:47 Adhuc eo loquente, ecce Judas unus de duodecim venit, et cum eo turba multa cum gladiis et fustibus, missi a principibus sacerdotum, et senioribus populi.
+      Adhuc eo loquente | ecce Judas unus de duodecim venit | et cum eo turba multa cum gladiis et fustibus | missi a principibus sacerdotum, et senioribus populi
+      adhuc eo loquente=while he was yet speaking; ecce=behold; judas=Judas; unus de duodecim=one of the twelve; cum eo=with him; turba multa=a great multitude; gladiis=with swords; fustibus=and clubs; missi=sent; a principibus=by the chief priests; senioribus populi=elders of the people
+      → While he was yet speaking, behold Judas, one of the twelve, came, and with him a great multitude with swords and clubs, sent from the chief priests and elders of the people.
+
+26:48 Qui autem tradidit eum, dedit illis signum, dicens: Quemcumque osculatus fuero, ipse est, tenete eum.
+      Qui autem tradidit eum | dedit illis signum | dicens | Quemcumque osculatus fuero | ipse est | tenete eum
+      qui tradidit=he who betrayed; dedit=gave; signum=a sign; quemcumque osculatus fuero=whomsoever I shall kiss; ipse est=that is he; tenete=hold; eum=him
+      → Now he that betrayed him gave them a sign, saying: Whomsoever I shall kiss, that is he; hold him fast.
+
+26:49 Et confestim accedens ad Jesum, dixit: Ave Rabbi. Et osculatus est eum.
+      Et confestim accedens ad Jesum | dixit | Ave Rabbi | Et osculatus est eum
+      confestim=forthwith; accedens=approaching; ave=hail; rabbi=Rabbi; osculatus est=he kissed
+      → And immediately coming to Jesus, he said: Hail, Rabbi. And he kissed him.
+
+26:50 Dixitque illi Jesus: Amice, ad quid venisti? Tunc accesserunt, et manus injecerunt in Jesum, et tenuerunt eum.
+      Dixitque illi Jesus | Amice, ad quid venisti | Tunc accesserunt | et manus injecerunt in Jesum | et tenuerunt eum
+      dixitque=and said; amice=friend; ad quid venisti=why hast thou come; accesserunt=they came; manus injecerunt=laid hands; tenuerunt=seized
+      → And Jesus said to him: Friend, whereto art thou come? Then they came up and laid hands on Jesus and held him.
+
+26:51 Et ecce unus ex his qui erant cum Jesu, extendens manum, exemit gladium suum, et percutiens servum principis sacerdotum amputavit auriculam ejus.
+      Et ecce unus ex his qui erant cum Jesu | extendens manum | exemit gladium suum | et percutiens servum principis sacerdotum | amputavit auriculam ejus
+      ecce=behold; unus ex his=one of those; extendens manum=putting forth his hand; exemit=drew; gladium=his sword; percutiens=striking; servum=the servant; principis sacerdotum=of the high priest; amputavit=he cut off; auriculam=the ear
+      → And behold one of them that were with Jesus, stretching forth his hand, drew out his sword, and striking the servant of the high priest, cut off his ear.
+
+26:52 Tunc ait illi Jesus: Converte gladium tuum in locum suum: omnes enim, qui acceperint gladium, gladio peribunt.
+      Tunc ait illi Jesus | Converte gladium tuum in locum suum | omnes enim, qui acceperint gladium | gladio peribunt
+      ait=said; converte=put back; gladium=thy sword; locum suum=its place; omnes qui acceperint=all who take; gladio peribunt=shall perish by the sword
+      → Then Jesus said to him: Put up again thy sword into its place; for all that take the sword shall perish with the sword.
+
+26:53 An putas, quia non possum rogare patrem meum, et exhibebit mihi modo plusquam duodecim legiones angelorum?
+      An putas | quia non possum rogare patrem meum | et exhibebit mihi modo plusquam duodecim legiones angelorum
+      an putas=dost thou think; non possum rogare=I cannot ask; patrem meum=my Father; exhibebit=will furnish; mihi=to me; modo=now; plusquam=more than; duodecim legiones=twelve legions; angelorum=of angels
+      → Thinkest thou that I cannot ask my Father, and he will furnish me now more than twelve legions of angels?
+
+26:54 Quomodo ergo implebuntur Scripturæ, quia sic oportet fieri?
+      Quomodo ergo implebuntur Scripturæ | quia sic oportet fieri
+      quomodo=how; ergo=then; implebuntur=shall be fulfilled; scripturæ=the Scriptures; sic oportet=thus it must; fieri=be done
+      → How then shall the Scriptures be fulfilled, that so it must be done?
+
+26:55 In illa hora dixit Jesus turbis: Tamquam ad latronem existis cum gladiis et fustibus comprehendere me: quotidie apud vos sedebam docens in templo, et non me tenuistis.
+      In illa hora dixit Jesus turbis | Tamquam ad latronem existis cum gladiis et fustibus comprehendere me | quotidie apud vos sedebam docens in templo | et non me tenuistis
+      in illa hora=in that hour; turbis=to the multitudes; tamquam ad latronem=as against a robber; existis=have ye come; cum gladiis=with swords; fustibus=and clubs; comprehendere=to seize; quotidie=daily; apud vos=among you; sedebam docens=I sat teaching; in templo=in the temple; tenuistis=ye seized
+      → In that hour Jesus said to the multitudes: You have come out as against a robber with swords and clubs to seize me; daily I sat teaching in the temple, and you did not lay hold on me.
+
+26:56 Hoc autem totum factum est, ut adimplerentur Scripturæ prophetarum. Tunc discipuli omnes, relicto eo, fugerunt.
+      Hoc autem totum factum est | ut adimplerentur Scripturæ prophetarum | Tunc discipuli omnes | relicto eo | fugerunt
+      hoc totum factum est=all this was done; ut adimplerentur=that the Scriptures might be fulfilled; scripturæ prophetarum=of the prophets; relicto eo=having left him; fugerunt=fled
+      → But all this was done, that the Scriptures of the prophets might be fulfilled. Then all the disciples, leaving him, fled.
+
+26:57 At illi tenentes Jesum, duxerunt ad Caipham principem sacerdotum, ubi scribæ et seniores convenerant.
+      At illi tenentes Jesum | duxerunt ad Caipham principem sacerdotum | ubi scribæ et seniores convenerant
+      illi tenentes=they that held; duxerunt=led; caipham=Caiaphas (acc.); principem sacerdotum=the high priest; ubi=where; scribæ=the scribes; seniores=elders; convenerant=were gathered together
+      → But they that held Jesus led him away to Caiaphas the high priest, where the scribes and elders were gathered together.
+
+26:58 Petrus autem sequebatur eum a longe, usque in atrium principis sacerdotum. Et ingressus intro, sedebat cum ministris, ut videret finem.
+      Petrus autem sequebatur eum a longe | usque in atrium principis sacerdotum | Et ingressus intro | sedebat cum ministris | ut videret finem
+      petrus=Peter; sequebatur=followed; a longe=afar off; atrium=the courtyard; ingressus intro=having entered in; sedebat=he sat; cum ministris=with the servants; videret=he might see; finem=the end/issue
+      → But Peter followed him afar off, even to the courtyard of the high priest. And going in, he sat with the servants, that he might see the end.
+
+26:59 Principes autem sacerdotum, et omne concilium, quærebant falsum testimonium contra Jesum, ut eum morti traderent:
+      Principes autem sacerdotum, et omne concilium | quærebant falsum testimonium contra Jesum | ut eum morti traderent
+      principes sacerdotum=the chief priests; omne concilium=the whole council; quærebant=sought; falsum testimonium=false witness; contra=against; ut morti traderent=that they might deliver him to death
+      → But the chief priests and the whole council sought false witness against Jesus, that they might put him to death:
+
+26:60 et non invenerunt, cum multi falsi testes accessissent. Novissime autem venerunt duo falsi testes,
+      et non invenerunt | cum multi falsi testes accessissent | Novissime autem venerunt duo falsi testes
+      non invenerunt=found it not; cum multi=though many; falsi testes=false witnesses; accessissent=had come; novissime=at last/finally; venerunt=came
+      → and found none; though many false witnesses came. But at last two false witnesses came,
+
+26:61 et dixerunt: Hic dixit: Possum destruere templum Dei, et post triduum reædificare illud.
+      et dixerunt | Hic dixit | Possum destruere templum Dei | et post triduum reædificare illud
+      dixerunt=said; hic dixit=this one said; possum=I can; destruere=to destroy; templum dei=the temple of God; post triduum=after three days; reædificare=to rebuild; illud=it
+      → and said: This one said: I can destroy the temple of God, and after three days rebuild it.
+
+26:62 Et surgens princeps sacerdotum, ait illi: Nihil respondes ad ea, quæ isti adversum te testificantur?
+      Et surgens princeps sacerdotum | ait illi | Nihil respondes | ad ea, quæ isti adversum te testificantur
+      surgens=rising up; princeps sacerdotum=the high priest; nihil respondes=answerest thou nothing; ad ea=to these things; quæ isti=which these; adversum te=against thee; testificantur=testify
+      → And the high priest rising up said to him: Answerest thou nothing to the things these witness against thee?
+
+26:63 Jesus autem tacebat. Et princeps sacerdotum ait illi: Adjuro te per Deum vivum, ut dicas nobis si tu es Christus Filius Dei.
+      Jesus autem tacebat | Et princeps sacerdotum ait illi | Adjuro te per Deum vivum | ut dicas nobis si tu es Christus Filius Dei
+      tacebat=was silent; princeps sacerdotum=the high priest; adjuro te=I adjure thee; deum vivum=the living God; dicas nobis=thou tell us; christus filius dei=the Christ the Son of God
+      → But Jesus was silent. And the high priest said to him: I adjure thee by the living God, that thou tell us if thou be the Christ the Son of God.
+
+26:64 Dicit illi Jesus: Tu dixisti. Verumtamen dico vobis, amodo videbitis Filium hominis sedentem a dextris virtutis Dei, et venientem in nubibus cæli.
+      Dicit illi Jesus | Tu dixisti | Verumtamen dico vobis | amodo videbitis Filium hominis | sedentem a dextris virtutis Dei | et venientem in nubibus cæli
+      dicit=said; tu dixisti=thou hast said it; verumtamen=nevertheless; amodo=henceforth; videbitis=ye shall see; sedentem=sitting; a dextris=at the right hand; virtutis=of power/the Majesty (gen.); venientem=coming; nubibus cæli=the clouds of heaven
+      → Jesus said to him: Thou hast said it. Nevertheless I say to you, hereafter you shall see the Son of Man sitting at the right hand of the power of God, and coming in the clouds of heaven.
+
+26:65 Tunc princeps sacerdotum scidit vestimenta sua, dicens: Blasphemavit: quid adhuc egemus testibus? ecce nunc audistis blasphemiam:
+      Tunc princeps sacerdotum scidit vestimenta sua | dicens | Blasphemavit | quid adhuc egemus testibus | ecce nunc audistis blasphemiam
+      scidit=rent; vestimenta sua=his garments; dicens=saying; blasphemavit=he hath blasphemed; quid adhuc egemus=what further need have we; testibus=of witnesses; audistis blasphemiam=ye have heard the blasphemy
+      → Then the high priest rent his garments, saying: He hath blasphemed; what further need have we of witnesses? Behold, now you have heard his blasphemy.
+
+26:66 quid vobis videtur? At illi respondentes dixerunt: Reus est mortis.
+      quid vobis videtur | At illi respondentes dixerunt | Reus est mortis
+      quid vobis videtur=what think ye; respondentes=answering; reus est mortis=he is worthy of death
+      → What think ye? But they answering said: He is worthy of death.
+
+26:67 Tunc exspuerunt in faciem ejus, et colaphis eum ceciderunt, alii autem palmas in faciem ejus dederunt,
+      Tunc exspuerunt in faciem ejus | et colaphis eum ceciderunt | alii autem palmas in faciem ejus dederunt
+      exspuerunt=they spit; in faciem ejus=in his face; colaphis=with their fists; ceciderunt=they struck; alii autem=others also; palmas=blows/palms; in faciem=in the face
+      → Then they spit in his face, and struck him with their fists; and others struck him on the face,
+
+26:68 dicentes: Prophetiza nobis Christe, quis est qui te percussit?
+      dicentes | Prophetiza nobis Christe | quis est qui te percussit
+      dicentes=saying; prophetiza=prophesy to us; nobis=to us; quis est=who is it; qui te percussit=that struck thee
+      → saying: Prophesy unto us, O Christ, who is he that struck thee?
+
+26:69 Petrus vero sedebat foris in atrio: et accessit ad eum una ancilla, dicens: Et tu cum Jesu Galilæo eras.
+      Petrus vero sedebat foris in atrio | et accessit ad eum una ancilla | dicens | Et tu cum Jesu Galilæo eras
+      petrus=Peter; vero=now; sedebat foris=sat outside; atrio=the courtyard; accessit=came; una ancilla=a maidservant; dicens=saying; et tu=thou also; cum jesu galilæo=with Jesus of Galilee; eras=wast
+      → Now Peter sat without in the courtyard; and there came to him a maidservant, saying: Thou also wast with Jesus the Galilean.
+
+26:70 At ille negavit coram omnibus, dicens: Nescio quid dicis.
+      At ille negavit coram omnibus | dicens | Nescio quid dicis
+      negavit=he denied; coram omnibus=before them all; nescio=I know not; quid dicis=what thou sayest
+      → But he denied before them all, saying: I know not what thou sayest.
+
+26:71 Exeunte autem illo januam, vidit eum alia ancilla, et ait his qui erant ibi: Et hic erat cum Jesu Nazareno.
+      Exeunte autem illo januam | vidit eum alia ancilla | et ait his qui erant ibi | Et hic erat cum Jesu Nazareno
+      exeunte illo=as he went out; januam=the door; vidit=she saw; alia ancilla=another maidservant; ait=said; his qui erant ibi=those who were there; et hic=this fellow; cum jesu nazareno=with Jesus the Nazarene
+      → And as he went out the gate, another maidservant saw him, and said to them that were there: This man also was with Jesus of Nazareth.
+
+26:72 Et iterum negavit cum juramento: Quia non novi hominem.
+      Et iterum negavit cum juramento | Quia non novi hominem
+      iterum=again; negavit=he denied; cum juramento=with an oath; non novi=I know not; hominem=the man
+      → And again he denied with an oath: I know not the man.
+
+26:73 Et post pusillum accesserunt qui stabant, et dixerunt Petro: Vere et tu ex illis es: nam et loquela tua manifestum te facit.
+      Et post pusillum accesserunt qui stabant | et dixerunt Petro | Vere et tu ex illis es | nam et loquela tua manifestum te facit
+      post pusillum=after a little; accesserunt=came; qui stabant=they that stood; dixerunt=said; vere=surely; tu ex illis=thou art of them; loquela tua=thy speech; manifestum=manifestly; facit=maketh
+      → And after a little while they that stood by came and said to Peter: Surely thou also art one of them; for even thy speech doth discover thee.
+
+26:74 Tunc cœpit detestari et jurare quia non novisset hominem. Et continuo gallus cantavit.
+      Tunc cœpit detestari et jurare | quia non novisset hominem | Et continuo gallus cantavit
+      cœpit=he began; detestari=to curse; jurare=to swear; non novisset=he knew not; hominem=the man; continuo=immediately; gallus=the cock; cantavit=crew
+      → Then he began to curse and to swear that he knew not the man. And immediately the cock crowed.
+
+26:75 Et recordatus est Petrus verbi Jesu, quod dixerat: Priusquam gallus cantet, ter me negabis. Et egressus foras, flevit amare.
+      Et recordatus est Petrus verbi Jesu | quod dixerat | Priusquam gallus cantet, ter me negabis | Et egressus foras | flevit amare
+      recordatus est=remembered; verbi jesu=the word of Jesus; quod dixerat=which he had said; priusquam=before; gallus cantet=the cock crow; ter=three times; negabis=thou shalt deny; egressus foras=going out; flevit=he wept; amare=bitterly
+      → And Peter remembered the word of Jesus which he had said: Before the cock crow, thou shalt deny me thrice. And going out, he wept bitterly.

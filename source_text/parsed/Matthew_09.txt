@@ -1,0 +1,198 @@
+Evangelium secundum Matthæum — Capitulum 9 (parsed)
+
+Format per verse:
+  [ref] Latin original
+        phrase | phrase | phrase       (how the sentence breaks up)
+        word=meaning; ...              (gloss of non-obvious words)
+        → English translation
+-----------------------------------------------------------------
+
+9:1  Et ascendens in naviculam, transfretavit, et venit in civitatem suam.
+     Et ascendens in naviculam | transfretavit | et venit in civitatem suam
+     ascendens=entering (pres. ptc. m. nom.); naviculam=the boat (acc.); transfretavit=he crossed over (perf. 3rd sing.); venit=he came (perf. 3rd sing.); civitatem suam=his own city (acc.)
+     → And entering the boat, he crossed over and came to his own city.
+
+9:2  Et ecce offerebant ei paralyticum jacentem in lecto. Et videns Jesus fidem illorum, dixit paralytico: Confide fili, remittuntur tibi peccata tua.
+     Et ecce offerebant ei paralyticum jacentem in lecto | Et videns Jesus fidem illorum | dixit paralytico | Confide fili, remittuntur tibi peccata tua
+     ecce=behold; offerebant=they were bringing (imperf. 3rd pl.); ei=to him (dat.); paralyticum=a paralyzed man (m. acc.); jacentem=lying (pres. ptc. m. acc.); lecto=on a bed (abl.); videns=seeing (pres. ptc. m. nom.); Jesus=Jesus (nom.); fidem illorum=their faith (f. acc.); dixit=he said (perf. 3rd sing.); paralytico=to the paralyzed man (dat.); Confide=have courage (imp. 2nd sing.); fili=my son (voc.); remittuntur=are remitted (pres. pass. 3rd pl.); tibi=to you (dat.); peccata=sins (n. nom.); tua=your (n. nom.)
+     → And behold, they brought to him a paralyzed man lying on a bed. And Jesus, seeing their faith, said to the paralyzed man: "Have courage, my son, your sins are remitted to you."
+
+9:3  Et ecce quidam de scribis dixerunt intra se: Hic blasphemat.
+     Et ecce quidam de scribis | dixerunt intra se | Hic blasphemat
+     ecce=behold; quidam=some (m. nom. pl.); de scribis=from the scribes (abl.); dixerunt=they said (perf. 3rd pl.); intra se=within themselves (acc.); Hic=this (one) (m. nom.); blasphemat=he blasphemes (pres. ind. 3rd sing.)
+     → And behold, some of the scribes said within themselves: "This one blasphemes."
+
+9:4  Et cum vidisset Jesus cogitationes eorum, dixit: Ut quid cogitatis mala in cordibus vestris?
+     Et cum vidisset Jesus cogitationes eorum | dixit | Ut quid cogitatis mala in cordibus vestris
+     cum vidisset=when he saw (plupf. 3rd sing.); Jesus=Jesus (nom.); cogitationes=the thoughts (f. acc.); eorum=their (gen.); dixit=he said (perf. 3rd sing.); Ut quid=why; cogitatis=do you think (pres. ind. 2nd pl.); mala=evil things (n. acc.); cordibus=in the hearts (abl.); vestris=your (n. abl.)
+     → And when Jesus saw their thoughts, he said: "Why do you think evil things in your hearts?"
+
+9:5  Quid est facilius dicere: Dimittuntur tibi peccata tua: an dicere: Surge, et ambula?
+     Quid est facilius dicere | Dimittuntur tibi peccata tua | an dicere | Surge, et ambula
+     Quid=what (n. nom.); est=is (pres. ind. 3rd sing.); facilius=easier (n. nom.); dicere=to say (inf.); Dimittuntur=are remitted (pres. pass. 3rd pl.); tibi=to you (dat.); peccata tua=your sins (n. nom.); an=or (conj.); Surge=rise (imp. 2nd sing.); ambula=walk (imp. 2nd sing.)
+     → What is easier to say: "Your sins are remitted to you," or to say: "Rise and walk"?
+
+9:6  Ut autem sciatis, quia Filius hominis habet potestatem in terra dimittendi peccata, tunc ait paralytico: Surge, tolle lectum tuum, et vade in domum tuam.
+     Ut autem sciatis, quia Filius hominis habet potestatem in terra dimittendi peccata | tunc ait paralytico | Surge, tolle lectum tuum, et vade in domum tuam
+     Ut=so that; autem=but; sciatis=you may know (pres. subj. 2nd pl.); quia=that; Filius hominis=the Son of Man (nom.); habet potestatem=has authority (pres. 3rd sing.); terra=on earth (abl.); dimittendi=to remit (pres. ptc. gen. n.); peccata=sins (acc.); tunc=then (adv.); ait=he says (perf. 3rd sing.); paralytico=to the paralyzed man (dat.); Surge=rise (imp. 2nd sing.); tolle=take up (imp. 2nd sing.); lectum tuum=your bed (acc.); vade=go (imp. 2nd sing.); domum=into your house (acc.); tuam=your (f. acc.)
+     → But so that you may know that the Son of Man has authority on earth to remit sins, then he says to the paralyzed man: "Rise, take up your bed, and go to your house."
+
+9:7  Et surrexit, et abiit in domum suam.
+     Et surrexit, et abiit in domum suam
+     surrexit=he rose (perf. 3rd sing.); abiit=he went (perf. 3rd sing.); domum suam=to his own house (acc.)
+     → And he rose and went to his own house.
+
+9:8  Videntes autem turbæ timuerunt, et glorificaverunt Deum, qui dedit potestatem talem hominibus.
+     Videntes autem turbæ | timuerunt | et glorificaverunt Deum | qui dedit potestatem talem hominibus
+     Videntes=seeing (pres. ptc. f. nom.); autem=and; turbæ=the crowds (nom.); timuerunt=they feared (perf. 3rd pl.); glorificaverunt=they glorified (perf. 3rd pl.); Deum=God (acc.); qui=who (nom.); dedit=gave (perf. 3rd sing.); potestatem=authority (f. acc.); talem=such (f. acc.); hominibus=to men (dat.)
+     → But the crowds, seeing this, feared and glorified God, who gave such authority to men.
+
+9:9  Et, cum transiret inde Jesus, vidit hominem sedentem in telonio, Matthæum nomine. Et ait illi: Sequere me. Et surgens, secutus est eum.
+     Et, cum transiret inde Jesus | vidit hominem sedentem in telonio, Matthæum nomine | Et ait illi | Sequere me | Et surgens, secutus est eum
+     cum transiret=as he was passing (imperf. 3rd sing.); inde=from there (adv.); Jesus=Jesus (nom.); vidit=he saw (perf. 3rd sing.); hominem=a man (acc.); sedentem=sitting (pres. ptc. m. acc.); telonio=at the tax office (abl.); Matthæum=Matthew (acc.); nomine=by name (abl.); ait=he said (perf. 3rd sing.); illi=to him (dat.); Sequere=follow (imp. 2nd sing.); me=me (acc.); surgens=rising (pres. ptc. m. nom.); secutus est=followed (perf. dep. 3rd sing. m.)
+     → And as Jesus was passing from there, he saw a man sitting at the tax office, named Matthew. And he said to him: "Follow me." And rising, he followed him.
+
+9:10 Et factum est, discumbente eo in domo, ecce multi publicani et peccatores venientes, discumbebant cum Jesu, et discipulis ejus.
+     Et factum est | discumbente eo in domo | ecce multi publicani et peccatores venientes | discumbebant cum Jesu, et discipulis ejus
+     factum est=it came to pass (perf. pass.); discumbente=as he was reclining (pres. ptc. m. abl.); eo=he (abl.); domo=in the house (abl.); ecce=behold; multi=many (m. nom.); publicani=tax collectors (nom.); peccatores=sinners (nom.); venientes=coming (pres. ptc. m. nom. pl.); discumbebant=were reclining (imperf. 3rd pl.); cum Jesu=with Jesus (abl.); discipulis ejus=his disciples (abl.)
+     → And it came to pass, as he was reclining in the house, behold, many tax collectors and sinners came and were reclining with Jesus and his disciples.
+
+9:11 Et videntes pharisæi, dicebant discipulis ejus: Quare cum publicanis et peccatoribus manducat magister vester?
+     Et videntes pharisæi | dicebant discipulis ejus | Quare cum publicanis et peccatoribus manducat magister vester
+     videntes=seeing (pres. ptc. m. nom.); pharisæi=the Pharisees (nom.); dicebant=they were saying (imperf. 3rd pl.); discipulis ejus=to his disciples (dat.); Quare=why (adv.); cum publicanis et peccatoribus=with tax collectors and sinners (abl.); manducat=does he eat (pres. ind. 3rd sing.); magister vester=your master (nom.)
+     → And the Pharisees, seeing this, said to his disciples: "Why does your master eat with tax collectors and sinners?"
+
+9:12 At Jesus audiens, ait: Non est opus valentibus medicus, sed male habentibus.
+     At Jesus audiens, ait | Non est opus valentibus medicus | sed male habentibus
+     At=but; Jesus=Jesus (nom.); audiens=hearing (pres. ptc. m. nom.); ait=he said (perf. 3rd sing.); Non est opus=there is no need (pres. 3rd sing.); valentibus=for the healthy (pres. ptc. m. dat.); medicus=of a physician (nom.); sed=but; male habentibus=for those who are sick (pres. ptc. m. dat.)
+     → But Jesus, hearing, said: "A physician is not needed by the healthy, but by those who are sick."
+
+9:13 Euntes autem discite quid est: Misericordiam volo, et non sacrificium. Non enim veni vocare justos, sed peccatores.
+     Euntes autem discite quid est | Misericordiam volo, et non sacrificium | Non enim veni vocare justos | sed peccatores
+     Euntes=going (pres. ptc. m. nom. pl.); autem=and; discite=learn (imp. 2nd pl.); quid=what (n. acc.); est=is (pres. ind. 3rd sing.); Misericordiam=mercy (f. acc.); volo=I will (pres. ind. 1st sing.); sacrificium=sacrifice (n. acc.); Non=not; enim=for; veni vocare=I have come to call (perf. 1st sing. + inf.); justos=the just (m. acc.); peccatores=sinners (m. acc.)
+     → And going, learn what is: "I will mercy, and not sacrifice." For I did not come to call the just, but sinners.
+
+9:14 Tunc accesserunt ad eum discipuli Joannis, dicentes: Quare nos, et pharisæi, jejunamus frequenter: discipuli autem tui non jejunant?
+     Tunc accesserunt ad eum discipuli Joannis | dicentes | Quare nos, et pharisæi, jejunamus frequenter | discipuli autem tui non jejunant
+     Tunc=then (adv.); accesserunt=approached (perf. 3rd pl.); ad eum=to him (acc.); discipuli Joannis=the disciples of John (nom.); dicentes=saying (pres. ptc. m. nom. pl.); Quare=why (adv.); nos=we (nom.); pharisæi=and Pharisees (nom.); jejunamus frequenter=we fast often (pres. ind. 1st pl.); discipuli autem tui=but your disciples (nom.); non=not; jejunant=they fast (pres. ind. 3rd pl.)
+     → Then the disciples of John approached him, saying: "Why do we and the Pharisees fast often, but your disciples do not fast?"
+
+9:15 Et ait illis Jesus: Numquid possunt filii sponsi lugere, quamdiu cum illis est sponsus? Venient autem dies cum auferetur ab eis sponsus: et tunc jejunabunt.
+     Et ait illis Jesus | Numquid possunt filii sponsi lugere | quamdiu cum illis est sponsus | Venient autem dies cum auferetur ab eis sponsus | et tunc jejunabunt
+     ait=he said (perf. 3rd sing.); illis=to them (dat.); Jesus=Jesus (nom.); Numquid=can (interrogative); possunt=they are able (pres. ind. 3rd pl.); filii sponsi=the sons of the bridegroom (nom.); lugere=to mourn (inf.); quamdiu=as long as (conj.); cum illis=with them (abl.); est sponsus=the bridegroom is (pres. ind. 3rd sing.); Venient=will come (fut. ind. 3rd pl.); dies=days (nom.); cum=when (conj.); auferetur=will be taken away (fut. pass. 3rd sing.); ab eis=from them (abl.); sponsus=the bridegroom (nom.); tunc=then (adv.); jejunabunt=they will fast (fut. ind. 3rd pl.)
+     → And Jesus said to them: "Can the sons of the bridegroom mourn, while the bridegroom is with them? But the days will come when the bridegroom will be taken away from them, and then they will fast."
+
+9:16 Nemo autem immittit commissuram panni rudis in vestimentum vetus: tollit enim plenitudinem ejus a vestimento, et pejor scissura fit.
+     Nemo autem immittit commissuram panni rudis | in vestimentum vetus | tollit enim plenitudinem ejus a vestimento | et pejor scissura fit
+     Nemo=no one (nom.); autem=and; immittit=sews (pres. ind. 3rd sing.); commissuram=a patch (f. acc.); panni=of cloth (gen.); rudis=raw/new (gen. m.); vestimentum=to a garment (n. acc.); vetus=old (n. acc.); tollit=it tears away (pres. ind. 3rd sing.); enim=for; plenitudinem=the fullness (f. acc.); ejus=of it (gen.); vestimento=from the garment (abl.); pejor=worse (f. nom.); scissura=the tear (nom.); fit=becomes (pres. ind. 3rd sing.)
+     → And no one sews a patch of new cloth onto an old garment, for the patch tears away the fullness of it from the garment, and a worse tear becomes.
+
+9:17 Neque mittunt vinum novum in utres veteres: alioquin rumpuntur utres, et vinum effunditur, et utres pereunt. Sed vinum novum in utres novos mittunt: et ambo conservantur.
+     Neque mittunt vinum novum in utres veteres | alioquin rumpuntur utres, et vinum effunditur, et utres pereunt | Sed vinum novum in utres novos mittunt | et ambo conservantur
+     Neque=nor (conj.); mittunt=they put (pres. ind. 3rd pl.); vinum novum=new wine (n. acc.); utres veteres=old wineskins (m. acc.); alioquin=otherwise (adv.); rumpuntur=they burst (pres. pass. 3rd pl.); utres=wineskins (nom.); vinum=wine (nom.); effunditur=it is poured out (pres. pass. 3rd sing.); pereunt=they perish (pres. ind. 3rd pl.); Sed=but; novos=new (m. acc.); mittunt=they put (pres. ind. 3rd pl.); ambo=both (n. nom.); conservantur=are preserved (pres. pass. 3rd pl.)
+     → Nor do they put new wine into old wineskins, otherwise the wineskins burst, and the wine is poured out, and the wineskins perish. But they put new wine into new wineskins, and both are preserved.
+
+9:18 Hæc illo loquente ad eos, ecce princeps unus accessit, et adorabat eum, dicens: Domine, filia mea modo defuncta est: sed veni, impone manum tuam super eam, et vivet.
+     Hæc illo loquente ad eos | ecce princeps unus accessit | et adorabat eum, dicens | Domine, filia mea modo defuncta est | sed veni, impone manum tuam super eam, et vivet
+     Hæc=these things (n. acc.); illo=while he (abl.); loquente=speaking (pres. ptc. m. abl.); ad eos=to them (acc.); ecce=behold; princeps unus=a certain ruler (m. nom.); accessit=approached (perf. 3rd sing.); adorabat=was adoring (imperf. 3rd sing.); eum=him (acc.); dicens=saying (pres. ptc. m. nom.); filia mea=my daughter (f. nom.); modo=just now (adv.); defuncta est=has died (perf. pass. 3rd sing. f.); veni=come (imp. 2nd sing.); impone=place (imp. 2nd sing.); manum tuam=your hand (f. acc.); super eam=upon her (acc.); vivet=she will live (fut. ind. 3rd sing.)
+     → While he was speaking these things to them, behold, a certain ruler approached and adored him, saying: "Lord, my daughter has just died, but come, place your hand upon her, and she will live."
+
+9:19 Et surgens Jesus, sequebatur eum, et discipuli ejus.
+     Et surgens Jesus | sequebatur eum, et discipuli ejus
+     surgens=rising (pres. ptc. m. nom.); Jesus=Jesus (nom.); sequebatur=followed (imperf. 3rd sing.); eum=him (acc.); discipuli ejus=and his disciples (nom.)
+     → And Jesus, rising, followed him, and so did his disciples.
+
+9:20 Et ecce mulier, quæ sanguinis fluxum patiebatur duodecim annis, accessit retro, et tetigit fimbriam vestimenti ejus.
+     Et ecce mulier | quæ sanguinis fluxum patiebatur duodecim annis | accessit retro | et tetigit fimbriam vestimenti ejus
+     ecce=behold; mulier=a woman (nom.); quæ=who (f. nom.); sanguinis fluxum=a flow of blood (m. acc.); patiebatur=she was suffering from (imperf. 3rd sing.); duodecim annis=for twelve years (abl.); accessit=approached (perf. 3rd sing.); retro=from behind (adv.); tetigit=she touched (perf. 3rd sing.); fimbriam=the fringe (f. acc.); vestimenti=of his garment (gen.); ejus=his (gen.)
+     → And behold, a woman who had been suffering a flow of blood for twelve years came up from behind and touched the fringe of his garment.
+
+9:21 Dicebat enim intra se: Si tetigero tantum vestimentum ejus, salva ero.
+     Dicebat enim intra se | Si tetigero tantum vestimentum ejus | salva ero
+     Dicebat=she was saying (imperf. 3rd sing.); enim=for; intra se=within herself (acc.); Si=if; tetigero=I touch (fut. perf. 1st sing.); tantum=only (adv.); vestimentum=the garment (n. acc.); ejus=his (gen.); salva ero=I will be healed (fut. ind. 1st sing. f.)
+     → For she was saying within herself: "If I only touch his garment, I will be healed."
+
+9:22 At Jesus conversus, et videns eam, dixit: Confide, filia, fides tua te salvam fecit. Et salva facta est mulier ex illa hora.
+     At Jesus conversus, et videns eam | dixit | Confide, filia, fides tua te salvam fecit | Et salva facta est mulier ex illa hora
+     At=but; Jesus=Jesus (nom.); conversus=turning (perf. ptc. m. nom.); videns=seeing (pres. ptc. m. nom.); eam=her (acc.); dixit=he said (perf. 3rd sing.); Confide=have courage (imp. 2nd sing.); filia=my daughter (voc.); fides tua=your faith (f. nom.); te salvam=you whole (f. acc.); fecit=has made (perf. 3rd sing.); salva facta est=was healed (perf. pass. 3rd sing. f.); mulier=the woman (nom.); illa hora=from that hour (abl.)
+     → But Jesus, turning and seeing her, said: "Have courage, my daughter, your faith has made you whole." And the woman was healed from that hour.
+
+9:23 Et cum venisset Jesus in domum principis, et vidisset tibicines et turbam tumultuantem, dicebat:
+     Et cum venisset Jesus in domum principis | et vidisset tibicines et turbam tumultuantem | dicebat
+     cum venisset=when he came (plupf. 3rd sing.); Jesus=Jesus (nom.); domum=into the house (acc.); principis=of the ruler (gen.); vidisset=he saw (plupf. 3rd sing.); tibicines=pipers (m. acc.); turbam=the crowd (f. acc.); tumultuantem=making a commotion (pres. ptc. f. acc.); dicebat=he was saying (imperf. 3rd sing.)
+     → And when Jesus came into the house of the ruler and saw the pipers and the tumultuous crowd, he was saying.
+
+9:24 Recedite: non est enim mortua puella, sed dormit. Et deridebant eum.
+     Recedite | non est enim mortua puella | sed dormit | Et deridebant eum
+     Recedite=depart (imp. 2nd pl.); non est mortua=she is not dead (pres. ind. 3rd sing. f.); enim=for; puella=the girl (nom.); sed=but; dormit=she sleeps (pres. ind. 3rd sing.); deridebant=they were mocking (imperf. 3rd pl.); eum=him (acc.)
+     → "Depart, for the girl is not dead, but sleeps." And they were mocking him.
+
+9:25 Et cum ejecta esset turba, intravit: et tenuit manum ejus, et surrexit puella.
+     Et cum ejecta esset turba | intravit | et tenuit manum ejus | et surrexit puella
+     cum ejecta esset=when the crowd had been put out (plupf. pass. 3rd sing. f.); turba=the crowd (nom.); intravit=he entered (perf. 3rd sing.); tenuit=he took hold of (perf. 3rd sing.); manum=her hand (f. acc.); ejus=her (gen.); surrexit=she rose (perf. 3rd sing.); puella=the girl (nom.)
+     → And when the crowd had been put out, he entered and took hold of her hand, and the girl rose.
+
+9:26 Et exiit fama hæc in universam terram illam.
+     Et exiit fama hæc in universam terram illam
+     exiit=went out (perf. 3rd sing.); fama=the report (nom.); hæc=this (f. nom.); universam=throughout the whole (f. acc.); terram=land (f. acc.); illam=that (f. acc.)
+     → And this report went out throughout that whole land.
+
+9:27 Et transeunte inde Jesu, secuti sunt eum duo cæci, clamantes, et dicentes: Miserere nostri, fili David.
+     Et transeunte inde Jesu | secuti sunt eum duo cæci | clamantes, et dicentes | Miserere nostri, fili David
+     transeunte=as he was passing along (pres. ptc. m. abl.); inde=from there (adv.); Jesu=Jesus (abl.); secuti sunt=followed (perf. 3rd pl. dep.); eum=him (acc.); duo cæci=two blind men (nom.); clamantes=crying out (pres. ptc. m. nom.); dicentes=saying (pres. ptc. m. nom.); Miserere=have mercy (imp. 2nd sing.); nostri=on us (gen.); fili David=Son of David (voc.)
+     → And as Jesus passed along from there, two blind men followed him, crying out and saying: "Have mercy on us, Son of David!"
+
+9:28 Cum autem venisset domum, accesserunt ad eum cæci. Et dicit eis Jesus: Creditis quia hoc possum facere vobis? Dicunt ei: Utique, Domine.
+     Cum autem venisset domum | accesserunt ad eum cæci | Et dicit eis Jesus | Creditis quia hoc possum facere vobis | Dicunt ei | Utique, Domine
+     Cum venisset=when he came (plupf. 3rd sing.); domum=to the house (acc.); accesserunt=approached (perf. 3rd pl.); ad eum=to him (acc.); cæci=the blind men (nom.); dicit=he says (pres. ind. 3rd sing.); eis=to them (dat.); Jesus=Jesus (nom.); Creditis=do you believe (pres. ind. 2nd pl.); quia=that; hoc=this (n. acc.); possum=I am able (pres. ind. 1st sing.); facere=to do (inf.); vobis=for you (dat.); Dicunt=they say (pres. ind. 3rd pl.); ei=to him (dat.); Utique=yes (adv.); Domine=Lord (voc.)
+     → And when he came to the house, the blind men approached him. And Jesus says to them: "Do you believe that I am able to do this for you?" They said to him: "Yes, Lord."
+
+9:29 Tunc tetigit oculos eorum, dicens: Secundum fidem vestram, fiat vobis.
+     Tunc tetigit oculos eorum | dicens | Secundum fidem vestram, fiat vobis
+     Tunc=then (adv.); tetigit=he touched (perf. 3rd sing.); oculos=their eyes (m. acc.); eorum=their (gen.); dicens=saying (pres. ptc. m. nom.); Secundum=according to (acc.); fidem vestram=your faith (f. acc.); fiat=let it be done (pres. subj. pass. 3rd sing.); vobis=to you (dat.)
+     → Then he touched their eyes, saying: "According to your faith, let it be done to you."
+
+9:30 Et aperti sunt oculi eorum: et comminatus est illis Jesus, dicens: Videte ne quis sciat.
+     Et aperti sunt oculi eorum | et comminatus est illis Jesus | dicens | Videte ne quis sciat
+     aperti sunt=they were opened (perf. pass. 3rd pl.); oculi=eyes (m. nom.); eorum=their (gen.); comminatus est=he charged (perf. dep. 3rd sing.); illis=to them (dat.); Jesus=Jesus (nom.); dicens=saying (pres. ptc. m. nom.); Videte=see (imp. 2nd pl.); ne quis sciat=that no one know (pres. subj. 3rd sing. neg.)
+     → And their eyes were opened, and Jesus charged them, saying: "See that no one knows."
+
+9:31 Illi autem exeuntes, diffamaverunt eum in tota terra illa.
+     Illi autem exeuntes | diffamaverunt eum in tota terra illa
+     Illi=they (nom.); autem=but; exeuntes=going out (pres. ptc. m. nom. pl.); diffamaverunt=they spread the report about (perf. 3rd pl.); eum=him (acc.); tota terra=throughout that whole land (f. abl.); illa=that (f. abl.)
+     → But they, going out, spread the report about him throughout that whole land.
+
+9:32 Egressis autem illis, ecce obtulerunt ei hominem mutum, dæmonium habentem.
+     Egressis autem illis | ecce obtulerunt ei hominem mutum | dæmonium habentem
+     Egressis=as they went out (pres. ptc. m. abl.); autem=and; illis=they (nom.); ecce=behold; obtulerunt=they brought (perf. 3rd pl.); ei=to him (dat.); hominem=a man (m. acc.); mutum=mute (m. acc.); dæmonium habentem=possessed by a demon (pres. ptc. m. acc.)
+     → And as they were going out, behold, they brought to him a mute man possessed by a demon.
+
+9:33 Et ejecto dæmonio, locutus est mutus, et miratæ sunt turbæ, dicentes: Numquam apparuit sic in Israël.
+     Et ejecto dæmonio | locutus est mutus | et miratæ sunt turbæ, dicentes | Numquam apparuit sic in Israël
+     ejecto=when the demon was cast out (perf. ptc. m. abl.); dæmonio=the demon (abl.); locutus est=he spoke (perf. dep. 3rd sing. m.); mutus=the mute man (nom.); miratæ sunt=marveled (perf. 3rd pl. fem.); turbæ=the crowds (nom.); dicentes=saying (pres. ptc. f. nom.); Numquam=never (adv.); apparuit=it appeared (perf. 3rd sing.); sic=thus (adv.); Israël=in Israel (abl.)
+     → And when the demon was cast out, the mute man spoke, and the crowds marveled, saying: "Never did it appear thus in Israel."
+
+9:34 Pharisæi autem dicebant: In principe dæmoniorum ejicit dæmones.
+     Pharisæi autem dicebant | In principe dæmoniorum ejicit dæmones
+     Pharisæi=the Pharisees (nom.); autem=but; dicebant=they were saying (imperf. 3rd pl.); In principe=by the prince (abl.); dæmoniorum=of demons (gen.); ejicit=he casts out (pres. ind. 3rd sing.); dæmones=demons (m. acc.)
+     → But the Pharisees said: "By the prince of demons he casts out demons."
+
+9:35 Et circuibat Jesus omnes civitates, et castella, docens in synagogis eorum, et prædicans Evangelium regni, et curans omnem languorem, et omnem infirmitatem.
+     Et circuibat Jesus omnes civitates, et castella | docens in synagogis eorum | et prædicans Evangelium regni | et curans omnem languorem, et omnem infirmitatem
+     circuibat=he was going about (imperf. 3rd sing.); Jesus=Jesus (nom.); omnes civitates=all the cities (f. acc.); castella=and villages (n. acc.); docens=teaching (pres. ptc. m. nom.); synagogis=in the synagogues (f. abl.); eorum=their (gen.); prædicans=proclaiming (pres. ptc. m. nom.); Evangelium=the gospel (n. acc.); regni=of the kingdom (gen.); curans=healing (pres. ptc. m. nom.); languorem=every disease (m. acc.); infirmitatem=and every infirmity (f. acc.)
+     → And Jesus was going about all the cities and villages, teaching in their synagogues, and proclaiming the gospel of the kingdom, and healing every disease and every infirmity.
+
+9:36 Videns autem turbas, misertus est eis: quia erant vexati, et jacentes sicut oves non habentes pastorem.
+     Videns autem turbas | misertus est eis | quia erant vexati, et jacentes | sicut oves non habentes pastorem
+     Videns=seeing (pres. ptc. m. nom.); autem=and; turbas=the crowds (f. acc.); misertus est=he had compassion (perf. dep. 3rd sing. m.); eis=on them (dat.); quia=because; erant vexati=they were harassed (imperf. 3rd pl. m.); jacentes=and lying (pres. ptc. m. nom. pl.); sicut=like (conj.); oves=sheep (f. nom.); non habentes=not having (pres. ptc. f. nom.); pastorem=a shepherd (m. acc.)
+     → But seeing the crowds, he had compassion on them because they were harassed and lying down like sheep not having a shepherd.
+
+9:37 Tunc dicit discipulis suis: Messis quidem multa, operarii autem pauci.
+     Tunc dicit discipulis suis | Messis quidem multa, operarii autem pauci
+     Tunc=then (adv.); dicit=he says (pres. ind. 3rd sing.); discipulis suis=to his disciples (m. dat.); Messis=the harvest (f. nom.); quidem=indeed (adv.); multa=great (f. nom.); operarii=workers (m. nom.); autem=but; pauci=few (m. nom.)
+     → Then he says to his disciples: "The harvest is indeed great, but the workers are few."
+
+9:38 Rogate ergo Dominum messis, ut mittat operarios in messem suam.
+     Rogate ergo Dominum messis | ut mittat operarios | in messem suam
+     Rogate=ask (imp. 2nd pl.); ergo=therefore (adv.); Dominum=the Lord (m. acc.); messis=of the harvest (gen.); ut=so that; mittat=he may send (pres. subj. 3rd sing.); operarios=workers (m. acc.); messem suam=his harvest (f. acc.)
+     → Ask therefore the Lord of the harvest, so that he may send workers into his harvest.

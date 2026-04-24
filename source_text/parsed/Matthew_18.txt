@@ -1,0 +1,184 @@
+Evangelium secundum Matthæum — Capitulum 18 (parsed)
+
+Format per verse:
+  [ref] Latin original
+        phrase | phrase | phrase       (how the sentence breaks up)
+        word=meaning; ...              (gloss of non-obvious words)
+        → English translation
+-----------------------------------------------------------------
+
+18:1 In illa hora accesserunt discipuli ad Jesum, dicentes: Quis, putas, major est in regno cælorum?
+     In illa hora accesserunt discipuli ad Jesum, dicentes | Quis, putas, major est in regno cælorum?
+     accesserunt=approached (perf.); dicentes=saying (ptc.); putas=do you think; major=greater
+     → In that hour the disciples approached Jesus, saying: Who do you think is the greatest in the kingdom of heaven?
+
+18:2 Et advocans Jesus parvulum, statuit eum in medio eorum,
+     Et advocans Jesus parvulum | statuit eum in medio eorum
+     advocans=calling (pres. ptc.); parvulum=a little child (acc.); statuit=he set (perf.); in medio=in the middle
+     → And Jesus, calling a little child, set him in their midst.
+
+18:3 et dixit: Amen dico vobis, nisi conversi fueritis, et efficiamini sicut parvuli, non intrabitis in regnum cælorum.
+     et dixit | Amen dico vobis | nisi conversi fueritis, et efficiamini sicut parvuli | non intrabitis in regnum cælorum
+     Amen=truly; conversi fueritis=you are turned/converted (perf. subj.); efficiamini=you become (perf. subj.); sicut=like; intrabitis=you will enter
+     → And he said: Amen I say to you, unless you be converted and become as little children, you shall not enter into the kingdom of heaven.
+
+18:4 Quicumque ergo humiliaverit se sicut parvulus iste, hic est major in regno cælorum.
+     Quicumque ergo humiliaverit se sicut parvulus iste | hic est major in regno cælorum
+     quicumque=whoever; humiliaverit=shall humble (perf. subj.); se=himself; hic=this one; major=greater
+     → Whoever therefore shall humble himself as this little child, he is the greatest in the kingdom of heaven.
+
+18:5 Et qui susceperit unum parvulum talem in nomine meo, me suscipit:
+     Et qui susceperit unum parvulum talem | in nomine meo | me suscipit
+     susceperit=shall receive (perf. subj.); unum parvulum talem=one such little child (acc.); in nomine meo=in my name
+     → And whoever shall receive one such little child in my name, receiveth me.
+
+18:6 qui autem scandalizaverit unum de pusillis istis, qui in me credunt, expedit ei ut suspendatur mola asinaria in collo ejus, et demergatur in profundum maris.
+     qui autem scandalizaverit unum de pusillis istis, qui in me credunt | expedit ei ut suspendatur mola asinaria in collo ejus, et demergatur in profundum maris
+     scandalizaverit=shall scandalize (perf. subj.); pusilli=little ones; expedit=it is profitable; suspendatur=he be hanged (subj.); mola asinaria=millstone of an ass; demergatur=he be drowned (subj.); profundum maris=the depth of the sea
+     → But whoever shall scandalize one of these little ones who believe in me, it were better for him that a great millstone should be hanged about his neck, and that he should be drowned in the depth of the sea.
+
+18:7 Væ mundo a scandalis! Necesse est enim ut veniant scandala: verumtamen væ homini illi, per quem scandalum venit.
+     Væ mundo a scandalis | Necesse est enim ut veniant scandala | verumtamen væ homini illi, per quem scandalum venit
+     Væ=woe; a scandalis=from scandals; necesse est=it is necessary; ut veniant=that they come (subj.); verumtamen=nevertheless; per quem=by whom; scandalum=scandal/offense
+     → Woe to the world because of scandals! For it must needs be that scandals come; but nevertheless woe to that man by whom the scandal cometh.
+
+18:8 Si autem manus tua, vel pes tuus scandalizat te, abscide eum, et projice abs te: bonum tibi est ad vitam ingredi debilem, vel claudum, quam duas manus vel duos pedes habentem mitti in ignem æternum.
+     Si autem manus tua, vel pes tuus scandalizat te | abscide eum, et projice abs te | bonum tibi est ad vitam ingredi debilem, vel claudum | quam duas manus vel duos pedes habentem mitti in ignem æternum
+     scandalizat=scandalizeth/causes to sin; abscide=cut off (imperative); projice=cast (imperative); abs te=from thee; ingredi=to enter; debilem=maimed; claudum=lame; quam=than; habentem=having; mitti=to be cast; ignem æternum=eternal fire
+     → And if thy hand or thy foot scandalize thee, cut it off, and cast it from thee: it is good for thee to go into life maimed or lame, rather than having two hands or two feet to be cast into everlasting fire.
+
+18:9 Et si oculus tuus scandalizat te, erue eum, et projice abs te: bonum tibi est cum uno oculo in vitam intrare, quam duos oculos habentem mitti in gehennam ignis.
+     Et si oculus tuus scandalizat te | erue eum, et projice abs te | bonum tibi est cum uno oculo in vitam intrare | quam duos oculos habentem mitti in gehennam ignis
+     erue=pluck out (imperative); oculus=eye; cum uno oculo=with one eye; gehennam ignis=the gehenna of fire/hell
+     → And if thy eye scandalize thee, pluck it out, and cast it from thee: it is good for thee to enter into life with one eye, rather than having two eyes to be cast into the hell of fire.
+
+18:10 Videte ne contemnatis unum ex his pusillis: dico enim vobis, quia angeli eorum in cælis semper vident faciem Patris mei, qui in cælis est.
+     Videte ne contemnatis unum ex his pusillis | dico enim vobis | quia angeli eorum in cælis semper vident faciem Patris mei, qui in cælis est
+     videte=see (imperative); contemnatis=you despise (subj.); pusilli=little ones; dico enim=for I say; angeli eorum=their angels; vident faciem=see the face
+     → See that you despise not one of these little ones: for I say to you, that their angels in heaven always see the face of my Father who is in heaven.
+
+18:11 Venit enim Filius hominis salvare quod perierat.
+     Venit enim Filius hominis salvare quod perierat
+     venit=came; filius hominis=the son of man; salvare=to save; quod perierat=what had perished
+     → For the Son of Man is come to save that which was lost.
+
+18:12 Quid vobis videtur? si fuerint alicui centum oves, et erravit una ex eis: nonne relinquit nonaginta novem in montibus, et vadit quærere eam quæ erravit?
+     Quid vobis videtur | si fuerint alicui centum oves, et erravit una ex eis | nonne relinquit nonaginta novem in montibus, et vadit quærere eam quæ erravit?
+     quid vobis videtur=what think you; fuerint=there be (subj.); alicui=to some man; centum oves=a hundred sheep; erravit=went astray (perf.); nonne=not; relinquit=doth he not leave; nonaginta novem=ninety-nine; quærere=to seek; quæ erravit=which went astray
+     → What think you? If a man have a hundred sheep, and one of them should go astray: doth he not leave the ninety-nine in the mountains, and go to seek that which is gone astray?
+
+18:13 Et si contigerit ut inveniat eam: amen dico vobis, quia gaudet super eam magis quam super nonaginta novem, quæ non erraverunt.
+     Et si contigerit ut inveniat eam | amen dico vobis | quia gaudet super eam magis quam super nonaginta novem, quæ non erraverunt
+     contigerit=it happen (subj.); inveniat=he find (subj.); gaudet=he rejoiceth; magis quam=more than; non erraverunt=have not gone astray
+     → And if it so happen that he find it: amen I say to you, that he rejoiceth over it more than over the ninety-nine that went not astray.
+
+18:14 Sic non est voluntas ante Patrem vestrum, qui in cælis est, ut pereat unus de pusillis istis.
+     Sic non est voluntas ante Patrem vestrum, qui in cælis est | ut pereat unus de pusillis istis
+     sic non est voluntas=thus it is not the will; ante Patrem=before your Father; ut pereat=that one should perish (subj.); pusilli=little ones
+     → Even so it is not the will of your Father who is in heaven, that one of these little ones should perish.
+
+18:15 Si autem peccaverit in te frater tuus, vade, et corripe eum inter te, et ipsum solum: si te audierit, lucratus eris fratrem tuum.
+     Si autem peccaverit in te frater tuus | vade, et corripe eum inter te, et ipsum solum | si te audierit | lucratus eris fratrem tuum
+     peccaverit=shall sin (perf. subj.); vade=go (imperative); corripe=reprove (imperative); inter te et ipsum=between thee and him alone; audierit=he hear (subj.); lucratus eris=thou hast gained
+     → But if thy brother shall offend against thee, go, and reprove him between thee and him alone: if he shall hear thee, thou hast gained thy brother.
+
+18:16 Si autem te non audierit, adhibe tecum adhuc unum, vel duos, ut in ore duorum, vel trium testium stet omne verbum.
+     Si autem te non audierit | adhibe tecum adhuc unum, vel duos | ut in ore duorum, vel trium testium stet omne verbum
+     audierit=he hear (subj.); adhibe=take (imperative); tecum=with thee; adhuc=yet; unum vel duos=one or two; in ore duorum vel trium testium=in the mouth of two or three witnesses; stet=may be established (subj.); omne verbum=every word
+     → But if he will not hear thee, take with thee one or two more: that in the mouth of two or three witnesses every word may stand.
+
+18:17 Quod si non audierit eos: dic ecclesiæ. Si autem ecclesiam non audierit, sit tibi sicut ethnicus et publicanus.
+     Quod si non audierit eos | dic ecclesiæ | Si autem ecclesiam non audierit | sit tibi sicut ethnicus et publicanus
+     audierit=he hear (subj.); dic=tell (imperative); ecclesiæ=to the church; ethnicus=a heathen; publicanus=a publican/tax-collector
+     → And if he will not hear them: tell the Church. And if he will not hear the Church, let him be to thee as the heathen and the publican.
+
+18:18 Amen dico vobis, quæcumque alligaveritis super terram, erunt ligata et in cælo: et quæcumque solveritis super terram, erunt soluta et in cælo.
+     Amen dico vobis | quæcumque alligaveritis super terram | erunt ligata et in cælo | et quæcumque solveritis super terram | erunt soluta et in cælo
+     alligaveritis=you shall bind (perf. subj.); ligata=bound (ptc.); solveritis=you shall loose (perf. subj.); soluta=loosed (ptc.)
+     → Amen I say to you, whatsoever you shall bind upon earth, shall be bound also in heaven; and whatsoever you shall loose upon earth, shall be loosed also in heaven.
+
+18:19 Iterum dico vobis, quia si duo ex vobis consenserint super terram, de omni re quamcumque petierint, fiet illis a Patre meo, qui in cælis est.
+     Iterum dico vobis | quia si duo ex vobis consenserint super terram, de omni re quamcumque petierint | fiet illis a Patre meo, qui in cælis est
+     iterum=again; consenserint=they have agreed (perf. subj.); de omni re=concerning any matter; quamcumque=whatsoever; petierint=they shall ask (perf. subj.); fiet=it shall be done
+     → Again I say to you, that if two of you shall consent upon earth concerning anything whatsoever they shall ask, it shall be done to them by my Father who is in heaven.
+
+18:20 Ubi enim sunt duo vel tres congregati in nomine meo, ibi sum in medio eorum.
+     Ubi enim sunt duo vel tres congregati | in nomine meo | ibi sum in medio eorum
+     ubi=where; congregati=gathered (ptc.); in nomine meo=in my name; ibi=there; in medio=in the midst
+     → For where there are two or three gathered together in my name, there am I in the midst of them.
+
+18:21 Tunc accedens Petrus ad eum, dixit: Domine, quoties peccabit in me frater meus, et dimittam ei? usque septies?
+     Tunc accedens Petrus ad eum | dixit | Domine, quoties peccabit in me frater meus, et dimittam ei? | usque septies?
+     accedens=coming (ptc.); quoties=how often; peccabit=he shall sin (fut.); dimittam=shall I forgive (fut.); usque septies=up to seven times
+     → Then Peter coming to him said: Lord, how often shall my brother offend against me, and I forgive him? till seven times?
+
+18:22 Dicit illi Jesus: Non dico tibi usque septies: sed usque septuagies septies.
+     Dicit illi Jesus | Non dico tibi usque septies | sed usque septuagies septies
+     dicit=he saith; usque septies=up to seven times; usque septuagies septies=up to seventy times seven
+     → Jesus saith to him: I say not to thee, till seven times; but till seventy times seven times.
+
+18:23 Ideo assimilatum est regnum cælorum homini regi, qui voluit rationem ponere cum servis suis.
+     Ideo assimilatum est regnum cælorum | homini regi, qui voluit rationem ponere cum servis suis
+     assimilatum est=is likened (perf.); homini regi=a king/man; rationem ponere=to make a reckoning; servis suis=his servants
+     → Therefore is the kingdom of heaven likened to a king who would make an account with his servants.
+
+18:24 Et cum cœpisset rationem ponere, oblatus est ei unus, qui debebat ei decem millia talenta.
+     Et cum cœpisset rationem ponere | oblatus est ei unus | qui debebat ei decem millia talenta
+     cœpisset=he had begun (subj.); rationem ponere=to make a reckoning; oblatus est=one was brought (perf.); debebat=owed; decem millia talenta=ten thousand talents
+     → And when he had begun to make the account, one was brought to him that owed him ten thousand talents.
+
+18:25 Cum autem non haberet unde redderet, jussit eum dominus ejus venundari, et uxorem ejus, et filios, et omnia quæ habebat, et reddi.
+     Cum autem non haberet unde redderet | jussit eum dominus ejus venundari | et uxorem ejus, et filios, et omnia quæ habebat | et reddi
+     haberet=he had (subj.); unde redderet=whence to repay; jussit=he commanded; venundari=to be sold; et reddi=and to be paid/repaid
+     → But whereas he had not wherewith to pay it, his lord commanded him to be sold, and his wife, and all that he had, and payment to be made.
+
+18:26 Procidens autem servus ille, orabat eum, dicens: Patientiam habe in me, et omnia reddam tibi.
+     Procidens autem servus ille | orabat eum, dicens | Patientiam habe in me, et omnia reddam tibi
+     procidens=falling down (ptc.); orabat=besought (imperf.); patientiam habe=have patience (imperative); omnia reddam=I will repay all (fut.)
+     → But that servant falling down, besought him, saying: Have patience with me, and I will pay thee all.
+
+18:27 Misertus autem dominus servi illius, dimisit eum, et debitum dimisit ei.
+     Misertus autem dominus servi illius | dimisit eum, et debitum dimisit ei
+     misertus=moved with compassion (ptc.); dimisit=he forgave; debitum=the debt
+     → And the lord of that servant, moved with compassion, let him go, and forgave him the debt.
+
+18:28 Egressus autem servus ille invenit unum de conservis suis, qui debebat ei centum denarios: et tenens suffocavit eum, dicens: Redde quod debes.
+     Egressus autem servus ille | invenit unum de conservis suis | qui debebat ei centum denarios | et tenens suffocavit eum, dicens | Redde quod debes
+     egressus=going out (ptc.); conservis suis=fellow-servants; debebat=owed; centum denarios=a hundred pence; tenens=seizing; suffocavit=he choked/throttled; redde=pay (imperative)
+     → But that servant going out, found one of his fellow-servants who owed him a hundred pence: and laying hold of him, he beat him, saying: Pay what thou owest.
+
+18:29 Et procidens conservus ejus, rogabat eum, dicens: Patientiam habe in me, et omnia reddam tibi.
+     Et procidens conservus ejus | rogabat eum, dicens | Patientiam habe in me, et omnia reddam tibi
+     procidens=falling down (ptc.); rogabat=besought (imperf.); patientiam habe=have patience (imperative); omnia reddam=I will repay all
+     → And his fellow-servant falling down, besought him, saying: Have patience with me, and I will pay thee all.
+
+18:30 Ille autem noluit: sed abiit, et misit eum in carcerem donec redderet debitum.
+     Ille autem noluit | sed abiit, et misit eum in carcerem | donec redderet debitum
+     noluit=he would not (perf.); abiit=he went; misit=he sent; in carcerem=to prison; donec redderet=until he should pay; debitum=the debt
+     → But he would not: but went and cast him into prison, till he should pay the debt.
+
+18:31 Videntes autem conservi ejus quæ fiebant, contristati sunt valde: et venerunt, et narraverunt domino suo omnia quæ facta fuerant.
+     Videntes autem conservi ejus quæ fiebant | contristati sunt valde | et venerunt, et narraverunt domino suo omnia quæ facta fuerant
+     videntes=seeing (ptc.); conservi=fellow-servants; fiebant=were being done; contristati sunt=they were made sad; venerunt=they came; narraverunt=they told; facta fuerant=had been done
+     → Now his fellow-servants seeing what was done, were very much grieved, and came and told their lord all that had been done.
+
+18:32 Tunc vocavit illum dominus suus: et ait illi: Serve nequam, omne debitum dimisi tibi quoniam rogasti me:
+     Tunc vocavit illum dominus suus | et ait illi | Serve nequam, omne debitum dimisi tibi | quoniam rogasti me
+     tunc=then; vocavit=he called; serve nequam=wicked servant; omne debitum dimisi=I forgave all the debt; quoniam=because; rogasti=thou besoughtest (perf.)
+     → Then his lord called him, and said to him: Thou wicked servant, I forgave thee all the debt because thou besoughtest me.
+
+18:33 nonne ergo oportuit et te misereri conservi tui, sicut et ego tui misertus sum?
+     nonne ergo oportuit et te misereri conservi tui | sicut et ego tui misertus sum?
+     nonne=not; oportuit=it behooved (perf.); misereri=to have compassion; conservi tui=thy fellow-servant; misertus sum=I was moved with compassion
+     → Shouldst thou not then also have had compassion on thy fellow-servant, even as I had compassion on thee?
+
+18:34 Et iratus dominus ejus tradidit eum tortoribus, quoadusque redderet universum debitum.
+     Et iratus dominus ejus | tradidit eum tortoribus | quoadusque redderet universum debitum
+     iratus=angry (ptc.); tradidit=he delivered; tortoribus=to torturers; quoadusque=until; redderet=he should pay; universum debitum=all the debt
+     → And his lord being angry, delivered him to the torturers, until he should pay all the debt.
+
+18:35 Sic et Pater meus cælestis faciet vobis, si non remiseritis unusquisque fratri suo de cordibus vestris.
+     Sic et Pater meus cælestis faciet vobis | si non remiseritis unusquisque fratri suo | de cordibus vestris
+     sic=so; pater meus cælestis=my heavenly Father; remiseritis=you forgive (perf. subj.); unusquisque=each one; de cordibus vestris=from your hearts
+     → So also shall my heavenly Father do to you, if you forgive not every one his brother from your hearts.
+
